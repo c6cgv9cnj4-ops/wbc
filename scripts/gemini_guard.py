@@ -40,11 +40,13 @@ BASIS_PREFIX = "_gemini_backoff_basis:"       # state キー。値はISO日時(�
 MAX_RETRIES = 1   # 2026-10-27: 再試行を2回→1回に削減(1回の依頼で最大2回の呼び出し)。日次枠の消費を抑える
 # 2026-11-05: 503(混雑・一時的な過負荷)は数分続くことがあるため、待ちを長くして再試行を2回まで行う。
 # 429(枠切れ)は従来どおり再試行しない(日次上限は待っても戻らないため)。
-TRANSIENT_MAX_RETRIES = 2
-TRANSIENT_WAIT_SECONDS = (15.0, 45.0)   # 1回目の再試行は15秒後、2回目は45秒後(合計60秒)
+# 2026-11-30: 11/30 04:04 JST に503が2回の再試行(合計60秒)を超えて続き、箇条書きに戻ったため3回・合計150秒に延長。
+TRANSIENT_MAX_RETRIES = 3
+TRANSIENT_WAIT_SECONDS = (15.0, 45.0, 90.0)   # 1回目15秒後、2回目45秒後、3回目90秒後(合計150秒)
+TRANSIENT_MAX_SINGLE_WAIT_SECONDS = 90.0      # 503専用の1回あたり上限(429の判定に使うMAX_SINGLE_WAIT_SECONDSは変えない)
 BASE_DELAY_SECONDS = 4.0
 MAX_SINGLE_WAIT_SECONDS = 60.0
-WAIT_BUDGET_SECONDS = 120.0
+WAIT_BUDGET_SECONDS = 180.0   # 1回の実行での合計待ち時間の上限(503の延長に合わせて120秒→180秒)
 DEFAULT_QUOTA_BACKOFF_MINUTES = 60        # 日次上限なのに待ち時間が返らなかったときの控え時間(Googleの案内ではなく当方の方針)
 JST = datetime.timezone(datetime.timedelta(hours=9))
 BASIS_RETRY_INFO = "Googleの待ち時間(境界より前のため採用)"
@@ -354,7 +356,8 @@ class Guard:
                         raise GeminiCallError(info, attempts, waited, err) from err
                     default_wait = self.base_delay * (2 ** (attempts - 1))
                 wait = info.retry_after if info.retry_after is not None else default_wait
-                wait = min(wait, MAX_SINGLE_WAIT_SECONDS)
+                cap = TRANSIENT_MAX_SINGLE_WAIT_SECONDS if info.kind == "transient" else MAX_SINGLE_WAIT_SECONDS
+                wait = min(wait, cap)
                 if self.waited_total + wait > self.wait_budget:
                     raise GeminiCallError(info, attempts, waited, err) from err
                 if self._cancelled():  # 待機に入る直前にも確認する(他スレッドの429で打ち切られた場合)
