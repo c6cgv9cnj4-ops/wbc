@@ -1,9 +1,5 @@
 {
   "seen_urls": {
-    "https://www.itmedia.co.jp/news/article/2611/16/2000003226/": "2026-11-17T06:34:12.285046+09:00",
-    "https://gigazine.net/news/20261116-apple-basic-wozniak/": "2026-11-17T06:34:12.285046+09:00",
-    "https://postcoffee.co/magazine/coffee/aeropress-how-to/": "2026-11-17T06:34:12.285046+09:00",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BVXJJU005LWkwV2lYTkVVNThtNDRSZlhMWXI5Q2E5VkdBU2dnNXlpWHF0Rmh2VC05ZVFIa1U2R0NMZUpZeW5QSHpJR1c?oc=5": "2026-11-17T06:34:12.285046+09:00",
     "https://nobi.com/jp/entry-1267.html": "2026-11-18T06:32:35.792505+09:00",
     "https://nobi.com/jp/entry-1265.html": "2026-11-18T06:32:35.792505+09:00",
     "https://nobi.com/jp/products_design/tech/entry-1264.html": "2026-11-18T06:32:35.792505+09:00",
@@ -137,6 +133,10 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFZ3hqcmJvcXozQmdMSE51NnVKaHVHZ05PUlA1aEVTaU1uWFhhZS1QUE0zQ0RSZWdMdkV3azBkLW1BbkRHT3BZTkZ3aDhZSFpWcDlXRUlpLUs5ZmRVU05fLU4zRjNQQUVS?oc=5": "2026-11-28T12:15:36.610838+09:00",
     "https://gigazine.net/news/20261130-openai-cost-control-mode/": "2026-11-30T06:30:52.823083+09:00",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMldGT3RBcDZTcFcwWnliN2FrYXlxZ1RSRnNmeTV1R3Z2R2hXRHpxenA1UThZTHRtZHFWazNMUzZpdHp3SGdaVDJ1bm1ON0ZlaFpDV3dWc0cwclVPVWpITkU0ZDdnSkQ5YmJZYXhFa1dOR29qQ1NzUDlBbDRKS0Fhd2ZWVGpaa1RiSVdYOW5ZUkd1dGFIT1JVVHFPTDVHdXEzZHc?oc=5": "2026-11-30T06:30:52.823083+09:00",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHQzQxTzRGLVlKeVNmZUFGQW96bVFqZEpjcnB3NVhsQVc3Ql9CRG03RnJqTWIzT0lpLWFselhqcngxNFBRclJjNG43bDBRWXJ6cWtqQ2pOYm5lUWc?oc=5": "2026-11-30T11:39:56.134961+09:00"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHQzQxTzRGLVlKeVNmZUFGQW96bVFqZEpjcnB3NVhsQVc3Ql9CRG03RnJqTWIzT0lpLWFselhqcngxNFBRclJjNG43bDBRWXJ6cWtqQ2pOYm5lUWc?oc=5": "2026-11-30T11:39:56.134961+09:00",
+    "https://gigazine.net/news/20261130-doj-case-trace-nvidia-chip/": "2026-12-01T06:35:28.701252+09:00",
+    "https://gigazine.net/news/20261130-ai-chatbot-life-consultation/": "2026-12-01T06:35:28.701252+09:00",
+    "https://gigazine.net/news/20261130-claude-users-claim-ai-sabotaging-work/": "2026-12-01T06:35:28.701252+09:00",
+    "https://postcoffee.co/magazine/coffee/aeropress-how-to/": "2026-12-01T06:35:28.701252+09:00"
   }
 }
