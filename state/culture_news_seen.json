@@ -1,19 +1,5 @@
 {
   "seen_urls": {
-    "https://nobi.com/jp/entry-1267.html": "2026-11-18T06:32:35.792505+09:00",
-    "https://nobi.com/jp/entry-1265.html": "2026-11-18T06:32:35.792505+09:00",
-    "https://nobi.com/jp/products_design/tech/entry-1264.html": "2026-11-18T06:32:35.792505+09:00",
-    "https://www.itmedia.co.jp/news/article/2611/17/2000003275/": "2026-11-18T06:32:35.792505+09:00",
-    "https://www.itmedia.co.jp/news/article/2611/17/2000003274/": "2026-11-18T06:32:35.792505+09:00",
-    "https://www.itmedia.co.jp/news/article/2611/17/2000003270/": "2026-11-18T06:32:35.792505+09:00",
-    "https://www.itmedia.co.jp/news/article/2611/17/2000003266/": "2026-11-18T06:32:35.792505+09:00",
-    "https://www.itmedia.co.jp/news/article/2611/17/2000003261/": "2026-11-18T06:32:35.792505+09:00",
-    "https://postcoffee.co/magazine/coffee/enjoy-new-coffee/": "2026-11-18T06:32:35.792505+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JRi1qb2c2NWd3amh2VVpGM3pHYWV1LU9TdXhNaDdVWWJfbU4yY0xFQUQxU2NlMjBNN3hBQk03ZWxZR2lZdVNuRHRfOWd4MWJUTkJ0TzdybjZsclVpeGh2U21DaC1NX1RH?oc=5": "2026-11-18T06:32:35.792505+09:00",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zeG9SVDgzZEpjSXoxUU1TbUJiYkJiZ3J4NzdkN0xMamZhckVjYWhVblViLWtyLVNVdk9HY21QdlpYRjcydldvcjBtcUVPakpSM1VsMDg5ejRUaDVHaTZDQV9mbWVFMkFSVE43cXBncklnMDFXWjNQUExHcw?oc=5": "2026-11-18T06:32:35.792505+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hVnl6WjhvNEZ2bWUxS2YyUlMwbU1hRUhnWHI2QnI4TUVMdTRxSXE3ZnZXUHJONHJHR1RZLVN3aVpYVFZhUVQ4Ynd2N1EtVkYyT29WRi1OZDRTNi1sWXB6TXNiWldwcmdX?oc=5": "2026-11-18T06:32:35.792505+09:00",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oWGFPbEE2ZXpJZHpfdHRpTWFwal92U1pzNzJYWHlDbHl5ZnlNTHFxYm1nTFR5cG8xRDFiaEN4VDd0REtGek42U3ZjY0JJOFF5d3NJTU50VXlSMVdUeS0yYU9CWGFKaDFnWjdzSGFpRXVrUnNZ?oc=5": "2026-11-18T06:32:35.792505+09:00",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTl9zUkFwTUNZSUx6YzlOTXpXRWVvRFBtaWJUSEJoSjV2aHlpUU9qTGR1ZGZSOXlXUFZIcXpNcS1JUDR1aTdKeFJlQkhxczduNFdNYmxJYWJQemZmbU9VVU1ZYmZ4SkVDdGU3cFZuYnNGVlZlS293Ym9aOEhYX3hvbnNEVlQ5V3BPMThjbQ?oc=5": "2026-11-18T06:32:35.792505+09:00",
     "https://www.itmedia.co.jp/news/article/2611/18/2000003284/": "2026-11-18T11:52:12.703877+09:00",
     "https://www.itmedia.co.jp/news/article/2611/18/2000003281/": "2026-11-18T11:52:12.703877+09:00",
     "https://www.itmedia.co.jp/news/article/2611/18/2000003280/": "2026-11-18T11:52:12.703877+09:00",
@@ -148,6 +134,20 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZNnJ5d2F2cEZFcnY4NklsUjJKcE1BN0c4UXU2Ny1VczN0RHo0YW85SFV2S2h2SDR1dVBNSFo3Wmg4dXRYRFZtVk9kQVBqM1FVX3c?oc=5": "2026-12-01T18:54:07.660767+09:00",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TQUNhY2paaEFsaExmeVNlb3RXZTl6SWRlOUIwbV9EZ2h2T3FoWUhyQWJMOGxadlpObmhyeGktT3BUb0dydGpfTXRtRnV0T2FZcGkySnFsMWE5MDIwdnhqMFhfTEpPcXVwZlRJaTRiU0czQ1FjN2c?oc=5": "2026-12-01T18:54:07.660767+09:00",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE91TDBRbHJQd0N0T3AxOWhVcVJickwzT3lhZEIzMHJoOGxzS2QtTjAxaXBFaThfNHJpVUNvcVNBSGZyZnlLU2RGNjBZZE1OeURocDMxWUZwVkdZWnNUdDBJcnhObDdPdWZNZjlV?oc=5": "2026-12-01T18:54:07.660767+09:00",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOGYwVGpfQkpDQjN4ZFI5X2tfTEdqRkI2eUFuTDBTd0hFRHRZNk5waHdVS0dpM0xpRlZUV1luamR1akhmT3ZONGxxNVp5N1dwTHB4eUV5VnI5ZFJXeWlsb3pyMnNmaGNLZlFNRHNBZXEyQ0NyUldIajlBNmRyb1lWQnBlaVh1anN3OXM5XzlaOXRrdzg?oc=5": "2026-12-01T18:54:07.660767+09:00"
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOGYwVGpfQkpDQjN4ZFI5X2tfTEdqRkI2eUFuTDBTd0hFRHRZNk5waHdVS0dpM0xpRlZUV1luamR1akhmT3ZONGxxNVp5N1dwTHB4eUV5VnI5ZFJXeWlsb3pyMnNmaGNLZlFNRHNBZXEyQ0NyUldIajlBNmRyb1lWQnBlaVh1anN3OXM5XzlaOXRrdzg?oc=5": "2026-12-01T18:54:07.660767+09:00",
+    "https://nobi.com/jp/entry-1267.html": "2026-12-02T06:34:55.356522+09:00",
+    "https://nobi.com/jp/entry-1265.html": "2026-12-02T06:34:55.356522+09:00",
+    "https://nobi.com/jp/products_design/tech/entry-1264.html": "2026-12-02T06:34:55.356522+09:00",
+    "https://gigazine.net/news/20261201-apple-escalates-openai-lawsuit-cloned-work-mac/": "2026-12-02T06:34:55.356522+09:00",
+    "https://gigazine.net/news/20261201-anthropic-dario-amodei-principles/": "2026-12-02T06:34:55.356522+09:00",
+    "https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/": "2026-12-02T06:34:55.356522+09:00",
+    "https://gigazine.net/news/20261201-openai-ai-control/": "2026-12-02T06:34:55.356522+09:00",
+    "https://gigazine.net/news/20261201-amazon-aws-quick-office-suite/": "2026-12-02T06:34:55.356522+09:00",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE40d1EyRnYxNkRVbzMwWUhyWXZjWm8wVktPTC13czJtRWtYMUFIdGw0NENFaEtyTzRWRV9zQ3RaakNNNlRIbnYyc0xqSTNfcFdFblVZcnFrQmRXRzl2UHF0b2ZXV1gwcFBNQVBBR1IxTmFkV05K?oc=5": "2026-12-02T06:34:55.356522+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QbDZ0TDFDdEcweXpOSnVDY0JmaFE5ZW85RmhfLXlCdzJNSXJzaFIzdWVPaE1qaFFCNmE3alpvWC1XZVFTZU5kYkd0QWlmT0FOck4ya2hBTFdmMTljWWxDWnZKMk1IQUhi?oc=5": "2026-12-02T06:34:55.356522+09:00",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BVXJJU005LWkwV2lYTkVVNThtNDRSZlhMWXI5Q2E5VkdBU2dnNXlpWHF0Rmh2VC05ZVFIa1U2R0NMZUpZeW5QSHpJR1c?oc=5": "2026-12-02T06:34:55.356522+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQ1E4Ry1qazJIandMV0toVGpBUDJydE9wb3VrdU9PUVZsSTlfZElfYll4N05FU1ZMbVhFOVJwUHl0VDBxQ0w3aUo1bWJIbG1MaFJvZFUxVHR2WTkyNEVjcnFta3pBRjBn?oc=5": "2026-12-02T06:34:55.356522+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHd21lUVQxS1U4YUtTQlNxVU5jOGlOOXpWekhQVjRZSnB6ZUdQX0x5NFVWaFVxV01TSGFzTGxOeDhaQ0xPMm1fYWUweUd1NElOU3JJYk5jUVlaY3AxRmJPaG0wWWV5TnFu?oc=5": "2026-12-02T06:34:55.356522+09:00",
+    "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9OWWRMMmRFb1JURlREM2RNRXloZFlickFNSUE3RHppOGx2UDlqOVlrMGtKenNDQW9sdThHOQ?oc=5": "2026-12-02T06:34:55.356522+09:00"
   }
 }
