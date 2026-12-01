@@ -246,7 +246,11 @@
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZjlJTjdiV3VlMzNZdkZjVndvTGhEaWJpLXFGQ3hpbHVwM2hIaTVUTDdvMGp5cGR2S1dVVzUyQmc5dVBMUnpvYllreVFJcy1oS1hUNm5nbDc3NkwzVjhYSHlfVVRnN1JkWlgzUkl6aE4zOTRibzlUMGtQcXNONlNibS1HaHF2Sm9N?oc=5": "2026-11-30T06:30:49.685036+09:00",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JMF9SRHNjTTZJMzBvMzU5eTlhQ2Z5bGdJS19HNk9ONFVfT0FPUnVhc1ZtSmFGaWcyZV9RdDYtNk40anltQk4zSEVodU5GUVZheWQ1dndrRHQ1WFRNNEphWU40elk2SFpkaE9kMkVqUXZTNDZzam80d1l1RW95TVE?oc=5": "2026-11-30T11:34:59.145975+09:00",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CZGc1LXpCVUhpUWNfd3F5b3pYNDF5UDFtRjlIZ3dzX1k2ZGtKR3VhdVVmQVZJSmJTaF9MQ3FZRU9JdDFMcnQ2emhiU3VDUlRubXFsbmVSVHRhU2YxMHpDeEZad3ZmMFBjb1ZCRXo4UkFTRW8?oc=5": "2026-11-30T11:34:59.145975+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xWkY3MXVudlQ2OGo3dWZac3JfUGtuSklIOFhLU3lLVHpQQTBXVXZvTzJzU1BHZzluV3ZxWHpUZGtzQzlxNTdaNGFLb2RMVjhtMnpEbEJIbzF0NXVGdnduTy1hdklLd0Nn?oc=5": "2026-12-01T06:35:25.480704+09:00"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xWkY3MXVudlQ2OGo3dWZac3JfUGtuSklIOFhLU3lLVHpQQTBXVXZvTzJzU1BHZzluV3ZxWHpUZGtzQzlxNTdaNGFLb2RMVjhtMnpEbEJIbzF0NXVGdnduTy1hdklLd0Nn?oc=5": "2026-12-01T06:35:25.480704+09:00",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YOXdxRXFPMWpjMEt6YU5Kb1FzM2E0UjB6czgwT2dHWElJdjRsblZRNVNzOFVCY0NnZ1hIUHNBV1N6YTBlRUNzd0ZlVTdWOWtSSDlTT2M1OGVJay1UYUIw0gFvQVVfeXFMT1lzdTBJeUhleC1BS2dLejdCQkNEemg0Y3didWxUUnN3aWJEMUVKNFcyTFZBeHBJRF9TclUyMkQ1aDRRdDhsWnQ0cnNSM2xDeDFaVFByVFVTazRmYzBRVXBDUV91aEpjek0zMEVmUC1F?oc=5": "2026-12-01T18:48:32.565222+09:00",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9TcnB4UHZTYzNHQ19JWHJSRkdoNVNra0JOOUExRnZ6ck4wckNQMlVfa3E1RFBYdGgtWGg2c0dBaVFqRlgwUzU0VUl5R056NkZEY3BnWl9KQ0xjc0VuUEllN0hOeFhxQTZxVjNuOUlIRm8tZw?oc=5": "2026-12-01T18:48:32.565222+09:00",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ETG0yUXpUbVJ4YzhhSFIwVzRxQmJUUjZ0UENlRmZlMW1sTnM1OHRkaXFzaTJuVzBzSWJ1NE9tc21GaVhHWEpzUlpJaUxXZm9JYzFuSw?oc=5": "2026-12-01T18:48:32.565222+09:00",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUUVPM3NQRzRTeHg3OWc0QV8tdVh2LUphVXZNS2hrUzdxWkV2Wk9reWN1dC1qRENTXzdfSUdTc09WYWhBVXJtbzRsV0RZMmR5UjRmcnRGUTZrc3RZQ3pacFpEQXEta0hVSk8zejFZeGFrckpWUjU0Wlk0aHVLOHRZM1JjRnZZUQ?oc=5": "2026-12-01T18:48:32.565222+09:00"
   },
   "seen_nba_result_ids": {
     "853": "2026-11-06T06:30:56.401852+09:00",
@@ -288,7 +292,7 @@
     "nba": []
   },
   "wr_rankings": {
-    "updated_at": "2026-11-30T11:34:59.145975+09:00",
+    "updated_at": "2026-12-01T18:48:32.565222+09:00",
     "data": {
       "クンラブットビチットサーン": 1,
       "KUNLAVUTVITIDSARN": 1,
@@ -1542,7 +1546,7 @@
     }
   },
   "seen_finals_digest_ids": {},
-  "last_weekly_ranking_check_date": "2026-10-27",
+  "last_weekly_ranking_check_date": "2026-12-01",
   "last_weekly_ranking_snapshot": {
     "male_singles": [
       [
@@ -1550,19 +1554,19 @@
         "奈良岡　功大"
       ],
       [
-        16,
+        15,
         "渡邉　航貴"
       ],
       [
-        17,
+        16,
         "田中湧士"
       ],
       [
-        21,
+        22,
         "沖本優大"
       ],
       [
-        29,
+        35,
         "西本拳太"
       ]
     ],
@@ -1572,42 +1576,42 @@
         "山口茜"
       ],
       [
-        7,
+        8,
         "宮崎友花"
       ],
       [
-        9,
+        10,
         "奥原希望"
+      ],
+      [
+        14,
+        "明地陽菜"
       ],
       [
         19,
         "郡司 莉子"
-      ],
-      [
-        22,
-        "明地陽菜"
       ]
     ],
     "male_doubles": [
       [
-        9,
+        10,
         "保木卓朗"
       ],
       [
-        20,
+        18,
         "熊谷翔"
       ],
       [
-        26,
+        24,
+        "岡村洋輝"
+      ],
+      [
+        33,
         "野村拓海"
       ],
       [
-        38,
-        "緑川大輝"
-      ],
-      [
-        45,
-        "岡村洋輝"
+        49,
+        "河辺晴希"
       ]
     ],
     "female_doubles": [
@@ -1620,7 +1624,7 @@
         "岩永鈴"
       ],
       [
-        13,
+        8,
         "中出すみれ"
       ],
       [
@@ -1628,22 +1632,22 @@
         "廣上瑠依"
       ],
       [
-        16,
-        "鈴木陽向"
+        15,
+        "廣田彩花"
       ]
     ],
     "mixed_doubles": [
       [
-        13,
+        10,
         "渡辺勇大"
       ],
       [
-        15,
-        "霜上雄一"
+        13,
+        "古賀 輝"
       ],
       [
-        17,
-        "古賀 輝"
+        19,
+        "霜上雄一"
       ]
     ]
   }
