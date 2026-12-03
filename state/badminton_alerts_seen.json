@@ -252,7 +252,9 @@
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ETG0yUXpUbVJ4YzhhSFIwVzRxQmJUUjZ0UENlRmZlMW1sTnM1OHRkaXFzaTJuVzBzSWJ1NE9tc21GaVhHWEpzUlpJaUxXZm9JYzFuSw?oc=5": "2026-12-01T18:48:32.565222+09:00",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUUVPM3NQRzRTeHg3OWc0QV8tdVh2LUphVXZNS2hrUzdxWkV2Wk9reWN1dC1qRENTXzdfSUdTc09WYWhBVXJtbzRsV0RZMmR5UjRmcnRGUTZrc3RZQ3pacFpEQXEta0hVSk8zejFZeGFrckpWUjU0Wlk0aHVLOHRZM1JjRnZZUQ?oc=5": "2026-12-01T18:48:32.565222+09:00",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvaGhJdndFUzZncW05ZWJzdFFQdExoXy1adGtRWTJxMkxIakVFMm9VcU1PNHU4WURYNl9HME13NWlnT3ZQQkp3UnlnaWI5aUxCUTRpbnF2M2k4VzBZT00tMEFWVGVROWdZZElzOU82TU9OT2s5MkJwd08yVGRadlU?oc=5": "2026-12-02T06:34:50.129446+09:00",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FSDBDdmx6SGxtOVZ2VlpEdmZad3hSQjNrdVlIWDBWbk5zOWtUeU5PTWRjb0FLRHlqcXRNc0JhcEZ1a2k1ZmZ0Y3pjNVRUbFg5ajFaX1FMZlFGLVNKUkd1MzhHbmswRGhneFh0TzllWEZhZU1rMHljVElnRjJ4eEE?oc=5": "2026-12-03T01:40:07.656332+09:00"
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FSDBDdmx6SGxtOVZ2VlpEdmZad3hSQjNrdVlIWDBWbk5zOWtUeU5PTWRjb0FLRHlqcXRNc0JhcEZ1a2k1ZmZ0Y3pjNVRUbFg5ajFaX1FMZlFGLVNKUkd1MzhHbmswRGhneFh0TzllWEZhZU1rMHljVElnRjJ4eEE?oc=5": "2026-12-03T01:40:07.656332+09:00",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPWHVZNks3amNCaHRxZ3dSeGhsb2l0Nm5iZ0k3OGtpRkcwMFA4eGg4Ti1oS1BsRTdRbG9McEhTY0NlNHRyQ3NyN0ZNQXpzdjd6RjM4aGZLTk5CODA4R1d2X29B0gFnQVVfeXFMUEhOWFRIRjhrelczSjg2bl9tWnlaQzZtbmY4a2VkMkJiaDFNd3pjS0Jnd0lDb1NPTndudFNNOHZ2WGtTZ3h0WnU5YTROUk5PeGtSLVFjb0lzLWJSNkgyZDRLSjdyUnBQbw?oc=5": "2026-12-04T05:56:48.777805+09:00",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNjE3SjFYekJxZFRVaHhWYWcxZWhta0owWnEzcXpJVWJFTHMxT2FOY29aNE5vRkVjWGp3Zi0yLTdoX1NUN3dlYXNGREFGbW9LZTgyUmR1ZTVMRFYwZ1FxRFVDUHBuX3duRURVdUtoUklHOWdQNDZPNzBId01xM0hTb2dGRHg1V3NWWjh1Nlh3?oc=5": "2026-12-04T05:56:48.777805+09:00"
   },
   "seen_nba_result_ids": {
     "853": "2026-11-06T06:30:56.401852+09:00",
@@ -290,11 +292,22 @@
     "matches": [],
     "summaries": [],
     "badspi": [],
-    "gnews": [],
+    "gnews": [
+      {
+        "title": "バドミントンはなぜ人を惹きつけるのか？ 村井満会長が語る、競技の価値と国民的スポーツへの可能性",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPWHVZNks3amNCaHRxZ3dSeGhsb2l0Nm5iZ0k3OGtpRkcwMFA4eGg4Ti1oS1BsRTdRbG9McEhTY0NlNHRyQ3NyN0ZNQXpzdjd6RjM4aGZLTk5CODA4R1d2X29B0gFnQVVfeXFMUEhOWFRIRjhrelczSjg2bl9tWnlaQzZtbmY4a2VkMkJiaDFNd3pjS0Jnd0lDb1NPTndudFNNOHZ2WGtTZ3h0WnU5YTROUk5PeGtSLVFjb0lzLWJSNkgyZDRLSjdyUnBQbw?oc=5",
+        "published": "2026-12-03T10:00:20+09:00"
+      },
+      {
+        "title": "「バド界のアイドル」バドミントン女子日本代表の宮崎友花、オフショット公開「反則級の可愛い笑顔がたまらない」「表情豊かで良き」 (中日スポーツ)",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNjE3SjFYekJxZFRVaHhWYWcxZWhta0owWnEzcXpJVWJFTHMxT2FOY29aNE5vRkVjWGp3Zi0yLTdoX1NUN3dlYXNGREFGbW9LZTgyUmR1ZTVMRFYwZ1FxRFVDUHBuX3duRURVdUtoUklHOWdQNDZPNzBId01xM0hTb2dGRHg1V3NWWjh1Nlh3?oc=5",
+        "published": "2026-12-02T06:17:39+09:00"
+      }
+    ],
     "nba": []
   },
   "wr_rankings": {
-    "updated_at": "2026-12-03T01:40:07.656332+09:00",
+    "updated_at": "2026-12-04T05:56:48.777805+09:00",
     "data": {
       "クンラブットビチットサーン": 1,
       "KUNLAVUTVITIDSARN": 1,
