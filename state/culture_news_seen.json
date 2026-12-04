@@ -1,13 +1,5 @@
 {
   "seen_urls": {
-    "https://www.itmedia.co.jp/news/article/2611/19/2000003321/": "2026-11-20T06:32:33.542637+09:00",
-    "https://gigazine.net/news/20261119-china-ai-data-center-compute-gap/": "2026-11-20T06:32:33.542637+09:00",
-    "https://gigazine.net/news/20261119-openai-jalapeno-amd-advancing-chip/": "2026-11-20T06:32:33.542637+09:00",
-    "https://gigazine.net/news/20261119-openai-rsi-research-acceleration/": "2026-11-20T06:32:33.542637+09:00",
-    "https://gigazine.net/news/20261119-meta-insgtagram-project-gryffindor/": "2026-11-20T06:32:33.542637+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTb3hETlVsa08zOTlMaTdLNGVpNndyUDZlMWVWRDA0U283Sk1aeEd3V2NwN3cydDJUdEdUd3pFYUJTdVBoWHFGUjBuUFNSdmZwalJvYXRiRlYxbjd2QWVnN2JyeERwMmNsX1E?oc=5": "2026-11-20T06:32:33.542637+09:00",
-    "https://www.itmedia.co.jp/news/article/2611/20/2000003358/": "2026-11-20T11:15:01.535102+09:00",
-    "https://gigazine.net/news/20261119-elon-musk-says-jensen-huang-michael-jordan/": "2026-11-20T11:15:01.535102+09:00",
     "https://gigazine.net/news/20261120-uk-government-apple-secret-encryption-order/": "2026-11-21T06:34:10.640297+09:00",
     "https://gigazine.net/news/20261120-openai-chatgpt-performance-factory/": "2026-11-21T06:34:10.640297+09:00",
     "https://gigazine.net/news/20261120-siri-recap-hands-on/": "2026-11-21T06:34:10.640297+09:00",
@@ -168,6 +160,15 @@
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTl9zUkFwTUNZSUx6YzlOTXpXRWVvRFBtaWJUSEJoSjV2aHlpUU9qTGR1ZGZSOXlXUFZIcXpNcS1JUDR1aTdKeFJlQkhxczduNFdNYmxJYWJQemZmbU9VVU1ZYmZ4SkVDdGU3cFZuYnNGVlZlS293Ym9aOEhYX3hvbnNEVlQ5V3BPMThjbQ?oc=5": "2026-12-04T06:30:38.160141+09:00",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zeG9SVDgzZEpjSXoxUU1TbUJiYkJiZ3J4NzdkN0xMamZhckVjYWhVblViLWtyLVNVdk9HY21QdlpYRjcydldvcjBtcUVPakpSM1VsMDg5ejRUaDVHaTZDQV9mbWVFMkFSVE43cXBncklnMDFXWjNQUExHcw?oc=5": "2026-12-04T06:30:38.160141+09:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94WHNxVU5GTTNQaUJ0eElKc0FMZDFNUVU0b0VNV0lBRERVbEI0MEh5Y21LWUJCTE1MTm1ydnpGVkNaU1pIOVl4eURQeGFleGFpOVNfSTd2MF82ODhyTE81QlpxWUVTbGd1?oc=5": "2026-12-04T06:30:38.160141+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95aGE4VW5Ic1ZUQlQ0eW5RcWxEalg4V1c0YUg2Wk5UVnBidVJDbDAxaHFwMHJxaE4xY2ZFWUplSEl6RUtWSDdFYTNyZGxvRk5kbWtBTzZwc3I2UHpQMmhIUUZQYXVXYmZt?oc=5": "2026-12-04T06:30:38.160141+09:00"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95aGE4VW5Ic1ZUQlQ0eW5RcWxEalg4V1c0YUg2Wk5UVnBidVJDbDAxaHFwMHJxaE4xY2ZFWUplSEl6RUtWSDdFYTNyZGxvRk5kbWtBTzZwc3I2UHpQMmhIUUZQYXVXYmZt?oc=5": "2026-12-04T06:30:38.160141+09:00",
+    "https://www.itmedia.co.jp/news/article/2612/04/2000003714/": "2026-12-04T19:37:44.900556+09:00",
+    "https://www.itmedia.co.jp/news/article/2612/04/2000003638/": "2026-12-04T19:37:44.900556+09:00",
+    "https://gigazine.net/news/20261204-open-weight-model-score/": "2026-12-04T19:37:44.900556+09:00",
+    "https://gigazine.net/news/20261204-measure-alignment/": "2026-12-04T19:37:44.900556+09:00",
+    "https://gigazine.net/news/20261204-ai-agent-context-rot/": "2026-12-04T19:37:44.900556+09:00",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVDB5QmJSQ1NWb2dveXZaQXFMSmNQcGpUREI0T3R2eG4tN0o1SlY3bllYZ18xOXh4MVpodFJrMjhuNnlKX3E0anZzcUZzSGJ5MjlOdzRKeUJhSlgxZ2NHVXJHRTJOQ1k5Q25zWHZ6a0ZYTU5MX0t6bjg0WlFJdWpxZ3JIQ3FSTU1kTS1NYmlYMi1BSUNtZk80?oc=5": "2026-12-04T19:37:44.900556+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xUThOUUxhWXBUYV9tRjNrMzFZdlRNdFRISDVOMFpaLVY0VHhTZnp2ZkNKblZMQXVYbVZTdkt3ODg1Qy1uVG44UENOYnhWZy1sb3JKYWpUcTZZRTh0VHkybFY1ZzhtVUhf?oc=5": "2026-12-04T19:37:44.900556+09:00",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yenlGbHJLM3g2TjA5cG1LcEJkU3dabGlYVFVXY0ZQUlVtZDUwMU54eFdZWDFaa05JOXRTSWhUT3h5RER6QjhMV2ZGaXFJejRQeXBkOXNrb282am9ITkd4WWFKdFJvdnBRZjZMYVlwdDhJUW9aTUE?oc=5": "2026-12-04T19:37:44.900556+09:00",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03VmF6MGwyeS1jU3VPWUVCaDEyUTU2Z2NaTExqQTZreGJ5enNNVVVfNXphTnBBN21nYVlzanYzdVpwdF9ZLVNXQzlGOV9SVmVJQ3VVaQ?oc=5": "2026-12-04T19:37:44.900556+09:00"
   }
 }
