@@ -1,10 +1,5 @@
 {
   "seen_urls": {
-    "https://gigazine.net/news/20261121-elon-musk-spacex-plan-eliminate-cell-phone-dead-zones/": "2026-11-21T11:08:36.392358+09:00",
-    "https://gigazine.net/news/20261120-large-language-model-can-rewrite-itself/": "2026-11-21T11:08:36.392358+09:00",
-    "https://gigazine.net/news/20261120-apple-hiring-engineers-build-ai-agent/": "2026-11-21T11:08:36.392358+09:00",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwYjZOWFR1UjB3U3NxNmN5YVNrVmN2Q1AtbW1tWFlmanNNWDlIbm5ySHN3RE00R3V4T1JtRlhHOXpnYlBIWnRKQ0xCVk9wamNEbzU5ZnNJUHlyZktZSGVJUnM0U2c?oc=5": "2026-11-21T11:08:36.392358+09:00",
-    "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwRkpsTEMyY3Y4MWxHbUJYaFpFWWVzU0FSd3dMT005OE4xVVlfRXJCbHVlMUtDQkpLS2I0MkJhc19uWlRYNU1J?oc=5": "2026-11-21T11:08:36.392358+09:00",
     "https://www.itmedia.co.jp/news/article/2611/19/2000003309/": "2026-11-22T06:34:37.431272+09:00",
     "https://gigazine.net/news/20261121-ai-agents-leak-secrets/": "2026-11-22T06:34:37.431272+09:00",
     "https://gigazine.net/news/20261121-jet-engine-ai-power/": "2026-11-22T06:34:37.431272+09:00",
@@ -162,6 +157,12 @@
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03VmF6MGwyeS1jU3VPWUVCaDEyUTU2Z2NaTExqQTZreGJ5enNNVVVfNXphTnBBN21nYVlzanYzdVpwdF9ZLVNXQzlGOV9SVmVJQ3VVaQ?oc=5": "2026-12-04T19:37:44.900556+09:00",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NWS02dE9XN09YbU5obG05UHFleUlUZXVPeFNab1pXQTBndlE5NmVnSHMwb2psM29vLWtLM3E0RUxzNF8tckM4bVNWODZvVVdaUldqMkRB0gFbQVVfeXFMTS1JbVgtSUktOEloUVhpZXFlRGlUTEw5YXhwc3JmY0pxcTZ6M0E5WUxIZHpJNHExQWs5UGplREZwM2ozaGFnRVRMRDFwRDhRVFAxSThPejJLRk9xNA?oc=5": "2026-12-05T06:34:43.212530+09:00",
     "https://news.google.com/rss/articles/CBMiywJBVV95cUxPZHpyM3BYMXRUOE4xOXV5SXhkS09SMmNVWFBIOGR3eEVHeHBxVVJxUnRDSk1sTkhvbUptNGlRN2hYNE5QSnUxUjdHWHFldFhzWUhTTjg4dUxFdkExMWxXWVNHV2Vhem91MDNlX3hWa0hXVXBqdkZidWVqbklSVnpUVzlUeGUxcV9WOXpxUGU5dlMtOVBJMVV5cENRWVJ5Mk5YRXp3eHZsSjEySkc1NnFtZVdkWlFhbW5uMVoteEg0enNxaUFkTTI1WnVoemJBTEFPVzhGZExRSjFBM0pCZ3dmUE15Q1FRblRpeDIwbmd1cFlfSWlEdkozeTY4d2lORDljNWt4ZHFvT0kwc1JIRmUzeU1oQV9MelZCbVN4Uzh0RVREc0xoWUlZcFdsS19SMjBvM1hHbWtqcXVPWXBZeThoaWltZEdrS3JPUU1v?oc=5": "2026-12-05T06:34:43.212530+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YelVRWGZLR1RVMUhDR1RERTdHWHZKOGdfNkQ3eXAybktZMzgwQTVCVml6cTJFRndSQUJWZWVlTl9FVTE5ZENRMGFQbWhkeWN4RWFNX3lNT1duUzlKU3VOTkhRMExqcGlfMkE?oc=5": "2026-12-05T06:34:43.212530+09:00"
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YelVRWGZLR1RVMUhDR1RERTdHWHZKOGdfNkQ3eXAybktZMzgwQTVCVml6cTJFRndSQUJWZWVlTl9FVTE5ZENRMGFQbWhkeWN4RWFNX3lNT1duUzlKU3VOTkhRMExqcGlfMkE?oc=5": "2026-12-05T06:34:43.212530+09:00",
+    "https://www.itmedia.co.jp/news/article/2612/04/2000003713/": "2026-12-05T11:52:43.126105+09:00",
+    "https://www.itmedia.co.jp/news/article/2612/04/2000003711/": "2026-12-05T11:52:43.126105+09:00",
+    "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/": "2026-12-05T11:52:43.126105+09:00",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OOF9LMDJXeGNReTFOVGE3blR2cm5LZFp2T2lkVmVRSjZJQmUzc2VaTEVxUTMwVUtwcEhERVRHRlJWcERDakdVdkZlT3ZpT2hiVVBZdERsemw?oc=5": "2026-12-05T11:52:43.126105+09:00",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xXzNKNTZzY05SNW9pX1BaWHdDeDc4UmRVTE1mRElhM3ptYjZIRGxROEliVkRQelRCOUZnVW16WXhZWUNJY2dMSV9NM2c?oc=5": "2026-12-05T11:52:43.126105+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SdEN0S3o2UjNCalBmZmFsam1kMkFienE0bS12YzE4R2NucUZhVGJjczY5TlZWVnZaTDFTOFE1LVREM0wySzdqZVVDRVNvQWV2OU53UmFobUZlN0d6MFRBTWZMRWVYT0dq?oc=5": "2026-12-05T11:52:43.126105+09:00"
   }
 }
