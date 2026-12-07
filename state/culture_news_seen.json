@@ -1,16 +1,5 @@
 {
   "seen_urls": {
-    "https://gigazine.net/news/20261122-ai-will-not-make-you-rich/": "2026-11-23T06:35:38.463493+09:00",
-    "https://gigazine.net/news/20261122-anthropic-claude-said-riemann-hypothesis-solved/": "2026-11-23T06:35:38.463493+09:00",
-    "https://postcoffee.co/magazine/coffee/what-is-coffee-roaster/": "2026-11-23T06:35:38.463493+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41Y1d4RGZMUXVvUGI2ZVh5RVdRaXR5YXF6NVpyQ1hZcXZwdVFlTlhCdDVIVkgySUVReVJCUklaZ1Y4LV82b2h1V3cxSzdCbjVybFIweG9URkRqSllKN3pVTTBLSVgwOWlp?oc=5": "2026-11-23T06:35:38.463493+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81dTNZekp1YWxQdjIyak80ZFlwVnNRdmFydnBmejUwNFhhOXBsZDF2MEZtVjJJUWYwNkpURnh4bTI3T01VeUxRQTEwcTdTWTJ2Y29nZHhJWDY2OThrbGFrYjVKcE1ZaWxP?oc=5": "2026-11-23T06:35:38.463493+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLV19mdFA2LW43aDg5YVhWTHNUQ1kwR1Vtek1URFVDWnd4Vm9FeFE3aDhMYkN6RWh6UVFsOFN3OGhCdm5BMXZkNGN2QkJrcVVhYjJ0U3NNWTg3YjctSzFQT0FVZEc3SmpD?oc=5": "2026-11-23T06:35:38.463493+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YS014TUU0TTdSd0ZmVVF6TG5UZmtscjlBaUNpNjJxQmVFcTRyd05OZUJKaWctTXpZX2JMQnNMSWVGY2FjX0R0NHFFN1lMTzVjQUVwMnFkaUVtWmFPZXF4M25IR0czd1Rf?oc=5": "2026-11-23T06:35:38.463493+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XMDM1NFI5Yy1uTDRuS2t0NEtKY3lQS1Zzc0hNUlc4MkxHR1NZNmFSSXdYa0J5Smp5VUUyX0FmLWhkRGJPWmJJX2FKUWlxQlE1blJuSUtUX0tWWk4xRVFLXzcwSmg4WkgybWc?oc=5": "2026-11-23T06:35:38.463493+09:00",
-    "https://www.itmedia.co.jp/news/article/2611/23/2000003394/": "2026-11-23T10:35:51.994024+09:00",
-    "https://gigazine.net/news/20261123-diamond-foundrysingle-crystal-diamond/": "2026-11-23T10:35:51.994024+09:00",
-    "https://gigazine.net/news/20261122-signal-restricts-mobile-screenshots-threat-ai-surveillance/": "2026-11-23T10:35:51.994024+09:00",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmg0b0UyZzNjWENodFBFZVRZU3ZjT05JMVdSRzRGMF81SHZMVG12d3hUQTJwQnBQMVlNS1J4aF9rMFE2SGMtc045N0ZKZmEzUENDVnhoR3NsQlppSU1zV2QzaEQxcmlRUlR0cDBGdGlsZUJxZjB4MExSUTZCV3F5bzNtWkV5YTJjS2J2U1hPNnhZWHVy?oc=5": "2026-11-24T06:34:20.362803+09:00",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxORGtUNWFTZHE1cDhieWdSSkJRXzNwaDBKWmRQNTFaY2RsMFFXTm10OVlINmZVcGdNdlpzbXB5cFp3RTZnb1l1NDFSMkhfNUtmMjJHVFczaUphMkRxSGZMWldxV0lhR1Q0SExqZXdhYmRrTDFTM1FzM1FXSGhVcnZCbkhnM3JJczNPUnhMd3g4RHJBZw?oc=5": "2026-11-24T06:34:20.362803+09:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DWW5VQ19QanVtY2pyVzNYNFJMQklLRUxGNzg1LVl6QkFpUWJEWktHZHhqUFZLaXBuaWhSODE4NnpPbnVoQl9JN2tfQTB4SEVyYTZELUVvRmFid2k5Zzg2aUdhblFfM3lX?oc=5": "2026-11-24T06:34:20.362803+09:00",
@@ -190,6 +179,9 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBod1llUXYxR2RKZWpFUjlEZHFtZTNWUzE3dTdQZzhyZ0hIMlU0bjBKU2xuMGY0aXdvUmZvcEhPY0hJSG5iUkR3YWVLRDdqZHhmc2FzTE9R0gFbQVVfeXFMTktXWEIxaDdhcmpTM3BEYWdmRFhSS2dMOXBnNWFUejA4ejY5MDJfUlBpZHN1TEFvcVdscF8yeVVBS3YzU3pKb05wR1l3S0xyVHFOYkNSRHlMNVRUOA?oc=5": "2026-12-07T06:31:38.857220+09:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZzQ2a0FON0VsYl9MNFV5M3V2dFE2Szl5WGF2Ty1zVUJQR3FCbTFhV0VZckxuMnZoeXU4WWZOQjZnaXBhYnJMeTB1b1RzSEdMeFo3Y1dxcndSb0dta1g5enR3VGtNWUlhV0V4bA?oc=5": "2026-12-07T06:31:38.857220+09:00",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xV05OODRQdk1zMHRpWDhMeGVGMlg2bFU0ZkhMb0h5T01zSjBtSXdUQ2lBRXdYSXFLOHBjaUJBUDhxX2ZJM1plNGpoZmlua3YzNHhaZ0d6NHN0NmtScHVlaFV0LXRkejR1ZUtiMzFhTjFlZklKS0dTOXVxYVh1OTA?oc=5": "2026-12-07T06:31:38.857220+09:00",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zR25GWXprVC1IX2R0UEhpMTU0Z242N0NyXzRVVExKX3pJTHJ6NzJ2NDBvMVRvbEtSUmd4emp0VnBEMXRLa2xOdGhJZDFPYzc0TDB4MUpuLUF3bFllT0twQmloYWd3UlhqVEVubg?oc=5": "2026-12-07T06:31:38.857220+09:00"
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zR25GWXprVC1IX2R0UEhpMTU0Z242N0NyXzRVVExKX3pJTHJ6NzJ2NDBvMVRvbEtSUmd4emp0VnBEMXRLa2xOdGhJZDFPYzc0TDB4MUpuLUF3bFllT0twQmloYWd3UlhqVEVubg?oc=5": "2026-12-07T06:31:38.857220+09:00",
+    "https://www.itmedia.co.jp/news/article/2612/07/2000003755/": "2026-12-07T11:28:19.078641+09:00",
+    "https://www.itmedia.co.jp/news/article/2612/06/2000003749/": "2026-12-07T11:28:19.078641+09:00",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XMDM1NFI5Yy1uTDRuS2t0NEtKY3lQS1Zzc0hNUlc4MkxHR1NZNmFSSXdYa0J5Smp5VUUyX0FmLWhkRGJPWmJJX2FKUWlxQlE1blJuSUtUX0tWWk4xRVFLXzcwSmg4WkgybWc?oc=5": "2026-12-07T11:28:19.078641+09:00"
   }
 }
