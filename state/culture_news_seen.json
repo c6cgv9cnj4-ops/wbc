@@ -1,10 +1,5 @@
 {
   "seen_urls": {
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmg0b0UyZzNjWENodFBFZVRZU3ZjT05JMVdSRzRGMF81SHZMVG12d3hUQTJwQnBQMVlNS1J4aF9rMFE2SGMtc045N0ZKZmEzUENDVnhoR3NsQlppSU1zV2QzaEQxcmlRUlR0cDBGdGlsZUJxZjB4MExSUTZCV3F5bzNtWkV5YTJjS2J2U1hPNnhZWHVy?oc=5": "2026-11-24T06:34:20.362803+09:00",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxORGtUNWFTZHE1cDhieWdSSkJRXzNwaDBKWmRQNTFaY2RsMFFXTm10OVlINmZVcGdNdlpzbXB5cFp3RTZnb1l1NDFSMkhfNUtmMjJHVFczaUphMkRxSGZMWldxV0lhR1Q0SExqZXdhYmRrTDFTM1FzM1FXSGhVcnZCbkhnM3JJczNPUnhMd3g4RHJBZw?oc=5": "2026-11-24T06:34:20.362803+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DWW5VQ19QanVtY2pyVzNYNFJMQklLRUxGNzg1LVl6QkFpUWJEWktHZHhqUFZLaXBuaWhSODE4NnpPbnVoQl9JN2tfQTB4SEVyYTZELUVvRmFid2k5Zzg2aUdhblFfM3lX?oc=5": "2026-11-24T06:34:20.362803+09:00",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE10RlZCeVFJRGhfeXc4bFhpZm5XeXdvbVhfcU10dHE1TzFvR2dhQ0xVeU5LU2QtWlJMOXdBSHl1em1fQ3JONXJlVVlLVzRZaWtVb0ppUTlFTjgwXzZSaEt3TURVXzJKUXNPQlhTdHNBNXBqdkZC?oc=5": "2026-11-24T06:34:20.362803+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iWDR0M3l1Xy1WRXJ6ckRDaGtCb1A4V3lsMkp4aXIxaUN3MkI5SDRpTGlocnd1MjVrRWxlNUJjLTd0Z1A2ZWRNWWFzajlpRENJRWF6eTFodXFMVW9kVi1LUVJvcUJiaERY?oc=5": "2026-11-24T06:34:20.362803+09:00",
     "https://gigazine.net/news/20261124-openai-perplexity/": "2026-11-24T14:18:02.708920+09:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FYjZBNmhMekZGdVJSWmduRy1oNDJUN0JLckhQc3lHem5WZGhRQkhMbUhLcUZNNDFyNm9RNjhzWHdWUjZyMlVCTUlaakE3MlQ5WUN1ZHVoV1BqcjlFOEw4R2thVXpUZGNt?oc=5": "2026-11-24T14:18:02.708920+09:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqT0s4TmNPMEdNNWZTV2ZHcERJczFLLVdJWDgtODRqNTJMUTlUcnVTZVh1X1ZWWFRtM3NnMWs0dWxIbkxsUUdxUlRwZ1QwblJOVnZzQjNPR0JjUHVZY2lTOWZfazE2T0ha?oc=5": "2026-11-24T14:18:02.708920+09:00",
@@ -182,6 +177,13 @@
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zR25GWXprVC1IX2R0UEhpMTU0Z242N0NyXzRVVExKX3pJTHJ6NzJ2NDBvMVRvbEtSUmd4emp0VnBEMXRLa2xOdGhJZDFPYzc0TDB4MUpuLUF3bFllT0twQmloYWd3UlhqVEVubg?oc=5": "2026-12-07T06:31:38.857220+09:00",
     "https://www.itmedia.co.jp/news/article/2612/07/2000003755/": "2026-12-07T11:28:19.078641+09:00",
     "https://www.itmedia.co.jp/news/article/2612/06/2000003749/": "2026-12-07T11:28:19.078641+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XMDM1NFI5Yy1uTDRuS2t0NEtKY3lQS1Zzc0hNUlc4MkxHR1NZNmFSSXdYa0J5Smp5VUUyX0FmLWhkRGJPWmJJX2FKUWlxQlE1blJuSUtUX0tWWk4xRVFLXzcwSmg4WkgybWc?oc=5": "2026-12-07T11:28:19.078641+09:00"
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XMDM1NFI5Yy1uTDRuS2t0NEtKY3lQS1Zzc0hNUlc4MkxHR1NZNmFSSXdYa0J5Smp5VUUyX0FmLWhkRGJPWmJJX2FKUWlxQlE1blJuSUtUX0tWWk4xRVFLXzcwSmg4WkgybWc?oc=5": "2026-12-07T11:28:19.078641+09:00",
+    "https://gigazine.net/news/20261207-google-mozilla-p-256/": "2026-12-08T06:34:35.891890+09:00",
+    "https://gigazine.net/news/20261207-openai-khovanov-homology/": "2026-12-08T06:34:35.891890+09:00",
+    "https://gigazine.net/news/20261207-microsoft-sico-gui/": "2026-12-08T06:34:35.891890+09:00",
+    "https://gigazine.net/news/20261207-apple-build-app-store-ai-agents/": "2026-12-08T06:34:35.891890+09:00",
+    "https://gigazine.net/news/20261207-nsa-ai-cryptography/": "2026-12-08T06:34:35.891890+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ITWhSY2VocDh3Zmc3cTRreEppMzFXcjBaeFRIc3RhSlRuZWNUVUEtWC1RMTVYbU9jSktSdUl6alBub0RDT0VJeW9fTnZvcldsem02VU1odi1YUXJUZ0s1Z0xZdXFYa3BX?oc=5": "2026-12-08T06:34:35.891890+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41Y1d4RGZMUXVvUGI2ZVh5RVdRaXR5YXF6NVpyQ1hZcXZwdVFlTlhCdDVIVkgySUVReVJCUklaZ1Y4LV82b2h1V3cxSzdCbjVybFIweG9URkRqSllKN3pVTTBLSVgwOWlp?oc=5": "2026-12-08T06:34:35.891890+09:00"
   }
 }
