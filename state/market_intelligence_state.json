@@ -1,16 +1,5 @@
 {
   "seen": {
-    "http://www.boj.or.jp/statistics/market/short/call/call.xlsx": "2026-11-10T02:27:05.126988+09:00",
-    "http://www.boj.or.jp/research/research_data/cai/index.htm": "2026-11-10T02:27:05.126988+09:00",
-    "https://www.jpx.co.jp/news/2020/20261109-01.html": "2026-11-10T02:27:05.126988+09:00",
-    "https://www.jpx.co.jp/news/6030/20261109-01.html": "2026-11-10T02:27:05.126988+09:00",
-    "https://www.jpx.co.jp/news/1021/20261109-19.html": "2026-11-10T02:27:05.126988+09:00",
-    "https://www.jpx.co.jp/news/1021/20261109-12.html": "2026-11-10T02:27:05.126988+09:00",
-    "https://www.jpx.co.jp/news/1030/20261109-01.html": "2026-11-10T02:27:05.126988+09:00",
-    "https://www.jpx.co.jp/news/1031/20261109_01.html": "2026-11-10T02:27:05.126988+09:00",
-    "https://www.jpx.co.jp/news/2041/20261109-01.html": "2026-11-10T02:27:05.126988+09:00",
-    "https://www.fsa.go.jp/news/r8/hoken/20261109/20261109.html": "2026-11-10T02:27:05.126988+09:00",
-    "https://www.fsa.go.jp/news/r8/sonota/20261109.html": "2026-11-10T02:27:05.126988+09:00",
     "http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261030.pdf": "2026-11-10T11:56:45.274024+09:00",
     "http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2610.pdf": "2026-11-10T11:56:45.274024+09:00",
     "https://www.fsa.go.jp/ordinary/chuui/highrisk.html": "2026-11-10T11:56:45.274024+09:00",
@@ -225,6 +214,9 @@
     "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm": "2026-12-09T04:29:46.673727+09:00",
     "https://www.jpx.co.jp/corporate/news/news-releases/1030/20261208-01.html": "2026-12-09T04:29:46.673727+09:00",
     "https://www.jpx.co.jp/news/1030/20261208-01.html": "2026-12-09T04:29:46.673727+09:00",
-    "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf": "2026-12-09T14:06:41.635225+09:00"
+    "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf": "2026-12-09T14:06:41.635225+09:00",
+    "https://www.jpx.co.jp/corporate/news/news-releases/1120/20261209-01.html": "2026-12-10T07:24:18.019102+09:00",
+    "https://www.jpx.co.jp/news/1030/20261209-01.html": "2026-12-10T07:24:18.019102+09:00",
+    "https://www.jpx.co.jp/news/1021/20261209-11.html": "2026-12-10T07:24:18.019102+09:00"
   }
 }
