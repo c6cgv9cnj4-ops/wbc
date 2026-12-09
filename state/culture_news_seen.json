@@ -1,15 +1,5 @@
 {
   "seen_urls": {
-    "https://gigazine.net/news/20261124-what-comes-after-agi/": "2026-11-25T06:33:35.027794+09:00",
-    "https://gigazine.net/news/20261124-superintelligence-is-arriving/": "2026-11-25T06:33:35.027794+09:00",
-    "https://postcoffee.co/magazine/coffee/coffee-showroom-specialty-coffee/": "2026-11-25T06:33:35.027794+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hWVJmWkRLYU1EaDBBdHo0RmpkMVVmX3BCcE9OVWZBdVIyMVcyaWRHU3JfaHZINWdReURRZnp4aFZwQWxYTk9LMjNwcy01Vld2aHQ1LUNVMFFxUmdyQk4xby1sWktEOFdB?oc=5": "2026-11-25T06:33:35.027794+09:00",
-    "https://www.itmedia.co.jp/news/article/2611/25/2000003430/": "2026-11-25T13:06:40.559257+09:00",
-    "https://gigazine.net/news/20261125-openai-gpt-6-protein/": "2026-11-25T13:06:40.559257+09:00",
-    "https://gigazine.net/news/20261125-anthropic-ai-data-centers-fossil-fuels/": "2026-11-25T13:06:40.559257+09:00",
-    "https://gigazine.net/news/20261124-google-ai-tv-channel/": "2026-11-25T13:06:40.559257+09:00",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wVGV2TXRBYjFGalprMGZYTUd0Y1JyLVZGR1BDbWJJTWE3WTlKWmlXVHZHR1lfMFgteXVzTWdaNEwzSDE0TGVuVml6QTdBNVNmZHVScTFBQ3hIeWdGNVFCZy1wZ3pramNKODJadjFGeWY1TTl4QWVLY2hn?oc=5": "2026-11-25T13:06:40.559257+09:00",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLOWZtLWhncE1jNE55ZmxBbzVvYVM3MFZMRFUtUG9qNm9sQjlhaWNHRjhFcTdUbXoteURmSE1mT0JVSk1BSHdFd2xkNHdiNzZvM0pkWjNSQk1YYndGZFpOaHQzbHI2QmwwOGtz?oc=5": "2026-11-25T13:06:40.559257+09:00",
     "https://www.itmedia.co.jp/news/article/2611/26/2000003474/": "2026-11-26T12:30:36.582600+09:00",
     "https://www.itmedia.co.jp/news/article/2611/26/2000003473/": "2026-11-26T12:30:36.582600+09:00",
     "https://www.itmedia.co.jp/news/article/2611/26/2000003472/": "2026-11-26T12:30:36.582600+09:00",
@@ -190,6 +180,12 @@
     "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE42NzlodFd4M0JsNk5HdHlVVUJKTUVvNFhMU2ZtUDgyZFE0YU0yVTF2YWxGZm5nVjctNmZOTDVXSFZwMHM?oc=5": "2026-12-08T16:04:56.917837+09:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YS014TUU0TTdSd0ZmVVF6TG5UZmtscjlBaUNpNjJxQmVFcTRyd05OZUJKaWctTXpZX2JMQnNMSWVGY2FjX0R0NHFFN1lMTzVjQUVwMnFkaUVtWmFPZXF4M25IR0czd1Rf?oc=5": "2026-12-08T16:04:56.917837+09:00",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QMk53cTN3YkJnOGgwN1gwcVJQTGdnMXA4SXo3N2d6VWpyNXdpaVlucEVBYnRzRVNsSU5uNmRRcDBQX2FUdXhFd3RqcWktTTJxUVpJTG5EeDdpWFU4dzJORlRIZ01fdXpfa3c?oc=5": "2026-12-08T16:04:56.917837+09:00",
-    "https://gigazine.net/news/20261209-bitter-lesson-for-agent-memory/": "2026-12-09T06:33:14.428133+09:00"
+    "https://gigazine.net/news/20261209-bitter-lesson-for-agent-memory/": "2026-12-09T06:33:14.428133+09:00",
+    "https://www.itmedia.co.jp/news/article/2612/08/2000003808/": "2026-12-09T14:37:55.840290+09:00",
+    "https://gigazine.net/news/20261209-openai-scramble-stop-ai-rogue-misalignment/": "2026-12-09T14:37:55.840290+09:00",
+    "https://gigazine.net/news/20261209-update-aware-reasoning-internal-openai-model/": "2026-12-09T14:37:55.840290+09:00",
+    "https://gigazine.net/news/20261208-interoperable-context/": "2026-12-09T14:37:55.840290+09:00",
+    "https://postcoffee.co/magazine/coffee/coffee-showroom-specialty-coffee/": "2026-12-09T14:37:55.840290+09:00",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wVGV2TXRBYjFGalprMGZYTUd0Y1JyLVZGR1BDbWJJTWE3WTlKWmlXVHZHR1lfMFgteXVzTWdaNEwzSDE0TGVuVml6QTdBNVNmZHVScTFBQ3hIeWdGNVFCZy1wZ3pramNKODJadjFGeWY1TTl4QWVLY2hn?oc=5": "2026-12-09T14:37:55.840290+09:00"
   }
 }
