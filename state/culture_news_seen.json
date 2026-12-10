@@ -1,11 +1,5 @@
 {
   "seen_urls": {
-    "https://www.itmedia.co.jp/news/article/2611/26/2000003474/": "2026-11-26T12:30:36.582600+09:00",
-    "https://www.itmedia.co.jp/news/article/2611/26/2000003473/": "2026-11-26T12:30:36.582600+09:00",
-    "https://www.itmedia.co.jp/news/article/2611/26/2000003472/": "2026-11-26T12:30:36.582600+09:00",
-    "https://www.itmedia.co.jp/news/article/2611/26/2000003446/": "2026-11-26T12:30:36.582600+09:00",
-    "https://www.itmedia.co.jp/news/article/2611/26/2000003469/": "2026-11-26T12:30:36.582600+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55WXlEMTdMekdzNEwzWG9BMEpicWRJUHZralBLc1dzbUFsb1lmcjJaTWEycTl1UTVBVXEyQ0ZTTnNtQzl1aVB5cVZ0VFd5MkpYMFNmbWNsZkJ3NzB1ZnZmenNYeVp6YlF5?oc=5": "2026-11-26T12:30:36.582600+09:00",
     "https://gigazine.net/news/20261126-dario-amodei-ai-human/": "2026-11-27T06:32:01.935622+09:00",
     "https://gigazine.net/news/20261126-openai-matrix-multiplication/": "2026-11-27T06:32:01.935622+09:00",
     "https://gigazine.net/news/20261126-cogentic-6-research-papers/": "2026-11-27T06:32:01.935622+09:00",
@@ -191,6 +185,14 @@
     "https://www.itmedia.co.jp/news/article/2612/09/2000003820/": "2026-12-10T06:30:54.115729+09:00",
     "https://www.itmedia.co.jp/news/article/2612/08/2000003743/": "2026-12-10T06:30:54.115729+09:00",
     "https://gigazine.net/news/20261209-claude-math-statements/": "2026-12-10T06:30:54.115729+09:00",
-    "https://gigazine.net/news/20261209-restricting-llm-cryptography-research-bad/": "2026-12-10T06:30:54.115729+09:00"
+    "https://gigazine.net/news/20261209-restricting-llm-cryptography-research-bad/": "2026-12-10T06:30:54.115729+09:00",
+    "https://www.itmedia.co.jp/news/article/2612/10/2000003912/": "2026-12-10T18:28:10.943492+09:00",
+    "https://gigazine.net/news/20261210-mazda-openai-automotive-design/": "2026-12-10T18:28:10.943492+09:00",
+    "https://gigazine.net/news/20261210-microsoft-ai-safety-cant-wait/": "2026-12-10T18:28:10.943492+09:00",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE00N1NhNVNIQWVha0pUalJFUy1rRXNpSWpwc2pIT01pN1ZPQlJUSzVsWWxnNUIxTUxLX1hqeFZkNmxNZngxdkIxU2NxOEp5Q0FtUlo5RUI1SlZKeFN3S2VnY2E2Rk1YNjlNMWtPMUdjakpla2c3YThLUlh3?oc=5": "2026-12-10T18:28:10.943492+09:00",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVSkJoaExLTk1HallRMm9Ga3lpR09wc2tNRGFGTXFILU5lTE1zc0JaNFk3VWVOR0VFdWxUNUZuTm9WaWtVeTF1QUg1U2N0QWtMYWU3bzBIVjhjbEVrWkF2VGRfU240OFJadFBvWkhQOXFja1U0bEJYYnpZS2U?oc=5": "2026-12-10T18:28:10.943492+09:00",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRakVUWGRlR3V1aTZ1T3dqcU1KUnAwRmc3Ujc4eU1OSlU5YWdObzAtcWZyVEZ2RHpweVY4dU5qaXBpMHIyeGpDdzZsb2libHo2VDFRc3J2Y2FqQWE1cko1Xw?oc=5": "2026-12-10T18:28:10.943492+09:00",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GT21XM0FmeXhIN1hpR2Q5MUxBUVZrWTNtVEpoWTNxa0lsTXM0eURLVXhNT2Juc04xS3VycTNQaGdQT1A1S1JNWktzWmxfTFcwcVY0Tkd0WUY?oc=5": "2026-12-10T18:28:10.943492+09:00",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLWVNNURxbnZ1NXFvRGhHZDZ6U1RQR1FuVTZKUDhfa2oxbU5rdFRzVWI3dU9QZWR3T1ZLX1h4ODlyNFkzeTA1SWZycFRObHVNODdIM2pzWF9wUjBYQzBraFRadl90anVoYnRYUG5wbXBwdUoybjJOZzFtOGJCdWlKcll3bDVhT2k5M0prcTlaZ3NxUQ?oc=5": "2026-12-10T18:28:10.943492+09:00"
   }
 }
