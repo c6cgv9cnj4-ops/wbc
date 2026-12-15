@@ -104,7 +104,8 @@
     "https://www.badspi.jp/202612131623/?utm_source=rss&utm_medium=rss&utm_campaign=202612131623": "2026-12-13T18:01:38.265411+09:00",
     "https://www.badspi.jp/202612140042/?utm_source=rss&utm_medium=rss&utm_campaign=202612140042": "2026-12-14T06:34:30.491200+09:00",
     "https://www.badspi.jp/202612142219/?utm_source=rss&utm_medium=rss&utm_campaign=202612142219": "2026-12-15T06:34:29.084160+09:00",
-    "https://www.badspi.jp/202612142102/?utm_source=rss&utm_medium=rss&utm_campaign=202612142102": "2026-12-15T06:34:29.084160+09:00"
+    "https://www.badspi.jp/202612142102/?utm_source=rss&utm_medium=rss&utm_campaign=202612142102": "2026-12-15T06:34:29.084160+09:00",
+    "https://www.badspi.jp/202612151112/?utm_source=rss&utm_medium=rss&utm_campaign=202612151112": "2026-12-16T00:20:36.168030+09:00"
   },
   "seen_national_summaries": {
     "https://www.sposoku.com/interhigh-badminton/::優勝：ふたば未来学園(福島)準優勝：埼玉栄(埼玉)第三位：東大阪大柏原(大阪)、高岡第一(富山)": "2026-11-05T06:32:58.123129+09:00",
@@ -286,7 +287,8 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNejhReWFqaTBlbUdOTG9JVXZ1ZHF6dG9LZHlyYlRqTk5oTnNGZ1FadFJOakhveU90RGprSzk5OXlZS0tIamZlNjhxWjFpeDR4a1BOZm0yZzB6dzExVmdGZ3BWOFBOX3AyMzYwZU5yNXVDLU9SeFJsWW1oRnNNQkhGN2FOV0NYOHFrdjBPTlBpS1pnRVBUUGliMXhIeU5wdmc?oc=5": "2026-12-11T19:50:19.418521+09:00",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iN21jcmN2NU5hcnhjcEZoOUtjVjAxQWtQalh1cU96WTNJT0pvbmNfUy1OVnFhWUdQdHJyenhOWUtkY0gwSXZWV1lrNWJaeDFFZmp6eldPZjBYR0x3YWFyNjRWOWhYQVlyU29yT0YwZTBSSXJxa3VMN2VvZmRNdUE?oc=5": "2026-12-14T18:26:33.786551+09:00",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ScnF3Zy1xMmoxcUUyM0pHM0g4SEY0bm5jYzBVYUlqaHN1OHc0U01EcU5RZmFFMURWQ0RsVXBKSmplam5JVmlJTUh2TktxWWFiNjJZ?oc=5": "2026-12-15T06:34:29.084160+09:00",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrZ2xhMWkxSUNsbjFNMWpOMVRRRVhUakRKWEpKUnp2NE1FRUxzUUNMeUl2QnlZSVJZVENTWm5iSVlFRWlUakQ2TTNfYUlxRlpLdXdxQ1lObm9KU0FGMnlBM2NYNzJwNzR5STJmcHBoa9IBdEFVX3lxTE9fWTUtMEFUVHNIZHNqNUZPN3JsaWR2R3M3TnVhdHJCZE5JX3lmZ3o3M0NYSGQ5am5aSWx1VEl1NEYwM2NCR3VISEZPSnZ0UVZVMVhqUEtKWTUwd0RpMnVtTkxtaHFJbFJzNWZ1Z0FETWo3SGFl?oc=5": "2026-12-15T06:34:29.084160+09:00"
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrZ2xhMWkxSUNsbjFNMWpOMVRRRVhUakRKWEpKUnp2NE1FRUxzUUNMeUl2QnlZSVJZVENTWm5iSVlFRWlUakQ2TTNfYUlxRlpLdXdxQ1lObm9KU0FGMnlBM2NYNzJwNzR5STJmcHBoa9IBdEFVX3lxTE9fWTUtMEFUVHNIZHNqNUZPN3JsaWR2R3M3TnVhdHJCZE5JX3lmZ3o3M0NYSGQ5am5aSWx1VEl1NEYwM2NCR3VISEZPSnZ0UVZVMVhqUEtKWTUwd0RpMnVtTkxtaHFJbFJzNWZ1Z0FETWo3SGFl?oc=5": "2026-12-15T06:34:29.084160+09:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KQjJQUWU3bjNYUllyRGhTZWNIUklfamp1UE1tZWRFTVhBYzdSb1ZTMUFjdHdRRTVIQ1lQWGRfa1dMam1UNXpqVnNzNExlRVhKbTlqZnZnWjVhdw?oc=5": "2026-12-16T00:20:36.168030+09:00"
   },
   "seen_nba_result_ids": {
     "853": "2026-11-06T06:30:56.401852+09:00",
@@ -323,12 +325,24 @@
   "digest_pool": {
     "matches": [],
     "summaries": [],
-    "badspi": [],
-    "gnews": [],
+    "badspi": [
+      {
+        "title": "【ワールドツアーファイナルズ2026】「グループリーグを突破できたのは、本当によかった」（古賀＆齋藤）＜選手コメント-4＞",
+        "url": "https://www.badspi.jp/202612151112/?utm_source=rss&utm_medium=rss&utm_campaign=202612151112",
+        "published": "2026-12-15T11:13:21+09:00"
+      }
+    ],
+    "gnews": [
+      {
+        "title": "2026年度バドミントン日本代表オーセンティックユニフォーム「楽天市場」内で12月1日（火）12:00より再販売開始！",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KQjJQUWU3bjNYUllyRGhTZWNIUklfamp1UE1tZWRFTVhBYzdSb1ZTMUFjdHdRRTVIQ1lQWGRfa1dMam1UNXpqVnNzNExlRVhKbTlqZnZnWjVhdw?oc=5",
+        "published": "2026-11-30T17:00:00+09:00"
+      }
+    ],
     "nba": []
   },
   "wr_rankings": {
-    "updated_at": "2026-12-14T18:26:33.786551+09:00",
+    "updated_at": "2026-12-16T00:20:36.168030+09:00",
     "data": {
       "クンラブットビチットサーン": 1,
       "KUNLAVUTVITIDSARN": 1,
