@@ -1,19 +1,5 @@
 {
   "seen_urls": {
-    "https://nobi.com/jp/entry-1267.html": "2026-12-02T06:34:55.356522+09:00",
-    "https://nobi.com/jp/entry-1265.html": "2026-12-02T06:34:55.356522+09:00",
-    "https://nobi.com/jp/products_design/tech/entry-1264.html": "2026-12-02T06:34:55.356522+09:00",
-    "https://gigazine.net/news/20261201-apple-escalates-openai-lawsuit-cloned-work-mac/": "2026-12-02T06:34:55.356522+09:00",
-    "https://gigazine.net/news/20261201-anthropic-dario-amodei-principles/": "2026-12-02T06:34:55.356522+09:00",
-    "https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/": "2026-12-02T06:34:55.356522+09:00",
-    "https://gigazine.net/news/20261201-openai-ai-control/": "2026-12-02T06:34:55.356522+09:00",
-    "https://gigazine.net/news/20261201-amazon-aws-quick-office-suite/": "2026-12-02T06:34:55.356522+09:00",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE40d1EyRnYxNkRVbzMwWUhyWXZjWm8wVktPTC13czJtRWtYMUFIdGw0NENFaEtyTzRWRV9zQ3RaakNNNlRIbnYyc0xqSTNfcFdFblVZcnFrQmRXRzl2UHF0b2ZXV1gwcFBNQVBBR1IxTmFkV05K?oc=5": "2026-12-02T06:34:55.356522+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QbDZ0TDFDdEcweXpOSnVDY0JmaFE5ZW85RmhfLXlCdzJNSXJzaFIzdWVPaE1qaFFCNmE3alpvWC1XZVFTZU5kYkd0QWlmT0FOck4ya2hBTFdmMTljWWxDWnZKMk1IQUhi?oc=5": "2026-12-02T06:34:55.356522+09:00",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BVXJJU005LWkwV2lYTkVVNThtNDRSZlhMWXI5Q2E5VkdBU2dnNXlpWHF0Rmh2VC05ZVFIa1U2R0NMZUpZeW5QSHpJR1c?oc=5": "2026-12-02T06:34:55.356522+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQ1E4Ry1qazJIandMV0toVGpBUDJydE9wb3VrdU9PUVZsSTlfZElfYll4N05FU1ZMbVhFOVJwUHl0VDBxQ0w3aUo1bWJIbG1MaFJvZFUxVHR2WTkyNEVjcnFta3pBRjBn?oc=5": "2026-12-02T06:34:55.356522+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHd21lUVQxS1U4YUtTQlNxVU5jOGlOOXpWekhQVjRZSnB6ZUdQX0x5NFVWaFVxV01TSGFzTGxOeDhaQ0xPMm1fYWUweUd1NElOU3JJYk5jUVlaY3AxRmJPaG0wWWV5TnFu?oc=5": "2026-12-02T06:34:55.356522+09:00",
-    "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9OWWRMMmRFb1JURlREM2RNRXloZFlickFNSUE3RHppOGx2UDlqOVlrMGtKenNDQW9sdThHOQ?oc=5": "2026-12-02T06:34:55.356522+09:00",
     "https://www.itmedia.co.jp/news/article/2612/03/2000003655/": "2026-12-03T01:45:30.872933+09:00",
     "https://www.itmedia.co.jp/news/article/2612/02/2000003654/": "2026-12-03T01:45:30.872933+09:00",
     "https://www.itmedia.co.jp/news/article/2612/02/2000003647/": "2026-12-03T01:45:30.872933+09:00",
@@ -213,6 +199,16 @@
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wS29PWUYxVUd1dXVNbDFleTVrNUdHQnBUWFBabHd2dEw3VWVySS1ZRmlCMXFsQkExX0gwWnRpdnlMdlktSjIyelNITld6aGw3VExVQ3V0MWQ?oc=5": "2026-12-16T06:31:03.593632+09:00",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE5waE54ZjdJUENyVWYzLU9FQmhEbm9PUmRVcHZBeWFnS214dGhzblVmcFNNeHlBMkw2YkdHajRKM1FhT1p2Z21NRHdKNW14MndCTTVyNVE4d1dMSXhBZWRYTXBack53aEhJRUE?oc=5": "2026-12-16T06:31:03.593632+09:00",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMldGT3RBcDZTcFcwWnliN2FrYXlxZ1RSRnNmeTV1R3Z2R2hXRHpxenA1UThZTHRtZHFWazNMUzZpdHp3SGdaVDJ1bm1ON0ZlaFpDV3dWc0cwclVPVWpITkU0ZDdnSkQ5YmJZYXhFa1dOR29qQ1NzUDlBbDRKS0Fhd2ZWVGpaa1RiSVdYOW5ZUkd1dGFIT1JVVHFPTDVHdXEzZHc?oc=5": "2026-12-16T06:31:03.593632+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4SnR4cmxpU1A1WEl4NFhMNkVJMnUtOFlKci0xSk5xMWx0NzRhbEhiRHFwQVphODVPUFlnU0szZUZWYmEzS2xTdmpoclBQa3dFU1FaTDRYMXlBYmt6MnV5SHZ4ZnR5eHBoY1E?oc=5": "2026-12-16T06:31:03.593632+09:00"
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4SnR4cmxpU1A1WEl4NFhMNkVJMnUtOFlKci0xSk5xMWx0NzRhbEhiRHFwQVphODVPUFlnU0szZUZWYmEzS2xTdmpoclBQa3dFU1FaTDRYMXlBYmt6MnV5SHZ4ZnR5eHBoY1E?oc=5": "2026-12-16T06:31:03.593632+09:00",
+    "https://nobi.com/jp/entry-1267.html": "2026-12-16T18:29:15.655367+09:00",
+    "https://nobi.com/jp/entry-1265.html": "2026-12-16T18:29:15.655367+09:00",
+    "https://nobi.com/jp/products_design/tech/entry-1264.html": "2026-12-16T18:29:15.655367+09:00",
+    "https://gigazine.net/news/20261216-anthropic-economic-index-december-2026/": "2026-12-16T18:29:15.655367+09:00",
+    "https://gigazine.net/news/20261216-jalapeno-agentx-benchmark/": "2026-12-16T18:29:15.655367+09:00",
+    "https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/": "2026-12-16T18:29:15.655367+09:00",
+    "https://gigazine.net/news/20261216-anthropic-ai-work/": "2026-12-16T18:29:15.655367+09:00",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BVXJJU005LWkwV2lYTkVVNThtNDRSZlhMWXI5Q2E5VkdBU2dnNXlpWHF0Rmh2VC05ZVFIa1U2R0NMZUpZeW5QSHpJR1c?oc=5": "2026-12-16T18:29:15.655367+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QbDZ0TDFDdEcweXpOSnVDY0JmaFE5ZW85RmhfLXlCdzJNSXJzaFIzdWVPaE1qaFFCNmE3alpvWC1XZVFTZU5kYkd0QWlmT0FOck4ya2hBTFdmMTljWWxDWnZKMk1IQUhi?oc=5": "2026-12-16T18:29:15.655367+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQ1E4Ry1qazJIandMV0toVGpBUDJydE9wb3VrdU9PUVZsSTlfZElfYll4N05FU1ZMbVhFOVJwUHl0VDBxQ0w3aUo1bWJIbG1MaFJvZFUxVHR2WTkyNEVjcnFta3pBRjBn?oc=5": "2026-12-16T18:29:15.655367+09:00"
   }
 }
