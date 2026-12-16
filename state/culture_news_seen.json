@@ -1,15 +1,5 @@
 {
   "seen_urls": {
-    "https://www.itmedia.co.jp/news/article/2612/03/2000003655/": "2026-12-03T01:45:30.872933+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/02/2000003654/": "2026-12-03T01:45:30.872933+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/02/2000003647/": "2026-12-03T01:45:30.872933+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/02/2000003646/": "2026-12-03T01:45:30.872933+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/02/2000003645/": "2026-12-03T01:45:30.872933+09:00",
-    "https://postcoffee.co/magazine/coffee/enjoy-new-coffee/": "2026-12-03T01:45:30.872933+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uUjk3elhPNTJ4U1NZeE5jMFkxWEJJSjRqVDVyWUs0bmZ3NmRqMzMtdTlteDA3NkY3Qk1tRU41SkhRb3YybzdvVUYxRlhka2hTY3V0a0E2bjk5eTJwUnBSUzBRU0NVTGZMRkE?oc=5": "2026-12-03T01:45:30.872933+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82ZkZqOWJ6MjZxcHJwSEJvNWpHNnoxVUJVVUpPU3U0bE1sUHlrX01xZnlYekVPY1E1dk9rc3dMQlpMOHoyVFBac2ppcDlwLXY2eFdyVFhSVGtLdFd2TV95TVZ2QTBHd1hp?oc=5": "2026-12-03T01:45:30.872933+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xdW5LUVBGdk9WcXRfTDRFQjlBVURHcndrUXFmcERUVG5pdGZkY0EyejRRQWpCTWlmVTB3ZFF2WHFUZTlfRnQ0TTlnYkJPWXNtYW10WlFhbUk1M3F2SC1QMWZaNkttcHMy?oc=5": "2026-12-03T01:45:30.872933+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5idlhuSTlLU1Y1OGw5eGNiamVNZXpLc0swWGxQbmFZMTYxNEdLbEJjcXRia3V5WVJxc1RheFhDWXF4azNPUlpWLThrVHJ0empDcmc4VUc4M1hWanF1RS11OUFObHNGTXlj?oc=5": "2026-12-03T01:45:30.872933+09:00",
     "https://www.itmedia.co.jp/news/article/2612/02/2000003640/": "2026-12-03T06:35:27.274633+09:00",
     "https://www.itmedia.co.jp/news/article/2612/02/2000003639/": "2026-12-03T06:35:27.274633+09:00",
     "https://www.itmedia.co.jp/news/article/2612/02/2000003635/": "2026-12-03T06:35:27.274633+09:00",
@@ -209,6 +199,10 @@
     "https://gigazine.net/news/20261216-anthropic-ai-work/": "2026-12-16T18:29:15.655367+09:00",
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BVXJJU005LWkwV2lYTkVVNThtNDRSZlhMWXI5Q2E5VkdBU2dnNXlpWHF0Rmh2VC05ZVFIa1U2R0NMZUpZeW5QSHpJR1c?oc=5": "2026-12-16T18:29:15.655367+09:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QbDZ0TDFDdEcweXpOSnVDY0JmaFE5ZW85RmhfLXlCdzJNSXJzaFIzdWVPaE1qaFFCNmE3alpvWC1XZVFTZU5kYkd0QWlmT0FOck4ya2hBTFdmMTljWWxDWnZKMk1IQUhi?oc=5": "2026-12-16T18:29:15.655367+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQ1E4Ry1qazJIandMV0toVGpBUDJydE9wb3VrdU9PUVZsSTlfZElfYll4N05FU1ZMbVhFOVJwUHl0VDBxQ0w3aUo1bWJIbG1MaFJvZFUxVHR2WTkyNEVjcnFta3pBRjBn?oc=5": "2026-12-16T18:29:15.655367+09:00"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQ1E4Ry1qazJIandMV0toVGpBUDJydE9wb3VrdU9PUVZsSTlfZElfYll4N05FU1ZMbVhFOVJwUHl0VDBxQ0w3aUo1bWJIbG1MaFJvZFUxVHR2WTkyNEVjcnFta3pBRjBn?oc=5": "2026-12-16T18:29:15.655367+09:00",
+    "https://gigazine.net/news/20261216-anthropic-policy-principles/": "2026-12-17T06:33:38.991344+09:00",
+    "https://gigazine.net/news/20261216-openai-preserving-human-understanding/": "2026-12-17T06:33:38.991344+09:00",
+    "https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/": "2026-12-17T06:33:38.991344+09:00",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uUjk3elhPNTJ4U1NZeE5jMFkxWEJJSjRqVDVyWUs0bmZ3NmRqMzMtdTlteDA3NkY3Qk1tRU41SkhRb3YybzdvVUYxRlhka2hTY3V0a0E2bjk5eTJwUnBSUzBRU0NVTGZMRkE?oc=5": "2026-12-17T06:33:38.991344+09:00"
   }
 }
