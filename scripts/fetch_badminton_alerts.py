@@ -83,9 +83,9 @@ state/oshi_news_seen.jsonとキー空間が完全に分かれた別ファイル�
 
 火曜18:00 JST 日本勢ランキングダイジェスト(2026-09-06追加):
   BWF世界ランキングは日曜の大会終了を受け毎週火曜午後に公式更新される
-  ため、is_weekly_ranking_check_time()で火曜18:00 JST台を検知する
-  (day帯の15分間隔cronが18:00ちょうども含むため専用cronは追加していない。
-  state["last_weekly_ranking_check_date"]で週1回だけに制御)。
+  ため、火曜18:00 JSTを週の起点とし、変化を配信するまで実行のたびに確認する
+  (2026-12-18変更。起動が朝1回になり「火曜18時台だけ」では動かないため。
+  state["last_weekly_ranking_sent_week"]で配信は週1回だけに制御)。
   日本人選手のランキング(順位+氏名、上位WEEKLY_RANKING_TOP_N人)を前回
   配信時のスナップショットと比較し、変化が無ければ「大会が無かった週」
   とみなして配信をスキップする(細川さん指定のフォールバック仕様)。
@@ -1361,11 +1361,9 @@ def annotate_side_with_wr(side, wr_rankings):
 # 火曜18:00 JST 日本勢ランキングダイジェスト(2026-09-06追加)
 # ============================================================
 # BWF世界ランキングは日曜の大会終了を受けて毎週火曜午後に公式更新される
-# ため、火曜18:00 JSTに合わせてチェックする。既存のday帯15分間隔cron
-# (JST 9:00〜22:59)が18:00ちょうども含むため、専用cronは追加せず
-# get_time_bandとは別枠でこの時刻を判定する。同じ週に何度もチェックが
-# 走らないよう、state["last_weekly_ranking_check_date"]で「その週(火曜)
-# 1回だけ」に制御する。
+# ため、火曜18:00 JSTを週の起点とする。起動は朝1回なので時刻は問わず、
+# その週の変化を配信するまで実行のたびに確認する(2026-12-18変更)。
+# 配信はstate["last_weekly_ranking_sent_week"]で週1回だけに制御する。
 # 前回配信時の日本人ランキング(順位+氏名)のスナップショットと比較し、
 # 変化が無ければ「大会が無かった週」とみなして配信をスキップする
 # (細川さん指定のフォールバック仕様)。
@@ -1379,10 +1377,16 @@ NBA_NATIONAL_TEAM_URLS = [
 
 
 def is_weekly_ranking_check_time(now, state):
-    """火曜18:00 JST台で、かつ今週まだチェックしていなければTrue。"""
-    if now.weekday() != 1 or now.hour != 18:  # weekday(): 月曜=0, 火曜=1
-        return False
-    return state.get("last_weekly_ranking_check_date") != now.strftime("%Y-%m-%d")
+    """今週(火曜18:00起点)の順位変化をまだ配信していなければTrue。変化が無い日は送らず、翌日も確認する。"""
+    return state.get("last_weekly_ranking_sent_week") != ranking_week(now)
+
+
+def ranking_week(now):
+    """直近の火曜18:00を起点とする週の名前。起動が朝1回でも、週内のどこかで必ず確認できるようにする。"""
+    start = now - datetime.timedelta(days=(now.weekday() - 1) % 7)
+    if now.weekday() == 1 and now.hour < 18:
+        start -= datetime.timedelta(days=7)
+    return start.strftime("%Y-%m-%d")
 
 
 def fetch_nba_team_affiliations():
@@ -2380,9 +2384,9 @@ def main():
     set_tournament_meta(meta_service)
 
     if weekly_check_time:
-        state["last_weekly_ranking_check_date"] = now.strftime("%Y-%m-%d")  # 同じ週に2回走らないよう先に記録
+        state["last_weekly_ranking_check_date"] = now.strftime("%Y-%m-%d")  # 最後に確認した日(記録用)
         if not japan_rankings:
-            print("[WARN] 火曜定期チェックだがランキング取得に失敗したため、今週はスキップします。")
+            print("[WARN] 週次チェックのランキング取得に失敗しました。次回の実行で再確認します。")
         else:
             new_snapshot = build_weekly_ranking_snapshot(japan_rankings)
             if new_snapshot == state.get("last_weekly_ranking_snapshot"):
@@ -2393,6 +2397,7 @@ def main():
                 digest_embed = build_weekly_ranking_digest_embed(japan_rankings, affiliations, now)
                 if digest_embed and send_embeds_to_discord(webhook, [digest_embed]):
                     state["last_weekly_ranking_snapshot"] = new_snapshot
+                    state["last_weekly_ranking_sent_week"] = ranking_week(now)
 
     # 決勝結果ダイジェスト(2026-09-06追加)は、japan_matchesとは別の観点
     # (「決勝データの有無」)で大会を再チェックする必要があるため、
