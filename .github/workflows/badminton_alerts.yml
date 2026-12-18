@@ -48,5 +48,10 @@ jobs:
           git add state/badminton_alerts_seen.json
           if [ -f state/badminton_tournament_master.json ]; then git add state/badminton_tournament_master.json; fi
           git diff --cached --quiet || git commit -m "バドミントン速報既送信記録を更新"
-          git pull --rebase origin main
-          git push
+          git_ok=0
+          for n in 1 2 3 4 5; do  # 他ジョブと同時のpushは拒否されるため、取り込み直して再試行する
+            if git pull --rebase origin main && git push origin HEAD:main; then git_ok=1; break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((n * 3 + RANDOM % 5))
+          done
+          if [ "$git_ok" != 1 ]; then echo "::error::既送信記録を保存できませんでした(次回に同じ記事が再配信されるおそれ)"; exit 1; fi
