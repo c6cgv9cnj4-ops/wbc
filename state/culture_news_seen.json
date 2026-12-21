@@ -1,8 +1,5 @@
 {
   "seen_urls": {
-    "https://www.itmedia.co.jp/news/article/2612/07/2000003755/": "2026-12-07T11:28:19.078641+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/06/2000003749/": "2026-12-07T11:28:19.078641+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XMDM1NFI5Yy1uTDRuS2t0NEtKY3lQS1Zzc0hNUlc4MkxHR1NZNmFSSXdYa0J5Smp5VUUyX0FmLWhkRGJPWmJJX2FKUWlxQlE1blJuSUtUX0tWWk4xRVFLXzcwSmg4WkgybWc?oc=5": "2026-12-07T11:28:19.078641+09:00",
     "https://gigazine.net/news/20261207-google-mozilla-p-256/": "2026-12-08T06:34:35.891890+09:00",
     "https://gigazine.net/news/20261207-openai-khovanov-homology/": "2026-12-08T06:34:35.891890+09:00",
     "https://gigazine.net/news/20261207-microsoft-sico-gui/": "2026-12-08T06:34:35.891890+09:00",
@@ -152,6 +149,10 @@
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xXzNKNTZzY05SNW9pX1BaWHdDeDc4UmRVTE1mRElhM3ptYjZIRGxROEliVkRQelRCOUZnVW16WXhZWUNJY2dMSV9NM2c?oc=5": "2026-12-21T06:33:06.565808+09:00",
     "https://news.google.com/rss/articles/CBMiywJBVV95cUxPZHpyM3BYMXRUOE4xOXV5SXhkS09SMmNVWFBIOGR3eEVHeHBxVVJxUnRDSk1sTkhvbUptNGlRN2hYNE5QSnUxUjdHWHFldFhzWUhTTjg4dUxFdkExMWxXWVNHV2Vhem91MDNlX3hWa0hXVXBqdkZidWVqbklSVnpUVzlUeGUxcV9WOXpxUGU5dlMtOVBJMVV5cENRWVJ5Mk5YRXp3eHZsSjEySkc1NnFtZVdkWlFhbW5uMVoteEg0enNxaUFkTTI1WnVoemJBTEFPVzhGZExRSjFBM0pCZ3dmUE15Q1FRblRpeDIwbmd1cFlfSWlEdkozeTY4d2lORDljNWt4ZHFvT0kwc1JIRmUzeU1oQV9MelZCbVN4Uzh0RVREc0xoWUlZcFdsS19SMjBvM1hHbWtqcXVPWXBZeThoaWltZEdrS3JPUU1v?oc=5": "2026-12-21T06:33:06.565808+09:00",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE9penJHM2wwMDFXYkVPNmtHYnhUaEUwMkoycnJvZHdRZGhNeFJFdE4yekNhcTFaVldEM1dUUDJ2MVppVk5BcGRWM3RzU3VJa1Fabl9kWnVFX3FDVHZzbGY5dGNyYzVyVTQ4aDJR?oc=5": "2026-12-21T06:33:06.565808+09:00",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaa2NsU0lISTBiZEh2N2d1UlBSbHlENjhkQXUtcHY1bmR6Z1kxOUVSQWRqOGx3aTJ0dF9XZEJSMXRQcmE0ak9DWnN5TGEya2Qwd20wenFkclk0UlRHdkxmeHRFX3I0SXNIdjU0?oc=5": "2026-12-21T06:33:06.565808+09:00"
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaa2NsU0lISTBiZEh2N2d1UlBSbHlENjhkQXUtcHY1bmR6Z1kxOUVSQWRqOGx3aTJ0dF9XZEJSMXRQcmE0ak9DWnN5TGEya2Qwd20wenFkclk0UlRHdkxmeHRFX3I0SXNIdjU0?oc=5": "2026-12-21T06:33:06.565808+09:00",
+    "https://gigazine.net/news/20261221-anthropic-ai-moral-rights/": "2026-12-22T06:33:23.943257+09:00",
+    "https://gigazine.net/news/20261221-codex-ai-oversight/": "2026-12-22T06:33:23.943257+09:00",
+    "https://gigazine.net/news/20261221-ex-google-deepmind-interpretability-team-ai-safety/": "2026-12-22T06:33:23.943257+09:00",
+    "https://gigazine.net/news/20261221-anthropic-expand-safeguards/": "2026-12-22T06:33:23.943257+09:00"
   }
 }
