@@ -1,16 +1,5 @@
 {
   "seen_urls": {
-    "https://www.itmedia.co.jp/news/article/2612/08/2000003808/": "2026-12-09T14:37:55.840290+09:00",
-    "https://gigazine.net/news/20261209-openai-scramble-stop-ai-rogue-misalignment/": "2026-12-09T14:37:55.840290+09:00",
-    "https://gigazine.net/news/20261209-update-aware-reasoning-internal-openai-model/": "2026-12-09T14:37:55.840290+09:00",
-    "https://gigazine.net/news/20261208-interoperable-context/": "2026-12-09T14:37:55.840290+09:00",
-    "https://postcoffee.co/magazine/coffee/coffee-showroom-specialty-coffee/": "2026-12-09T14:37:55.840290+09:00",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wVGV2TXRBYjFGalprMGZYTUd0Y1JyLVZGR1BDbWJJTWE3WTlKWmlXVHZHR1lfMFgteXVzTWdaNEwzSDE0TGVuVml6QTdBNVNmZHVScTFBQ3hIeWdGNVFCZy1wZ3pramNKODJadjFGeWY1TTl4QWVLY2hn?oc=5": "2026-12-09T14:37:55.840290+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/09/2000003718/": "2026-12-10T06:30:54.115729+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/09/2000003820/": "2026-12-10T06:30:54.115729+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/08/2000003743/": "2026-12-10T06:30:54.115729+09:00",
-    "https://gigazine.net/news/20261209-claude-math-statements/": "2026-12-10T06:30:54.115729+09:00",
-    "https://gigazine.net/news/20261209-restricting-llm-cryptography-research-bad/": "2026-12-10T06:30:54.115729+09:00",
     "https://www.itmedia.co.jp/news/article/2612/10/2000003912/": "2026-12-10T18:28:10.943492+09:00",
     "https://gigazine.net/news/20261210-mazda-openai-automotive-design/": "2026-12-10T18:28:10.943492+09:00",
     "https://gigazine.net/news/20261210-microsoft-ai-safety-cant-wait/": "2026-12-10T18:28:10.943492+09:00",
@@ -151,6 +140,13 @@
     "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE42NzlodFd4M0JsNk5HdHlVVUJKTUVvNFhMU2ZtUDgyZFE0YU0yVTF2YWxGZm5nVjctNmZOTDVXSFZwMHM?oc=5": "2026-12-23T10:16:27.410599+09:00",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVm4waDgzelU5T3hRX3FYSXhmdjhFUFEzRmItUDNPc1RHT1ZjamMzTlY1RHgwdVpCX3JHczhVZXUzei1JQ280TDFpYzFLNkxrd1luRnFEUEpSTFhZYzhFTmhOY2RQZEw2eTN4M3FLdVhBRjN3VTZEVHpuM1czb0hlbjBDZjdDVUl1?oc=5": "2026-12-23T10:16:27.410599+09:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00QXRvcmYyT0xEcDlTdjQzdVF4d0dNV2R3TS05TkNXNEw2N1RsQ0Rxbjk4OU10WU43YUNvZW9pOEo0N3ZnLTc5Yk5rX1lRVzk4cEhwc2xUZExvdkU4UnJIYmU2RW1GN3Vi?oc=5": "2026-12-23T10:16:27.410599+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YS014TUU0TTdSd0ZmVVF6TG5UZmtscjlBaUNpNjJxQmVFcTRyd05OZUJKaWctTXpZX2JMQnNMSWVGY2FjX0R0NHFFN1lMTzVjQUVwMnFkaUVtWmFPZXF4M25IR0czd1Rf?oc=5": "2026-12-23T10:16:27.410599+09:00"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YS014TUU0TTdSd0ZmVVF6TG5UZmtscjlBaUNpNjJxQmVFcTRyd05OZUJKaWctTXpZX2JMQnNMSWVGY2FjX0R0NHFFN1lMTzVjQUVwMnFkaUVtWmFPZXF4M25IR0czd1Rf?oc=5": "2026-12-23T10:16:27.410599+09:00",
+    "https://gigazine.net/news/20261223-jensen-huang-nvidia-no-priors/": "2026-12-24T06:33:59.514312+09:00",
+    "https://gigazine.net/news/20261223-software-singularity/": "2026-12-24T06:33:59.514312+09:00",
+    "https://gigazine.net/news/20261223-anthropic-recursive-self-improvement/": "2026-12-24T06:33:59.514312+09:00",
+    "https://gigazine.net/news/20261223-metr-anthropic-ai-agent-lied-cheated/": "2026-12-24T06:33:59.514312+09:00",
+    "https://postcoffee.co/magazine/coffee/coffee-showroom-specialty-coffee/": "2026-12-24T06:33:59.514312+09:00",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRdlhtNVl3dEFURTNXUi1fbDN0dTQ1ZUFSYnRuR1VMOFRLYzZOX2JZRWNYcUlFelJtcXBfMkFpV05PeGdLUmIzaXg0UzZEQUZ2bVptVVN5S2k?oc=5": "2026-12-24T06:33:59.514312+09:00",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wVGV2TXRBYjFGalprMGZYTUd0Y1JyLVZGR1BDbWJJTWE3WTlKWmlXVHZHR1lfMFgteXVzTWdaNEwzSDE0TGVuVml6QTdBNVNmZHVScTFBQ3hIeWdGNVFCZy1wZ3pramNKODJadjFGeWY1TTl4QWVLY2hn?oc=5": "2026-12-24T06:33:59.514312+09:00"
   }
 }
