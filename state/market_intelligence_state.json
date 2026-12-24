@@ -1,8 +1,5 @@
 {
   "seen": {
-    "http://www.boj.or.jp/about/bcp/fso/fso261124a.pdf": "2026-11-24T13:59:54.433060+09:00",
-    "http://www.boj.or.jp/statistics/bis/repo/index.htm": "2026-11-24T13:59:54.433060+09:00",
-    "https://www.jpx.co.jp/news/1031/20261124_01.html": "2026-11-24T13:59:54.433060+09:00",
     "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261124a.htm": "2026-11-25T03:52:32.715939+09:00",
     "http://www.boj.or.jp/about/organization/policyboard/pb_geppo/pbgp2610.htm": "2026-11-25T03:52:32.715939+09:00",
     "https://www.jpx.co.jp/corporate/news/news-releases/6020/20261124-01.html": "2026-11-25T03:52:32.715939+09:00",
@@ -263,6 +260,16 @@
     "https://www.fsa.go.jp/news/r8/sonota/20261221.html": "2026-12-23T23:51:51.748246+09:00",
     "https://www.fsa.go.jp/news/r8/sonota/20261221/20261221.html": "2026-12-23T23:51:51.748246+09:00",
     "http://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf": "2026-12-24T09:53:29.916647+09:00",
-    "https://www.jpx.co.jp/news/1030/20261224-01.html": "2026-12-24T09:53:29.916647+09:00"
+    "https://www.jpx.co.jp/news/1030/20261224-01.html": "2026-12-24T09:53:29.916647+09:00",
+    "http://www.boj.or.jp/about/press/koen_2026/ko261224a.htm": "2026-12-24T23:49:43.319601+09:00",
+    "http://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf": "2026-12-24T23:49:43.319601+09:00",
+    "http://www.boj.or.jp/paym/digital/dig261224a1.pdf": "2026-12-24T23:49:43.319601+09:00",
+    "http://www.boj.or.jp/paym/digital/dig261224a.pdf": "2026-12-24T23:49:43.319601+09:00",
+    "http://www.boj.or.jp/paym/digital/dig261224b.pdf": "2026-12-24T23:49:43.319601+09:00",
+    "http://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm": "2026-12-24T23:49:43.319601+09:00",
+    "http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm": "2026-12-24T23:49:43.319601+09:00",
+    "https://www.jpx.co.jp/listing/stocks/new/index.html": "2026-12-24T23:49:43.319601+09:00",
+    "https://www.jpx.co.jp/news/1030/20261224-02.html": "2026-12-24T23:49:43.319601+09:00",
+    "https://www.jpx.co.jp/news/2020/20261224-01.html": "2026-12-24T23:49:43.319601+09:00"
   }
 }
