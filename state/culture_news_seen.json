@@ -1,20 +1,5 @@
 {
   "seen_urls": {
-    "https://www.itmedia.co.jp/news/article/2612/10/2000003912/": "2026-12-10T18:28:10.943492+09:00",
-    "https://gigazine.net/news/20261210-mazda-openai-automotive-design/": "2026-12-10T18:28:10.943492+09:00",
-    "https://gigazine.net/news/20261210-microsoft-ai-safety-cant-wait/": "2026-12-10T18:28:10.943492+09:00",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE00N1NhNVNIQWVha0pUalJFUy1rRXNpSWpwc2pIT01pN1ZPQlJUSzVsWWxnNUIxTUxLX1hqeFZkNmxNZngxdkIxU2NxOEp5Q0FtUlo5RUI1SlZKeFN3S2VnY2E2Rk1YNjlNMWtPMUdjakpla2c3YThLUlh3?oc=5": "2026-12-10T18:28:10.943492+09:00",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVSkJoaExLTk1HallRMm9Ga3lpR09wc2tNRGFGTXFILU5lTE1zc0JaNFk3VWVOR0VFdWxUNUZuTm9WaWtVeTF1QUg1U2N0QWtMYWU3bzBIVjhjbEVrWkF2VGRfU240OFJadFBvWkhQOXFja1U0bEJYYnpZS2U?oc=5": "2026-12-10T18:28:10.943492+09:00",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRakVUWGRlR3V1aTZ1T3dqcU1KUnAwRmc3Ujc4eU1OSlU5YWdObzAtcWZyVEZ2RHpweVY4dU5qaXBpMHIyeGpDdzZsb2libHo2VDFRc3J2Y2FqQWE1cko1Xw?oc=5": "2026-12-10T18:28:10.943492+09:00",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GT21XM0FmeXhIN1hpR2Q5MUxBUVZrWTNtVEpoWTNxa0lsTXM0eURLVXhNT2Juc04xS3VycTNQaGdQT1A1S1JNWktzWmxfTFcwcVY0Tkd0WUY?oc=5": "2026-12-10T18:28:10.943492+09:00",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLWVNNURxbnZ1NXFvRGhHZDZ6U1RQR1FuVTZKUDhfa2oxbU5rdFRzVWI3dU9QZWR3T1ZLX1h4ODlyNFkzeTA1SWZycFRObHVNODdIM2pzWF9wUjBYQzBraFRadl90anVoYnRYUG5wbXBwdUoybjJOZzFtOGJCdWlKcll3bDVhT2k5M0prcTlaZ3NxUQ?oc=5": "2026-12-10T18:28:10.943492+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/10/2000003903/": "2026-12-11T06:31:15.159936+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/10/2000003890/": "2026-12-11T06:31:15.159936+09:00",
-    "https://gigazine.net/news/20261210-anthropic-pretraining-misalignment/": "2026-12-11T06:31:15.159936+09:00",
-    "https://gigazine.net/news/20261210-google-mit-quantum-computer/": "2026-12-11T06:31:15.159936+09:00",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rdkVwaWNVcWRBV0gxZ29ldDVPa1Vxb3BFRVVqa0hsb0VjNzZZLXpEczZLb3VZRVpsYXYtMkZwS0x3bFdYdXhzampFbXVCako4cVgzTTJsQkQ?oc=5": "2026-12-11T06:31:15.159936+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RX2sxWjFDdGtFWFoxd3JBTDN1VTMtd3FrTEs5a1pNV2ZEM0JuQks4NlFhaVhqTUtMTXRDX19wOEZKNnlOdTJJTzBZRW5qQ0F1MUk1b2FjT2xEdDBBRW15N2hKTWstd2U0?oc=5": "2026-12-11T06:31:15.159936+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTb3hETlVsa08zOTlMaTdLNGVpNndyUDZlMWVWRDA0U283Sk1aeEd3V2NwN3cydDJUdEdUd3pFYUJTdVBoWHFGUjBuUFNSdmZwalJvYXRiRlYxbjd2QWVnN2JyeERwMmNsX1E?oc=5": "2026-12-11T06:31:15.159936+09:00",
     "https://www.itmedia.co.jp/news/article/2612/11/2000003957/": "2026-12-11T19:53:11.046630+09:00",
     "https://gigazine.net/news/20261211-google-engineer-resigns-reckless-pace-ai-development/": "2026-12-11T19:53:11.046630+09:00",
     "https://postcoffee.co/magazine/coffee/staff-favorite-coffee-gear/": "2026-12-11T19:53:11.046630+09:00",
@@ -151,6 +136,12 @@
     "https://www.itmedia.co.jp/news/article/2612/23/2000004323/": "2026-12-24T10:22:41.865091+09:00",
     "https://gigazine.net/news/20261223-anthropic-speed-limit/": "2026-12-24T10:22:41.865091+09:00",
     "https://gigazine.net/news/20261223-jensen-huang-succession-plan/": "2026-12-24T10:22:41.865091+09:00",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UemhkTkpOeDVqNDVLQXdDM3Y5S1ozd01HcGxGVnEzUUpyWWx4RmdJbW1UT0lHbkMtclpNQjNCZlFJR3Z2OG5XMEd3N0hhSFNMZlV1b2xCbmx4SkhSeHgzdmNnSUVrOTlmTm1v?oc=5": "2026-12-24T10:22:41.865091+09:00"
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UemhkTkpOeDVqNDVLQXdDM3Y5S1ozd01HcGxGVnEzUUpyWWx4RmdJbW1UT0lHbkMtclpNQjNCZlFJR3Z2OG5XMEd3N0hhSFNMZlV1b2xCbmx4SkhSeHgzdmNnSUVrOTlmTm1v?oc=5": "2026-12-24T10:22:41.865091+09:00",
+    "https://www.itmedia.co.jp/news/article/2612/24/2000004364/": "2026-12-25T06:35:39.477824+09:00",
+    "https://gigazine.net/news/20261224-anthropic-ai-guardrails/": "2026-12-25T06:35:39.477824+09:00",
+    "https://gigazine.net/news/20261224-sam-altman-warn-si/": "2026-12-25T06:35:39.477824+09:00",
+    "https://gigazine.net/news/20261224-cloudflare-approach-to-responsible-ai/": "2026-12-25T06:35:39.477824+09:00",
+    "https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/": "2026-12-25T06:35:39.477824+09:00",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KRjl0UV8zZmZ4RDdyTTRRM05uSEdvX2xHRTY2bUItamluQVNHd2JKTmNHZ1JVVjhaVXdISlRTLXhDX0JoandLT2FEY255X3FCbnJOZXF0SU9yWE1WSjhraWJBVXU1UjhFOXFn?oc=5": "2026-12-25T06:35:39.477824+09:00"
   }
 }
