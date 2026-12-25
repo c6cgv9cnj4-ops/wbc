@@ -49,7 +49,7 @@ def _text(content):
 
 
 # 報告の種別(発生・鎮火・更新など)。同じ日時・場所でも種別が違えば別の情報なので、重複判定に含める(2026-10-12)
-REPORT_STATUS_WORDS = ("鎮火", "更新", "続報", "発生")
+REPORT_STATUS_WORDS = ("終了", "鎮火", "更新", "続報", "発生")
 
 
 def detect_report_status(text):
@@ -74,13 +74,21 @@ def parse_post(status):
     m_dt = re.search(r"(\d{1,2})月(\d{1,2})日\s*(\d{1,2}):(\d{2})", text)
     when = f"{int(m_dt.group(1)):02d}-{int(m_dt.group(2)):02d} {int(m_dt.group(3)):02d}:{m_dt.group(4)}頃" if m_dt else ""
     m_place = re.search(r"、(\S+?)地内", text)
+    if not m_place:  # 現在の書式「(只今) <場所> 付近にて …」。日時は本文に無いので投稿時刻(JST)を使う
+        m_place = re.search(re.escape(kind) + r"\s+(?:只今\s*)?(.+?)\s*付近にて", text)
+        try:
+            created = datetime.datetime.fromisoformat(status["created_at"].replace("Z", "+00:00")).astimezone(JST)
+            when = when or created.strftime("%m-%d %H:%M頃")
+        except (KeyError, TypeError, ValueError, AttributeError):
+            pass
     summary = f"{kind} {m_place.group(1)}" if m_place else kind
     url = None
     if key:
         _, area, art = key.split(":")
         url = f"https://anzn.net/sp/?{area}&i={art}"
     return {"key": key, "datetime": when, "city": city, "summary": summary, "url": url,
-            "status": detect_report_status(text),
+            # 出典の「(災害発生情報より)」の「発生」を種別と取り違えないよう、除いてから判定する
+            "status": detect_report_status(text.replace("災害発生情報", "")),
             "status_id": status["id"], "created_at": status.get("created_at")}
 
 

@@ -1041,7 +1041,38 @@ def fetch_bousai_summary_items_mastodon(now, hours=BOUSAI_SUMMARY_HOURS):
 
 def _bousai_line(item):
     when = f"{item['datetime']} " if item.get("datetime") else ""
-    return f"- {when}［{item['city']}］{item['summary']}"
+    end = {"終了": "（活動終了）", "鎮火": "（鎮火）"}.get(item.get("status"), "")
+    if item.get("ended_at"):
+        end = f"（{item['ended_at']} 活動終了）"
+    return f"- {when}［{item['city']}］{item['summary']}{end}"
+
+
+# 出動の種類の説明(一般的な意味。県央広域消防本部の公式な定義は未確認)
+BOUSAI_KIND_NOTES = {
+    "救急支援": "救急車の応援に消防車なども出る出動（重症の疑い・運び出しが難しい・救急車の到着が遅れる時など）",
+    "警戒": "火災とは限らず、こげ臭い・非常ベル・油漏れなどの確認や備えの出動",
+}
+
+
+def merge_bousai_reports(items):
+    """同じ市・種類・場所の「発生」と「終了」を1行にまとめる(表示用・新しい順のまま)。元の項目は変更しない。"""
+    out, ends = [], {}
+    for item in items:
+        k = (item["city"], item["summary"])
+        if item.get("status") == "終了":
+            ends[k] = len(out)
+            out.append(item)
+        elif item.get("status") == "発生" and k in ends:
+            i = ends.pop(k)
+            out[i] = dict(item, ended_at=(out[i].get("datetime") or "").removesuffix("頃"))
+        else:
+            out.append(item)
+    return out
+
+
+def bousai_kind_notes(items):
+    kinds = {i["summary"].split(" ")[0] for i in items}
+    return [f"※{k}＝{v}" for k, v in BOUSAI_KIND_NOTES.items() if k in kinds]
 
 
 # 防災まとめ(直近24時間)の既掲載記録。キーは「bousai-shown:<記事キー>」、値は初めて掲載した日時。
@@ -1086,7 +1117,8 @@ def _bousai_fingerprints(item):
     keys = [BOUSAI_SHOWN_PREFIX + _bousai_item_id(item)]
     body = _norm_text(item.get("summary"))
     if body:
-        identity = f"{_bousai_status(item)}|{body}"
+        # 発生時刻も含める: 同じ種類・同じ場所でも、時刻が違えば別の出動として載せる
+        identity = f"{_bousai_status(item)}|{item.get('datetime', '')}|{body}"
         keys.append(BOUSAI_BODY_PREFIX + hashlib.sha256(identity.encode("utf-8")).hexdigest())
     return keys
 
@@ -1158,12 +1190,15 @@ def build_bousai_section(bousai_items, status="ok", hidden=0):
         else:
             lines.append("- 現在、北本市・県央エリアに発表されている警報・火災等の情報はありません")
     else:
-        for item in bousai_items[:BOUSAI_SUMMARY_MAX_ITEMS]:
+        for item in merge_bousai_reports(bousai_items[:BOUSAI_SUMMARY_MAX_ITEMS]):
             lines.append(_bousai_line(item))
         extra = len(bousai_items) - BOUSAI_SUMMARY_MAX_ITEMS
         if extra > 0:
             lines.append(f"- ほか{extra}件（速報は同チャンネルの赤枠通知を参照）")
         if status == "mastodon":
+            notes = bousai_kind_notes(bousai_items[:BOUSAI_SUMMARY_MAX_ITEMS])
+            if notes:
+                lines.append("\n".join(notes) + "\n※病名や事故の内容など、個別の理由は公式発表に載っていません")
             lines.append("（直近24時間・公式Mastodon経由）")
     return "\n".join(lines)
 
