@@ -1,11 +1,5 @@
 {
   "seen_urls": {
-    "https://www.itmedia.co.jp/news/article/2612/11/2000003936/": "2026-12-12T06:35:32.472055+09:00",
-    "https://gigazine.net/news/20261211-how-much-water-electricity-ai-use/": "2026-12-12T06:35:32.472055+09:00",
-    "https://postcoffee.co/magazine/coffee/coffee-pairing-sweets-food-guide/": "2026-12-12T06:35:32.472055+09:00",
-    "https://postcoffee.co/magazine/coffee/coffee-beans-best-time/": "2026-12-12T06:35:32.472055+09:00",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wSUoySm9naUFPMG1uOGhXSExrQTNTYmZOclY5UG5yS1REQjZvTTVfNGVMbmZVcjY1VnQ2c0gyV0JEblhZTml3cWpxX0NsazIzSW5EWmsyWmpDRVl0Xzhid3JaSzB0QzlDb1JpUVR3V3JFTlV3?oc=5": "2026-12-12T06:35:32.472055+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyc0lzR1Y4WjBmVVdjR0N1d3RDQ250aXFkZTM0TjNCZGV2MUhhMS1lNHV6QU5vZjFFdW9CLUhFWVBvV0ppRmpndnVDTnl3OE1WZ1RyUnBjN1hiNm1XemtibC13NG1kcHBqSEE?oc=5": "2026-12-12T06:35:32.472055+09:00",
     "https://gigazine.net/news/20261212-claude-sabotages/": "2026-12-12T19:59:46.559489+09:00",
     "https://gigazine.net/news/20261212-apple-iphone-duo-split-view/": "2026-12-12T19:59:46.559489+09:00",
     "https://gigazine.net/news/20261212firefox-on-ios/": "2026-12-12T19:59:46.559489+09:00",
@@ -148,6 +142,20 @@
     "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/": "2026-12-26T06:34:42.533062+09:00",
     "https://postcoffee.co/magazine/coffee/staff-favorite-coffee-gear/": "2026-12-26T06:34:42.533062+09:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82LW4wMzZlWGF0R1oyd0V3eWdsVEtGRlRPbkRuRnpsZVJVbS04Z2JsVi1NYks0Qk9SYXp0MHVXY09xeWlJTF9ybDh6NUJsb3c5YVJ6SE9JYlJFU1dhanROV0FSSXhSR0NS?oc=5": "2026-12-26T06:34:42.533062+09:00",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CaTBsUi15bFJSQmNNZ3BtTnBBbDNTZjZvRXVVWF9qVy1obnJSZFd6MG9LTmtLV08yMm9naTJPU0lYX3V3VlhRVThB?oc=5": "2026-12-26T06:34:42.533062+09:00"
-  }
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CaTBsUi15bFJSQmNNZ3BtTnBBbDNTZjZvRXVVWF9qVy1obnJSZFd6MG9LTmtLV08yMm9naTJPU0lYX3V3VlhRVThB?oc=5": "2026-12-26T06:34:42.533062+09:00",
+    "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/": "2026-12-26T10:04:59.591829+09:00",
+    "https://gigazine.net/news/20261225-eim-1-runaway/": "2026-12-26T10:04:59.591829+09:00",
+    "https://gigazine.net/news/20261225-meta-employees-ai-answers-drive-traffic-away/": "2026-12-26T10:04:59.591829+09:00",
+    "https://postcoffee.co/magazine/coffee/dirty-spoon-shimokitazawa/": "2026-12-26T10:04:59.591829+09:00",
+    "https://postcoffee.co/magazine/coffee/coffee-pairing-sweets-food-guide/": "2026-12-26T10:04:59.591829+09:00",
+    "https://postcoffee.co/magazine/coffee/enjoy-new-coffee/": "2026-12-26T10:04:59.591829+09:00",
+    "https://postcoffee.co/magazine/coffee/coffee-beans-best-time/": "2026-12-26T10:04:59.591829+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jR2FwbUk2Y1M3M1JtM2lfZ2xyYjFsSXBrTV9MTmpCREdpTkphZ2ZhN1FUT1A3UUdsYXNVZnVUVURzRmh3UGx5ZW1OUVlPYV9MSGdmQncyS1NTVWtSMi1QSGU3N0c2WFhx?oc=5": "2026-12-26T10:04:59.591829+09:00",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zUWh1RVptaXBEaUpYY2lZMWdQNEdMUWlzQk5EbXI0RGwzQ1dqVkZwWHpiTkxVUUNYVDVObzhBb04zdlQ3dmtMRV9rRS1uOWMyQm1PN3dhM29XRkFNbFJuelZPcnRDdw?oc=5": "2026-12-26T10:04:59.591829+09:00",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DVG90aEhLRjQ0Q21YSEEtZ2xWbjNJX3VyRkRfc25TRGs4anF5aHBaQjByMGxHZFFZbDlodE43aXI1NUk5X0Y0bkxIdzQyUkhaajdjRDJmakltVWRuRGhKWkotX0NXbUdBNXpOSw?oc=5": "2026-12-26T10:04:59.591829+09:00",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBET09nc0pSdUdmOHNDOUNXbWxmOUttU0JOZzZ1RHFpSmstWmFTajdERXhFVlQ1TDd2WDJsZ1ZfemRZV0RyanN6OGx1bldtREVoRmw5WF8zNjlHRXRBQWlTbmV5MWs3SVVST2RObjR3bW0wbGJEelZqTg?oc=5": "2026-12-26T10:04:59.591829+09:00",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE11RWZIVk5oWmJkV1piNzgxQVltN2ZWMFpJdTNwa240Q3VlT3pxUFVpOHRTWmJfek5XWVVfMjRlM2pUSDd2aU4xT2ZKQUFpcXQ5X0xWRUlhSDZldVZ1UlNybzM0ZlByM09PSGN4dFNnNUxIbWoxVXc?oc=5": "2026-12-26T10:04:59.591829+09:00"
+  },
+  "_gemini_backoff:quota": "2026-12-26T17:00:00+09:00",
+  "_gemini_backoff_basis:quota": "日次境界の推定時刻(Googleの待ち時間が境界を越えるため短縮。回復は保証されない)／日次境界(太平洋時間0時・推定)"
 }
