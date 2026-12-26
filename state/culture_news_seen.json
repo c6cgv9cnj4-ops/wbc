@@ -1,9 +1,5 @@
 {
   "seen_urls": {
-    "https://gigazine.net/news/20261212-claude-sabotages/": "2026-12-12T19:59:46.559489+09:00",
-    "https://gigazine.net/news/20261212-apple-iphone-duo-split-view/": "2026-12-12T19:59:46.559489+09:00",
-    "https://gigazine.net/news/20261212firefox-on-ios/": "2026-12-12T19:59:46.559489+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFZ3hqcmJvcXozQmdMSE51NnVKaHVHZ05PUlA1aEVTaU1uWFhhZS1QUE0zQ0RSZWdMdkV3azBkLW1BbkRHT3BZTkZ3aDhZSFpWcDlXRUlpLUs5ZmRVU05fLU4zRjNQQUVS?oc=5": "2026-12-12T19:59:46.559489+09:00",
     "https://www.itmedia.co.jp/news/article/2612/13/2000003981/": "2026-12-13T18:04:27.506469+09:00",
     "https://www.itmedia.co.jp/news/article/2612/12/2000003979/": "2026-12-13T18:04:27.506469+09:00",
     "https://www.itmedia.co.jp/news/article/2612/11/2000003977/": "2026-12-13T18:04:27.506469+09:00",
@@ -154,8 +150,14 @@
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zUWh1RVptaXBEaUpYY2lZMWdQNEdMUWlzQk5EbXI0RGwzQ1dqVkZwWHpiTkxVUUNYVDVObzhBb04zdlQ3dmtMRV9rRS1uOWMyQm1PN3dhM29XRkFNbFJuelZPcnRDdw?oc=5": "2026-12-26T10:04:59.591829+09:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DVG90aEhLRjQ0Q21YSEEtZ2xWbjNJX3VyRkRfc25TRGs4anF5aHBaQjByMGxHZFFZbDlodE43aXI1NUk5X0Y0bkxIdzQyUkhaajdjRDJmakltVWRuRGhKWkotX0NXbUdBNXpOSw?oc=5": "2026-12-26T10:04:59.591829+09:00",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBET09nc0pSdUdmOHNDOUNXbWxmOUttU0JOZzZ1RHFpSmstWmFTajdERXhFVlQ1TDd2WDJsZ1ZfemRZV0RyanN6OGx1bldtREVoRmw5WF8zNjlHRXRBQWlTbmV5MWs3SVVST2RObjR3bW0wbGJEelZqTg?oc=5": "2026-12-26T10:04:59.591829+09:00",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE11RWZIVk5oWmJkV1piNzgxQVltN2ZWMFpJdTNwa240Q3VlT3pxUFVpOHRTWmJfek5XWVVfMjRlM2pUSDd2aU4xT2ZKQUFpcXQ5X0xWRUlhSDZldVZ1UlNybzM0ZlByM09PSGN4dFNnNUxIbWoxVXc?oc=5": "2026-12-26T10:04:59.591829+09:00"
-  },
-  "_gemini_backoff:quota": "2026-12-26T17:00:00+09:00",
-  "_gemini_backoff_basis:quota": "日次境界の推定時刻(Googleの待ち時間が境界を越えるため短縮。回復は保証されない)／日次境界(太平洋時間0時・推定)"
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE11RWZIVk5oWmJkV1piNzgxQVltN2ZWMFpJdTNwa240Q3VlT3pxUFVpOHRTWmJfek5XWVVfMjRlM2pUSDd2aU4xT2ZKQUFpcXQ5X0xWRUlhSDZldVZ1UlNybzM0ZlByM09PSGN4dFNnNUxIbWoxVXc?oc=5": "2026-12-26T10:04:59.591829+09:00",
+    "https://www.itmedia.co.jp/news/article/2612/24/2000004346/": "2026-12-27T06:33:48.878071+09:00",
+    "https://www.itmedia.co.jp/news/article/2612/24/2000004280/": "2026-12-27T06:33:48.878071+09:00",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wSUoySm9naUFPMG1uOGhXSExrQTNTYmZOclY5UG5yS1REQjZvTTVfNGVMbmZVcjY1VnQ2c0gyV0JEblhZTml3cWpxX0NsazIzSW5EWmsyWmpDRVl0Xzhid3JaSzB0QzlDb1JpUVR3V3JFTlV3?oc=5": "2026-12-27T06:33:48.878071+09:00",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBEUXEtWEZYQk1vMngzSUZoSkk5M3Vsdjc0Y2pIZHRyckxZczAyT2J6SVhOd0FxMHVvaHlUTkhUdFJJZTVCRno1SE80U0N2WFNrUld4Rk9IdzFWQjlxTkliRTRYSF9sM3dGTy1YV1UwcnRZdw?oc=5": "2026-12-27T06:33:48.878071+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFZ3hqcmJvcXozQmdMSE51NnVKaHVHZ05PUlA1aEVTaU1uWFhhZS1QUE0zQ0RSZWdMdkV3azBkLW1BbkRHT3BZTkZ3aDhZSFpWcDlXRUlpLUs5ZmRVU05fLU4zRjNQQUVS?oc=5": "2026-12-27T06:33:48.878071+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ITWhSY2VocDh3Zmc3cTRreEppMzFXcjBaeFRIc3RhSlRuZWNUVUEtWC1RMTVYbU9jSktSdUl6alBub0RDT0VJeW9fTnZvcldsem02VU1odi1YUXJUZ0s1Z0xZdXFYa3BX?oc=5": "2026-12-27T06:33:48.878071+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RSVctZ2xrTWVKSVRHM0N6eDRab2tWVUJ0ZS1TQnZFT1hvZnJYamVYXzl2Yk84TjdER3FsLTlacWJtTi1tZFJWdi1keExjd0JUR2E5TjRTZDg0ZG1hM2FidmJyMHI5SU9Y?oc=5": "2026-12-27T06:33:48.878071+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01NXpFUVZzeGFkZF9ER1JRd281QUpHaXhtX2NqYndqblk3aGQ5QnVnMjRnYzZuU1BBWDdGT3JRX0Raa0R4ZEhpaXVxaC1lODlKTTdzR1pURE9vZlgzYS1zYklqSVRJVU5L?oc=5": "2026-12-27T06:33:48.878071+09:00"
+  }
 }
