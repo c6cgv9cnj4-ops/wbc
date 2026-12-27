@@ -1,15 +1,5 @@
 {
   "seen_urls": {
-    "https://www.itmedia.co.jp/news/article/2612/13/2000003981/": "2026-12-13T18:04:27.506469+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/12/2000003979/": "2026-12-13T18:04:27.506469+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/11/2000003977/": "2026-12-13T18:04:27.506469+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/11/2000003971/": "2026-12-13T18:04:27.506469+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/11/2000003970/": "2026-12-13T18:04:27.506469+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mdHRXMGdZYzRHNWhhUlNmZmsxWGZDb25Ya1l1Tkh5eGNNYXJnOFpQTzJOd29NUFJ3S3pybjdyOGdFUFFpd2hNaW1ndV9kVU1DM2h4VFBNcGVjcjYwZWtwOWlBbU5CaFhx?oc=5": "2026-12-13T18:04:27.506469+09:00",
-    "https://gigazine.net/news/20261213-anthropic-thoughts-ai/": "2026-12-14T06:34:37.231498+09:00",
-    "https://gigazine.net/news/20261213-google-paused-work-with-mercor/": "2026-12-14T06:34:37.231498+09:00",
-    "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/": "2026-12-14T06:34:37.231498+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81dTNZekp1YWxQdjIyak80ZFlwVnNRdmFydnBmejUwNFhhOXBsZDF2MEZtVjJJUWYwNkpURnh4bTI3T01VeUxRQTEwcTdTWTJ2Y29nZHhJWDY2OThrbGFrYjVKcE1ZaWxP?oc=5": "2026-12-14T06:34:37.231498+09:00",
     "https://gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/": "2026-12-14T18:29:22.074200+09:00",
     "https://gigazine.net/news/20261214-apple-2027-product-roadmap-iphone-20th/": "2026-12-14T18:29:22.074200+09:00",
     "https://postcoffee.co/magazine/cffbns/cffbns-christmas-market-2026/": "2026-12-14T18:29:22.074200+09:00",
@@ -168,8 +158,7 @@
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84alNuaXVmeWhfLWpfLVB6UThFS213WUdzVzlxdmRqRHA5d0JwaHhabV9rNnYweHJKVlY1T2hFd3R1ZDdOTlJ5Q2Z4ME11TDl4cDdzT1k5MlktWlhGOElsdmNROEU?oc=5": "2026-12-27T09:37:31.462902+09:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kemxUMzZFUDNjOEYtX1RMazVHREpjbWtzdGlWaXJJYVdNN0ZGMUlJckdYajJuRUNJNVFPZFhLY0RKVEFmVEw0TnFCZUxTU0c4MU1vbG5pRkdXbTQyQ0ZNTlVodE82SWl2?oc=5": "2026-12-27T09:37:31.462902+09:00",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZEtpSGF0WGt4X3VlOXZseVc5ZEdXMDFpYnBuanBqVnZkRVdsNWw3SUd4T3FHcDYxd29USFNOSURXQTgyOGtFYnFNeVdVT2d0aTN1ejFpcmlTbTVXdVY5YWhWZHBBUFZQRERIb0VMTllBaWxxaEpZTGFfVVNVSnNOOW1jV2gtZ3VMMXc?oc=5": "2026-12-27T09:37:31.462902+09:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43NnZ5eWZjRGVSUkZzLUJadTRLMUdUQk9HdlpHV3ZPY0Y0eHJIYklaQ1dweVNELW9rRGprR1dpMjZTaC1FeTdJQklpY0xHaUJ3ZEJQUTFCVFE1UTk0Q2tVS2E1Xzg2QQ?oc=5": "2026-12-27T09:37:31.462902+09:00"
-  },
-  "_gemini_backoff:quota": "2026-12-27T17:00:00+09:00",
-  "_gemini_backoff_basis:quota": "日次境界の推定時刻(Googleの待ち時間が境界を越えるため短縮。回復は保証されない)／日次境界(太平洋時間0時・推定)"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43NnZ5eWZjRGVSUkZzLUJadTRLMUdUQk9HdlpHV3ZPY0Y0eHJIYklaQ1dweVNELW9rRGprR1dpMjZTaC1FeTdJQklpY0xHaUJ3ZEJQUTFCVFE1UTk0Q2tVS2E1Xzg2QQ?oc=5": "2026-12-27T09:37:31.462902+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mdHRXMGdZYzRHNWhhUlNmZmsxWGZDb25Ya1l1Tkh5eGNNYXJnOFpQTzJOd29NUFJ3S3pybjdyOGdFUFFpd2hNaW1ndV9kVU1DM2h4VFBNcGVjcjYwZWtwOWlBbU5CaFhx?oc=5": "2026-12-28T06:34:39.926798+09:00"
+  }
 }
