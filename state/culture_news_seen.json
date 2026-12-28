@@ -1,9 +1,5 @@
 {
   "seen_urls": {
-    "https://gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/": "2026-12-14T18:29:22.074200+09:00",
-    "https://gigazine.net/news/20261214-apple-2027-product-roadmap-iphone-20th/": "2026-12-14T18:29:22.074200+09:00",
-    "https://postcoffee.co/magazine/cffbns/cffbns-christmas-market-2026/": "2026-12-14T18:29:22.074200+09:00",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxZFA1cHlNeC11eERqaEhuWmpUaXZ4dUh6cHloRFpRZ1A0a29ZSWdRaXZpN1hsRC1iWE1aaXloS1dDc0VrZlpMTzNRTVBBdXI5UmlINkxn?oc=5": "2026-12-14T18:29:22.074200+09:00",
     "https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/": "2026-12-15T06:34:34.555667+09:00",
     "https://www.itmedia.co.jp/news/article/2612/15/2000004048/": "2026-12-16T00:23:04.789466+09:00",
     "https://www.itmedia.co.jp/news/article/2612/15/2000003856/": "2026-12-16T00:23:04.789466+09:00",
@@ -166,8 +162,11 @@
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcnZUYXo2OExCTGhjTDcwZHYwYzNDZVRfay1NaU9TbExocHhXdTFZRHVtTzZwOHZQdWxTaW00ODhOVURUbWlPenJUVlNkNS1QalllY3RUWUR4aUZKUjBxXzVkRlp5ZkkwZ3ZVOVVDSUgtMm5QeTZBZFVSVmcyV0dRU241b21uZXNHcnRzWTU2ZEIxU1oxYmM4?oc=5": "2026-12-28T09:57:13.143961+09:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xSEpUTHpEQ2M2aFpWMHZvSG00VTN1V0VDSEtZeFRXanBMQUtQSGROMXVrTU9iS2pvQk5DbmgzSmdGUHd5V0tZX1BUUFNPY3VxeV9LQ09vUkc4V1VqdjUtbTY1SkxTelRW?oc=5": "2026-12-28T09:57:13.143961+09:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VNEV1OWFCb0w3YzVoN0VIMkhsQ0Z2aGFwa3FVTnZvV2ZsZi1hVkFrM2M2U2JlQVBwYzl1cnphQVVBOHpPUm5DeUZab05taDdfUWtOOXQ4YUhER1FsanpXQ01qcl9hRnM4?oc=5": "2026-12-28T09:57:13.143961+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZT0t5MWJ6VG9JX2pIY2RYbFA5bGVkZWxTcXc5NWRHbk5KdTlNdlp5ZU9veDhwV09JOU5yelk2NlMzaHRDNHZwRkZyUVhzaWNLNkhSdElXd2JWV2lEUTBRMXJrOVJPSGE5?oc=5": "2026-12-28T09:57:13.143961+09:00"
-  },
-  "_gemini_backoff:quota": "2026-12-28T17:00:00+09:00",
-  "_gemini_backoff_basis:quota": "日次境界の推定時刻(Googleの待ち時間が境界を越えるため短縮。回復は保証されない)／日次境界(太平洋時間0時・推定)"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZT0t5MWJ6VG9JX2pIY2RYbFA5bGVkZWxTcXc5NWRHbk5KdTlNdlp5ZU9veDhwV09JOU5yelk2NlMzaHRDNHZwRkZyUVhzaWNLNkhSdElXd2JWV2lEUTBRMXJrOVJPSGE5?oc=5": "2026-12-28T09:57:13.143961+09:00",
+    "https://www.itmedia.co.jp/news/article/2612/28/2000004469/": "2026-12-29T06:30:56.689235+09:00",
+    "https://gigazine.net/news/20261228-amazon-instinct/": "2026-12-29T06:30:56.689235+09:00",
+    "https://gigazine.net/news/20261228-ai-2027-trends/": "2026-12-29T06:30:56.689235+09:00",
+    "https://postcoffee.co/magazine/cffbns/cffbns-christmas-market-2026/": "2026-12-29T06:30:56.689235+09:00",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FUjBod3pxczZIbS1GaXVkMmxLekE2ekhPVkxNMVlsZVZPbWJNRXlPblFyTEc3MzBpUVFXM1R4UHl0Q0ZmbkMzN0xkd1FBM3N3LUl0bEl2VVpXLXR0RmE0dXl6dTVFMWViRW9N?oc=5": "2026-12-29T06:30:56.689235+09:00"
+  }
 }
