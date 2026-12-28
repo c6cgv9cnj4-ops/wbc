@@ -1,34 +1,5 @@
 {
   "seen": {
-    "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261120.xlsx": "2026-11-26T02:57:09.013122+09:00",
-    "https://www.jpx.co.jp/corporate/news/news-releases/0060/20261125-01.html": "2026-11-26T02:57:09.013122+09:00",
-    "https://www.jpx.co.jp/news/1030/20261125-02.html": "2026-11-26T02:57:09.013122+09:00",
-    "https://www.jpx.co.jp/news/1030/20261125-04.html": "2026-11-26T02:57:09.013122+09:00",
-    "https://www.jpx.co.jp/news/1030/20261125-03.html": "2026-11-26T02:57:09.013122+09:00",
-    "https://www.jpx.co.jp/news/1030/20261125-01.html": "2026-11-26T02:57:09.013122+09:00",
-    "https://www.jpx.co.jp/news/1070/20261125.html": "2026-11-26T02:57:09.013122+09:00",
-    "https://www.jpx.co.jp/news/1030/20261125-05.html": "2026-11-26T02:57:09.013122+09:00",
-    "http://www.boj.or.jp/about/press/koen_2026/ko261126a.htm": "2026-11-26T12:10:17.048259+09:00",
-    "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261126a.htm": "2026-11-27T02:41:52.289773+09:00",
-    "http://www.boj.or.jp/statistics/boj/other/other_gai/gai2609.pdf": "2026-11-27T02:41:52.289773+09:00",
-    "http://www.boj.or.jp/finsys/rfs/rfs261126.pdf": "2026-11-27T02:41:52.289773+09:00",
-    "http://www.boj.or.jp/research/research_data/cpi/index.htm": "2026-11-27T02:41:52.289773+09:00",
-    "https://www.jpx.co.jp/news/2020/20261126-01.html": "2026-11-27T02:41:52.289773+09:00",
-    "https://www.jpx.co.jp/news/1021/20261126-23.html": "2026-11-27T02:41:52.289773+09:00",
-    "https://www.jpx.co.jp/news/1030/20261126-01.html": "2026-11-27T02:41:52.289773+09:00",
-    "https://www.jpx.co.jp/news/1023/20261126-11.html": "2026-11-27T02:41:52.289773+09:00",
-    "https://www.fsa.go.jp/status/kasikin/20261126/index.html": "2026-11-27T02:41:52.289773+09:00",
-    "https://www.fsa.go.jp/inter/fsf/20261126/20261126.html": "2026-11-27T02:41:52.289773+09:00",
-    "https://www.fsa.go.jp/common/conference/minister/2026b/20261120-1.html": "2026-11-27T02:41:52.289773+09:00",
-    "https://www.fsa.go.jp/news/r8/singi/20261125.html": "2026-11-27T02:41:52.289773+09:00",
-    "https://www.boj.or.jp/about/press/koen_2026/ko261126a.htm": "2026-11-27T12:17:51.154225+09:00",
-    "https://www.boj.or.jp/about/press/koen_2026/ko261127a.htm": "2026-11-27T12:17:51.154225+09:00",
-    "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261126a.htm": "2026-11-27T12:17:51.154225+09:00",
-    "https://www.boj.or.jp/statistics/boj/other/other_gai/gai2609.pdf": "2026-11-27T12:17:51.154225+09:00",
-    "https://www.boj.or.jp/finsys/rfs/rfs261126.pdf": "2026-11-27T12:17:51.154225+09:00",
-    "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261120.xlsx": "2026-11-27T12:17:51.154225+09:00",
-    "https://www.boj.or.jp/research/research_data/cpi/index.htm": "2026-11-27T12:17:51.154225+09:00",
-    "https://www.jpx.co.jp/corporate/news/news-releases/0063/t13vrt000002qhap-att/20261127.pdf": "2026-11-27T12:17:51.154225+09:00",
     "http://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf": "2026-12-01T18:36:08.862540+09:00",
     "http://www.boj.or.jp/about/press/koen_2026/ko261130a.htm": "2026-12-01T18:36:08.862540+09:00",
     "http://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf": "2026-12-01T18:36:08.862540+09:00",
@@ -278,6 +249,7 @@
     "https://www.fsa.go.jp/common/conference/danwa/20261201-2.html": "2026-12-25T23:44:56.085279+09:00",
     "https://www.fsa.go.jp/common/conference/minister/2026b/20261215-1.html": "2026-12-25T23:44:56.085279+09:00",
     "https://www.fsa.go.jp/common/conference/minister/2026b/20261217-1.html": "2026-12-25T23:44:56.085279+09:00",
-    "https://www.fsa.go.jp/common/conference/minister/2026b/20261218-1.html": "2026-12-25T23:44:56.085279+09:00"
+    "https://www.fsa.go.jp/common/conference/minister/2026b/20261218-1.html": "2026-12-25T23:44:56.085279+09:00",
+    "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf": "2026-12-28T09:18:43.088471+09:00"
   }
 }
