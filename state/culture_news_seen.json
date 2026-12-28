@@ -159,6 +159,15 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kemxUMzZFUDNjOEYtX1RMazVHREpjbWtzdGlWaXJJYVdNN0ZGMUlJckdYajJuRUNJNVFPZFhLY0RKVEFmVEw0TnFCZUxTU0c4MU1vbG5pRkdXbTQyQ0ZNTlVodE82SWl2?oc=5": "2026-12-27T09:37:31.462902+09:00",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZEtpSGF0WGt4X3VlOXZseVc5ZEdXMDFpYnBuanBqVnZkRVdsNWw3SUd4T3FHcDYxd29USFNOSURXQTgyOGtFYnFNeVdVT2d0aTN1ejFpcmlTbTVXdVY5YWhWZHBBUFZQRERIb0VMTllBaWxxaEpZTGFfVVNVSnNOOW1jV2gtZ3VMMXc?oc=5": "2026-12-27T09:37:31.462902+09:00",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43NnZ5eWZjRGVSUkZzLUJadTRLMUdUQk9HdlpHV3ZPY0Y0eHJIYklaQ1dweVNELW9rRGprR1dpMjZTaC1FeTdJQklpY0xHaUJ3ZEJQUTFCVFE1UTk0Q2tVS2E1Xzg2QQ?oc=5": "2026-12-27T09:37:31.462902+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mdHRXMGdZYzRHNWhhUlNmZmsxWGZDb25Ya1l1Tkh5eGNNYXJnOFpQTzJOd29NUFJ3S3pybjdyOGdFUFFpd2hNaW1ndV9kVU1DM2h4VFBNcGVjcjYwZWtwOWlBbU5CaFhx?oc=5": "2026-12-28T06:34:39.926798+09:00"
-  }
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mdHRXMGdZYzRHNWhhUlNmZmsxWGZDb25Ya1l1Tkh5eGNNYXJnOFpQTzJOd29NUFJ3S3pybjdyOGdFUFFpd2hNaW1ndV9kVU1DM2h4VFBNcGVjcjYwZWtwOWlBbU5CaFhx?oc=5": "2026-12-28T06:34:39.926798+09:00",
+    "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/": "2026-12-28T09:57:13.143961+09:00",
+    "https://gigazine.net/news/20261227-apollo-8-nuclear-test/": "2026-12-28T09:57:13.143961+09:00",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHQ0J4UzVzMF9wY1BSbk5uZGthNzlvSGQ5Rk9JSlFabHhhZndTSWJsVVVpQlR2dDBmc2phM01Vb2ctbGw5XzhwV2NzUy1RMU15OHFjTGJxUzczSEQ3cWtSc2tBazJ4cVptdXg0RkRxR2E3Qmg4?oc=5": "2026-12-28T09:57:13.143961+09:00",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcnZUYXo2OExCTGhjTDcwZHYwYzNDZVRfay1NaU9TbExocHhXdTFZRHVtTzZwOHZQdWxTaW00ODhOVURUbWlPenJUVlNkNS1QalllY3RUWUR4aUZKUjBxXzVkRlp5ZkkwZ3ZVOVVDSUgtMm5QeTZBZFVSVmcyV0dRU241b21uZXNHcnRzWTU2ZEIxU1oxYmM4?oc=5": "2026-12-28T09:57:13.143961+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xSEpUTHpEQ2M2aFpWMHZvSG00VTN1V0VDSEtZeFRXanBMQUtQSGROMXVrTU9iS2pvQk5DbmgzSmdGUHd5V0tZX1BUUFNPY3VxeV9LQ09vUkc4V1VqdjUtbTY1SkxTelRW?oc=5": "2026-12-28T09:57:13.143961+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VNEV1OWFCb0w3YzVoN0VIMkhsQ0Z2aGFwa3FVTnZvV2ZsZi1hVkFrM2M2U2JlQVBwYzl1cnphQVVBOHpPUm5DeUZab05taDdfUWtOOXQ4YUhER1FsanpXQ01qcl9hRnM4?oc=5": "2026-12-28T09:57:13.143961+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZT0t5MWJ6VG9JX2pIY2RYbFA5bGVkZWxTcXc5NWRHbk5KdTlNdlp5ZU9veDhwV09JOU5yelk2NlMzaHRDNHZwRkZyUVhzaWNLNkhSdElXd2JWV2lEUTBRMXJrOVJPSGE5?oc=5": "2026-12-28T09:57:13.143961+09:00"
+  },
+  "_gemini_backoff:quota": "2026-12-28T17:00:00+09:00",
+  "_gemini_backoff_basis:quota": "日次境界の推定時刻(Googleの待ち時間が境界を越えるため短縮。回復は保証されない)／日次境界(太平洋時間0時・推定)"
 }
