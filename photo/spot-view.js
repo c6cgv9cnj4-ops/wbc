@@ -13,7 +13,9 @@
     };
     const esc = escapeHtml;
     const prefs = Object.assign({ tastes: [], budget: 240, want: [], visited: [] }, load());
+    prefs.open = false; // 絞り込みは毎回たたんで始める
     let limit = PAGE, weather = {}, weatherState = '', openCards = new Set(), saitamaSoba = [];
+    const swapped = {}, openPlans = new Set(); // その日だけ選び直した場所 / 開いている詳細
 
     function load() { try { return JSON.parse(localStorage.getItem(PREF_KEY)) || {}; } catch (e) { return {}; } }
     function save() { try { localStorage.setItem(PREF_KEY, JSON.stringify(prefs)); } catch (e) { /* 保存不可でも表示は続ける */ } }
@@ -93,7 +95,7 @@
         if (!near.length) { weatherState = '予報が出る前の日付です'; return; }
         try {
             const spots = new Map();
-            near.forEach(d => candidates(d, now).slice(0, 10).forEach(c => spots.set(c.spot.id, c.spot)));
+            near.forEach(d => candidates(d, now).filter((c, i) => i < 10 || c.spot.id === swapped[A.iso(d)]).forEach(c => spots.set(c.spot.id, c.spot)));
             const list = [...spots.values()];
             if (!list.length) return;
             const ds = near.map(A.iso).sort();
@@ -130,7 +132,7 @@
         const st = x.st.state;
         // 旬単位で調べた期間か、現地情報を確認済みの場合だけ言い切る。月単位の目安しかないものは「時期内」
         const sure = x.st.precise || verified;
-        return badge(st, st !== 'peak' ? STATE[st][0] : !sure ? '時期内（目安）' : x.sub.plant ? '見頃' : '今が狙い目');
+        return badge(st, st !== 'peak' ? STATE[st][0] : !sure ? '撮れる時期（目安）' : x.sub.plant ? '見頃' : '今が狙い目');
     }
     const period = x => x.st.win ? S.windowText(x.st.win) + (x.st.precise ? '' : '・月単位の目安') : '通年';
     function lightLine(sp, plan) {
@@ -185,34 +187,45 @@
         return (bus ? '<p class="text-sm text-slate-200"><strong class="text-emerald-300">🚌 ' + bus.t + '</strong> ' + bus.stop + '発 → 北本駅西口 ' + S.hhmm(bus.arrive) + '着のバスが目安</p>' : '') +
             '<p class="text-sm text-slate-200"><strong class="text-emerald-300">🚃 電車</strong> 片道 約' + c.travel + '分<span class="text-slate-400 text-xs">（距離からの概算）</span>。正確な時刻と運賃は下の「電車を調べる」で、到着時刻を入れた状態で開きます。</p>';
     }
-    function planCard(c, d) {
-        const sp = c.spot, p = c.plan, a = acc(sp, d);
+    // 家を出る・撮る・帰るの3つの時刻。帰りのバスの乗車は往路の実績（8〜12分）から12分で見込む
+    function dayTimes(c, d) {
+        const p = c.plan, a = acc(c.spot, d);
+        if (c.verified) {
+            const last = a.back[a.back.length - 1], bus = last[1] === '北本駅西口';
+            // 帰りの最初の乗り物に、現地からの徒歩分を引いて間に合う時刻まで
+            const leave = A.toMin(a.back[0][0]) - (a.walkOnly ? 0 : Math.max(10, a.walk || 0));
+            return { out: a.go[0][0], s: Math.max(p.win.s, A.toMin(a.go[a.go.length - 1][0])), e: Math.min(p.win.e, leave), home: bus ? S.hhmm(A.toMin(last[0]) + 12) + 'ごろ' : last[0] };
+        }
+        const bus = fromHome() ? A.busBefore(p.win.s - c.travel + 14, d) : null, end = p.win.e + c.travel;
+        return { out: bus ? bus.t : S.hhmm(Math.max(0, p.win.s - c.travel)) + 'ごろ', s: p.win.s, e: p.win.e, home: (end >= 1440 ? '翌' + S.hhmm(end - 1440) : S.hhmm(end)) + 'ごろ' };
+    }
+    function planCard(c, d, isSwapped) {
+        const sp = c.spot, p = c.plan, a = acc(sp, d), key = sp.id + A.iso(d);
         p.date = d;
-        const arrive = c.verified ? A.toMin(a.go[a.go.length - 1][0]) : 0; // 着く前の時間は見せない
-        return '<article class="bg-slate-800 border border-emerald-700/70 rounded-xl p-4 space-y-3">' +
+        const t = dayTimes(c, d), cell = (name, v, cls) => '<div class="' + (cls || '') + '"><div class="text-xs text-slate-400">' + name + '</div><div class="font-extrabold tabular-nums whitespace-nowrap ' + (cls ? 'text-amber-300' : 'text-white') + '">' + v + '</div></div>';
+        return '<article data-plan="' + A.iso(d) + '" class="scroll-mt-28 bg-slate-800 border border-emerald-700/70 rounded-xl p-4 space-y-3">' +
             '<div class="flex flex-wrap items-center gap-2"><span class="text-lg font-extrabold text-emerald-300">' + label(d) + '</span>' + stateBadge(p, a.seasonOk) +
-                (c.verified ? '' : '<span class="text-xs text-slate-400">交通は概算</span>') + '</div>' +
+                (isSwapped ? '<button type="button" data-unswap="' + A.iso(d) + '" class="ml-auto min-h-[44px] px-2 text-sm text-sky-300 underline">おすすめに戻す</button>' : '') + '</div>' +
             '<div><h3 class="text-xl font-bold text-white leading-snug">' + esc(sp.name) + '</h3>' +
-                '<p class="text-sm text-slate-200 mt-1">' + esc(a.pitch || p.sub.label) + '</p>' +
-                '<p class="text-xs text-slate-400 mt-1">時期: ' + esc(p.sub.label) + '（' + period(p) + '）</p></div>' +
-            '<div class="bg-slate-900/70 rounded-lg p-3 space-y-1">' +
-                '<p class="text-base font-bold text-amber-300">🕒 ' + S.hhmm(Math.max(p.win.s, arrive)) + '〜' + S.hhmm(p.win.e) + ' <span class="text-xs font-normal text-slate-300">' + p.win.why + '</span></p>' +
-                '<p class="text-xs text-slate-300">' + lightLine(sp, p) + '</p>' +
-                '<p class="text-xs text-slate-300">' + weatherLine(p.weather) + '</p>' +
-                '<p class="text-xs text-slate-300">📷 ' + S.LENS[p.kind] + '（35mm判換算）</p></div>' +
-            (c.verified
-                ? '<p class="text-sm text-slate-200"><strong class="text-emerald-300">🚃 ' + esc(a.best) + '</strong>。' + esc(a.fare) + '</p><div class="grid sm:grid-cols-2 gap-3">' + legs('行き', a.go) + legs('帰り', a.back) + '</div>' + stepsLine(a)
+                '<p class="text-sm text-slate-200 mt-1">' + esc(c.verified && a.pitch ? a.pitch : p.sub.label) + '</p></div>' +
+            '<div class="bg-slate-900/70 rounded-lg p-3 flex justify-between gap-2 text-base">' + cell((fromHome() ? '家を出る' : '出発') + (c.verified ? '' : '（概算）'), t.out) + cell('撮る', S.hhmm(t.s) + '〜' + S.hhmm(t.e), 'text-center') + cell(fromHome() ? '帰宅' : '戻り', t.home) + '</div>' +
+            '<p class="text-sm text-slate-200">' + weatherLine(p.weather) + '</p>' +
+            '<p class="text-sm text-slate-200">' + (c.verified ? (a.walkOnly ? '🚶 ' : '🚃 ') + esc(a.best) + '。' + esc(a.fare) : '🚃 片道 約' + c.travel + '分（距離からの概算。行く前に「電車を調べる」で確認）') + '</p>' +
+            '<div class="grid grid-cols-2 gap-2">' + link(a.walkOnly ? mapUrl(sp, 'walking') : transitUrl(sp, d, p.win.s), a.walkOnly ? '歩きの道順' : '電車を調べる', 'bg-emerald-600 hover:bg-emerald-500 text-white') + link(mapUrl(sp, 'driving'), '車のルート') + '</div>' +
+            '<details data-key="' + key + '"' + (openPlans.has(key) ? ' open' : '') + ' class="border-t border-slate-700 pt-1"><summary class="cursor-pointer min-h-[44px] flex items-center text-sm font-bold text-emerald-300">▼ 乗る時刻・駐車場・注意・近くの店</summary><div class="space-y-3 pt-1">' +
+            (c.verified ? '<div class="grid sm:grid-cols-2 gap-3">' + legs('行き', a.go) + legs('帰り', a.back) + '</div>' + stepsLine(a)
                 : genericAccess(c, d) + (a.best ? '<p class="text-sm text-slate-200">' + esc(a.best) + (a.fare ? '。' + esc(a.fare) : '') + '</p>' : '')) +
             parkingRow(a) +
-            (a.caution ? '<p class="text-sm text-amber-200">⚠️ ' + esc(a.caution) + '</p>' : '<p class="text-xs text-slate-400">営業日と開園時間は公式サイトで確認してください。</p>') +
-            '<div class="grid grid-cols-2 sm:flex gap-2">' + link(a.walkOnly ? mapUrl(sp, 'walking') : transitUrl(sp, d, p.win.s), a.walkOnly ? '歩きの道順' : '電車を調べる', 'bg-emerald-600 hover:bg-emerald-500 text-white') + link(mapUrl(sp, 'driving'), '車のルート') + link(sp.officialUrl, '公式サイト') + markButtons(sp) + '</div>' +
-            nearbyShops(sp, d) + sources(a) + '</article>';
+            (a.caution ? '<p class="text-sm text-amber-200">⚠️ ' + esc(a.caution) + '</p>' : '<p class="text-sm text-slate-300">営業日と開園時間は公式サイトで確認してください。</p>') +
+            '<div class="text-sm text-slate-300 space-y-1"><p>🕒 ' + p.win.why + '。' + lightLine(sp, p) + '</p><p>📷 ' + S.LENS[p.kind] + '（35mm判換算）</p><p>時期: ' + esc(p.sub.label) + '（' + period(p) + '）</p></div>' +
+            nearbyShops(sp, d) +
+            '<div class="grid grid-cols-3 gap-2">' + link(sp.officialUrl, '公式サイト') + markButtons(sp) + '</div>' + sources(a) + '</div></details></article>';
     }
+    // 押すとその日の提案が入れ替わる
     function miniRow(c, d) {
-        const p = c.plan;
-        return '<li class="py-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm"><span class="text-slate-400 text-xs">' + label(d) + '</span>' + stateBadge(p) +
-            '<strong class="text-white">' + esc(c.spot.name) + '</strong><span class="text-slate-300">' + esc(p.sub.label) + '</span>' +
-            '<span class="text-amber-300 tabular-nums">' + S.hhmm(p.win.s) + '〜' + S.hhmm(p.win.e) + '</span><span class="text-slate-400 text-xs">片道 約' + c.travel + '分</span></li>';
+        const p = c.plan, t = dayTimes(c, d);
+        return '<li><button type="button" data-swap="' + c.spot.id + '" data-date="' + A.iso(d) + '" class="w-full text-left min-h-[56px] py-2.5 flex items-center gap-3 text-sm"><span class="flex-1 min-w-0"><strong class="block text-white text-base">' + esc(c.spot.name) + '</strong><span class="block text-slate-300">' + esc(p.sub.label) + '</span>' +
+            '<span class="block text-slate-300 tabular-nums">' + t.out + '発 → <span class="text-amber-300">' + S.hhmm(t.s) + '〜' + S.hhmm(t.e) + '</span> → ' + t.home + (fromHome() ? '帰宅' : '戻り') + (c.verified ? '' : '（概算）') + '</span></span><span class="shrink-0 text-emerald-300 font-bold">これにする</span></button></li>';
     }
     function chips() {
         const chip = (on, attr, text) => '<button type="button" ' + attr + ' aria-pressed="' + on + '" class="min-h-[40px] px-3 rounded-full text-sm border whitespace-nowrap ' + (on ? 'bg-emerald-600 border-emerald-500 text-white font-bold' : 'border-slate-600 text-slate-200 hover:bg-slate-700') + '">' + text + '</button>';
@@ -229,14 +242,22 @@
         const picks = pair ? [[pair.sat, days[0]], [pair.sun, days[1]]] : [[c0[0], days[0]], [c1[0], days[1]]].filter(x => x[0]);
         picks.sort((a, b) => S.msAt(a[1], 0) - S.msAt(b[1], 0));
         if (fromHome()) rememberPicks(picks);
-        const used = new Set(picks.map(x => x[0].spot.id));
-        const others = S.diversify(c0.filter(c => !used.has(c.spot.id)).slice(0, 15), 3);
+        const fit = picks.map((x, i) => {
+            const id = swapped[A.iso(x[1])], c = id && (A.iso(x[1]) === A.iso(days[0]) ? c0 : c1).find(y => y.spot.id === id);
+            return c ? [c, x[1], true] : x;
+        });
+        const used = new Set(fit.map(x => x[0].spot.id));
+        const others = [[c0, days[0]], [c1, days[1]]].sort((a, b) => S.msAt(a[1], 0) - S.msAt(b[1], 0))
+            .map(g => {
+                const three = S.diversify(g[0].filter(c => !used.has(c.spot.id)).slice(0, 15), 3);
+                three.forEach(c => used.add(c.spot.id)); // 土曜に出した場所は日曜に重ねない
+                return [three, g[1]];
+            }).filter(g => g[0].length);
         const waits = spotsData.filter(sp => acc(sp).wait && A.closedOn(sp.id, days[0]) && !(acc(sp).waitUntil < A.iso(days[0])));
-        box.innerHTML = '<div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="text-xl font-bold text-white">次の土日はここ</h2><span class="text-xs text-slate-400">' + (fromHome() ? '北本団地' : '現在地') + '発</span></div>' +
-            (picks.length ? '<div class="grid lg:grid-cols-2 gap-4 items-start">' + picks.map(x => planCard(x[0], x[1])).join('') + '</div>' : '<p class="text-slate-300 text-sm">この条件で行ける候補がありません。移動時間を長くするか、好みを減らしてください。</p>') +
-            chips() +
-            (others.length ? '<div class="bg-slate-800/60 border border-slate-700 rounded-xl px-4 py-2"><h3 class="text-sm font-bold text-slate-300 pt-1">ほかの候補</h3><ul class="divide-y divide-slate-700/70">' + others.map(c => miniRow(c, days[0])).join('') + '</ul></div>' : '') +
-            (waits.length ? '<p class="text-xs text-slate-400">今回見送り：' + waits.map(sp => esc(sp.name) + '（' + esc(acc(sp).wait) + '）').join('、') + '</p>' : '');
+        box.innerHTML = '<div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="text-xl font-bold text-white">次の土日はここ</h2><button type="button" data-origin="1" class="min-h-[44px] px-3 rounded-lg border border-slate-600 text-sm text-slate-200">' + (fromHome() ? '北本団地発 ▸ 現在地発にする' : '現在地発 ▸ 団地発に戻す') + '</button></div>' +
+            (picks.length ? '<div class="grid lg:grid-cols-2 gap-4 items-start">' + fit.map(x => planCard(x[0], x[1], x[2])).join('') + '</div>' : '<p class="text-slate-300 text-sm">この条件で行ける候補がありません。移動時間を長くするか、好みを減らしてください。</p>') +
+            others.map(g => '<div class="bg-slate-800/60 border border-slate-700 rounded-xl px-4 py-2"><h3 class="text-sm font-bold text-emerald-300 pt-1">' + label(g[1]) + ' ほかの候補</h3><ul class="divide-y divide-slate-700/70">' + g[0].map(c => miniRow(c, g[1])).join('') + '</ul></div>').join('') + chips() +
+            (waits.length ? '<details class="text-sm text-slate-300 px-1"><summary class="cursor-pointer min-h-[44px] flex items-center">▼ 今回見送った場所と理由（' + waits.length + '件）</summary><ul class="space-y-1 pb-2">' + waits.map(sp => '<li><strong class="text-white">' + esc(sp.name) + '</strong>: ' + esc(acc(sp).wait) + '</li>').join('') + '</ul></details>' : '');
     }
 
     // ---- 一覧 ----
@@ -296,12 +317,26 @@
         const v = b.dataset;
         if (v.open) { if (!openCards.delete(v.open)) openCards.add(v.open); renderList(); }
         else if (v.more) { limit += PAGE; renderList(); }
+        else if (v.origin) toggleOrigin();
+        else if (v.swap || v.unswap) {
+            const day = v.date || v.unswap;
+            if (v.swap) swapped[day] = v.swap; else delete swapped[day];
+            renderWeekend(); refreshWeather();
+            const el = document.querySelector('[data-plan="' + day + '"]');
+            if (el) el.scrollIntoView({ block: 'start' });
+        }
         else if (v.mark) { toggle(prefs[v.mark], v.id); save(); renderWeekend(); renderList(); }
         else if (v.taste || v.budget) {
             if (v.taste) toggle(prefs.tastes, v.taste); else prefs.budget = +v.budget;
             prefs.open = true; save(); renderWeekend(); refreshWeather();
         }
     });
+    // 天気の更新などで描き直しても、開いた詳細は開いたままにする
+    document.getElementById('weekendPanel').addEventListener('toggle', e => {
+        const k = e.target.dataset.key;
+        if (k) { if (e.target.open) openPlans.add(k); else openPlans.delete(k); }
+        if (e.target.id === 'prefBox') { prefs.open = e.target.open; save(); }
+    }, true);
     ['searchInput', 'prefFilter', 'monthFilter', 'sortBy'].forEach(id => {
         const el = document.getElementById(id);
         el.addEventListener(id === 'searchInput' ? 'input' : 'change', () => { limit = PAGE; renderList(); });
