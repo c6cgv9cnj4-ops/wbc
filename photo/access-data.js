@@ -142,6 +142,21 @@
         const k = iso(d), r = (ROUTES[id] || []).find(x => k >= x.from && k <= x.until);
         return r ? Object.assign({}, base, r, { timesUntil: r.until }) : base;
     }
+    // 団地の停留所から現地まで・現地から団地までの実績（時刻表で調べた行程のうち長いほう）。無ければ null
+    function known(id) {
+        const base = SPOTS[id] || {}, list = (ROUTES[id] || []).concat(base.go ? [base] : []).filter(r => r.go && r.back);
+        if (!list.length) return null;
+        const back = r => toMin(r.back[r.back.length - 1][0]) - toMin(r.back[0][0]) + (base.walkOnly ? 0 : 12 + (r.walk != null ? r.walk : base.walk || 0));
+        return { go: Math.max(...list.map(r => r.travel)), back: Math.max(...list.map(back)) };
+    }
+    // 距離だけの計算は、乗り換え待ち・駅からの徒歩・団地のバスを含まず短く出る。調べた行程との差をもとに上乗せする
+    // raw = 距離からの分, urban = 東京・神奈川・千葉, km = 出発地と団地の距離, homeRaw = 団地からの raw
+    function doorToSpot(id, raw, urban, km, homeRaw) {
+        const k = known(id), near = Math.max(0, 1 - km / 40);
+        if (k && km < 5) return k.go;
+        const margin = urban ? 15 + 15 * near : 35 + (Math.min(raw, 70) - 35) * near;
+        return Math.round(raw + Math.max(margin, k ? (k.go - homeRaw) * near : 0));
+    }
     const toMin = t => +t.slice(0, 2) * 60 + +t.slice(3);
     // 駅に by 分までに着ける最後のバス（乗り換え6分込み）。土日のみ
     function busBefore(by, d) {
@@ -149,7 +164,7 @@
         const pick = (list, stop, ride) => list.split(' ').filter(t => toMin(t) + ride + 6 <= by).slice(-1).map(t => ({ t: t, stop: stop, arrive: toMin(t) + ride }))[0];
         return pick(BUS.toStationLate, '北本団地', 12) || pick(BUS.toStation, BUS.stop, BUS.rideMin) || null;
     }
-    const api = { BUS, SPOTS, at, iso, weekday, closedOn, timesValid, busBefore, toMin };
+    const api = { BUS, SPOTS, at, iso, weekday, closedOn, timesValid, busBefore, toMin, known, doorToSpot };
     if (typeof module !== 'undefined' && module.exports) module.exports = api;
     else root.AccessData = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -130,3 +130,22 @@ console.log('吹上 12/29', S.hhmm(k.rise), S.hhmm(k.set), '日没方位', k.set
 spots.forEach(s => s.subjects.filter(x => /[（）]/.test(x.label.replace(/（[^）]*）/, ''))).forEach(x => console.log('要確認', s.name, x.label)));
 if (process.argv[2]) spots.forEach(s => console.log(s.name, '|', s.subjects.map(x => x.label + '[' + x.kind + (x.event ? '/行事' : '') + ' ' + x.windows.map(S.windowText) + ']').join(' ')));
 console.log('OK');
+
+// 始発より前に出ないと間に合わない時間帯は、着ける時刻からに詰める
+{
+    const L = require('../photo/spot-logic.js'), assert2 = require('assert');
+    const spot = { lat: 35.7, lng: 139.57, subjects: L.parseSubjects('冬の野鳥（12-2月）', null) };
+    const base = { date: { y: 2027, m: 1, d: 3 }, tastes: [], budget: 240, travel: 114 };
+    const p = L.planSpot(spot, Object.assign({ earliest: 373 }, base));
+    assert2.ok(p && p.win.s === 373 + 114 && p.win.e - p.win.s >= 30, '始発で着ける時刻から');
+    assert2.strictEqual(L.planSpot(spot, Object.assign({ earliest: 450 }, base)), null, '30分撮れないなら出さない');
+}
+
+// 移動の見込みは、時刻表で調べた実績より短く出さない
+{
+    const A2 = require('../photo/access-data.js'), assert3 = require('assert');
+    assert3.deepStrictEqual([A2.known('spot-98').go, A2.known('spot-1').go, A2.known('spot-2')], [195, 40, null]);
+    assert3.strictEqual(A2.doorToSpot('spot-98', 70, false, 1, 70), 195);
+    assert3.strictEqual(A2.doorToSpot('spot-none', 81, true, 0, 81), 111); // 東京方面は30分上乗せ
+    assert3.strictEqual(A2.doorToSpot('spot-none', 44, true, 44, 84), 59); // 都内から都内は15分上乗せ
+}

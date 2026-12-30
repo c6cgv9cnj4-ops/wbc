@@ -527,11 +527,14 @@
             if (!navigator.geolocation) { showErrorToast('この端末は位置情報（GPS）に対応していません'); return; }
             const btn = document.getElementById('originToggleBtn');
             if (btn) { btn.disabled = true; btn.innerHTML = '📍 現在地を取得中…'; }
+            const inline = document.querySelector('[data-origin]'), inlineText = inline ? inline.textContent : '';
+            if (inline) { inline.disabled = true; inline.textContent = '📍 現在地を取得中…'; }
             navigator.geolocation.getCurrentPosition(function (pos) {
                 window.currentOrigin = { lat: pos.coords.latitude, lng: pos.coords.longitude, name: '現在地', isGPS: true };
                 applyOriginToActiveTab();
             }, function (err) {
                 if (btn) { btn.disabled = false; btn.innerHTML = '📍 現在地から探す'; }
+                if (inline) { inline.disabled = false; inline.textContent = inlineText; }
                 showErrorToast('位置情報の取得が許可されていません（北本起点のまま表示します）');
             }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
         }

@@ -200,6 +200,8 @@
             const kind = x.sub.kind, win = shootWindow(kind, sun);
             // 開園時間に合わせて切り詰め、30分も残らないなら候補から外す
             if (o.open) { win.s = Math.max(win.s, o.open[0]); win.e = Math.min(win.e, o.open[1]); if (win.e - win.s < 30) return; }
+            // 始発や現在時刻より前には出られない。着ける時刻から撮り始め、30分も残らないなら外す
+            if (o.earliest != null) { win.s = Math.max(win.s, o.earliest + o.travel); if (win.e - win.s < 30) return; }
             const depart = win.s - o.travel - 15;
             // 出発が過ぎていても、着いてから30分以上撮れるなら候補に残す
             if (o.nowMin != null && o.nowMin + o.travel + 30 > win.e) return;
