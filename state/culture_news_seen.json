@@ -1,19 +1,5 @@
 {
   "seen_urls": {
-    "https://nobi.com/jp/entry-1267.html": "2026-12-16T18:29:15.655367+09:00",
-    "https://nobi.com/jp/entry-1265.html": "2026-12-16T18:29:15.655367+09:00",
-    "https://nobi.com/jp/products_design/tech/entry-1264.html": "2026-12-16T18:29:15.655367+09:00",
-    "https://gigazine.net/news/20261216-anthropic-economic-index-december-2026/": "2026-12-16T18:29:15.655367+09:00",
-    "https://gigazine.net/news/20261216-jalapeno-agentx-benchmark/": "2026-12-16T18:29:15.655367+09:00",
-    "https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/": "2026-12-16T18:29:15.655367+09:00",
-    "https://gigazine.net/news/20261216-anthropic-ai-work/": "2026-12-16T18:29:15.655367+09:00",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BVXJJU005LWkwV2lYTkVVNThtNDRSZlhMWXI5Q2E5VkdBU2dnNXlpWHF0Rmh2VC05ZVFIa1U2R0NMZUpZeW5QSHpJR1c?oc=5": "2026-12-16T18:29:15.655367+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QbDZ0TDFDdEcweXpOSnVDY0JmaFE5ZW85RmhfLXlCdzJNSXJzaFIzdWVPaE1qaFFCNmE3alpvWC1XZVFTZU5kYkd0QWlmT0FOck4ya2hBTFdmMTljWWxDWnZKMk1IQUhi?oc=5": "2026-12-16T18:29:15.655367+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQ1E4Ry1qazJIandMV0toVGpBUDJydE9wb3VrdU9PUVZsSTlfZElfYll4N05FU1ZMbVhFOVJwUHl0VDBxQ0w3aUo1bWJIbG1MaFJvZFUxVHR2WTkyNEVjcnFta3pBRjBn?oc=5": "2026-12-16T18:29:15.655367+09:00",
-    "https://gigazine.net/news/20261216-anthropic-policy-principles/": "2026-12-17T06:33:38.991344+09:00",
-    "https://gigazine.net/news/20261216-openai-preserving-human-understanding/": "2026-12-17T06:33:38.991344+09:00",
-    "https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/": "2026-12-17T06:33:38.991344+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uUjk3elhPNTJ4U1NZeE5jMFkxWEJJSjRqVDVyWUs0bmZ3NmRqMzMtdTlteDA3NkY3Qk1tRU41SkhRb3YybzdvVUYxRlhka2hTY3V0a0E2bjk5eTJwUnBSUzBRU0NVTGZMRkE?oc=5": "2026-12-17T06:33:38.991344+09:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHd21lUVQxS1U4YUtTQlNxVU5jOGlOOXpWekhQVjRZSnB6ZUdQX0x5NFVWaFVxV01TSGFzTGxOeDhaQ0xPMm1fYWUweUd1NElOU3JJYk5jUVlaY3AxRmJPaG0wWWV5TnFu?oc=5": "2026-12-17T10:45:48.861671+09:00",
     "https://www.itmedia.co.jp/news/article/2612/17/2000004123/": "2026-12-18T06:31:11.711782+09:00",
     "https://gigazine.net/news/20261217-apple-vision-pro-out-stock/": "2026-12-18T06:31:11.711782+09:00",
@@ -166,8 +152,22 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TQUNhY2paaEFsaExmeVNlb3RXZTl6SWRlOUIwbV9EZ2h2T3FoWUhyQWJMOGxadlpObmhyeGktT3BUb0dydGpfTXRtRnV0T2FZcGkySnFsMWE5MDIwdnhqMFhfTEpPcXVwZlRJaTRiU0czQ1FjN2c?oc=5": "2026-12-30T10:50:59.196133+09:00",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZZERaeU81bWpjYkFYMk5PTFNhendubFJBOExEZzVCUDNUNXh5WnBZZWJPWGNSYmF3dE14aHVwR1VmYzZ0VWVoZmNGYTZ6b2VQZXBtMXY4UlVfZ0Ruai0wcVpUbTlxUQ?oc=5": "2026-12-30T10:50:59.196133+09:00",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE53UVUwaVhqTHRUU2ZXTWhBTnMxZVFrOTVQWXAyajdzeXFuaVhYdWtMWHMxMGxZLUhndWlXeUQ1MXlnR3NpNV9nTEp3WlluUzBHZFo2QXlnQTRDLWJkZ0VISGp4dFd5bjZ0aHJZ?oc=5": "2026-12-30T10:50:59.196133+09:00",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2TzhlNF84VDRNVW1tcl9OR3U3OExpWWoyLUlsZ2paQU9ZZXlrUlFnX3JFS0o5TkpKeWFIeWtuZ2p1SC1TRUdZTlZsNjVkLWwzcnpING5qNkpKLWpaOFJGdWFnNk5tc2YzUDdFaGVUVTRBWTZTbm5Dek5yT1V5T00?oc=5": "2026-12-30T10:50:59.196133+09:00"
-  },
-  "_gemini_backoff:quota": "2026-12-30T17:00:00+09:00",
-  "_gemini_backoff_basis:quota": "日次境界の推定時刻(Googleの待ち時間が境界を越えるため短縮。回復は保証されない)／日次境界(太平洋時間0時・推定)"
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2TzhlNF84VDRNVW1tcl9OR3U3OExpWWoyLUlsZ2paQU9ZZXlrUlFnX3JFS0o5TkpKeWFIeWtuZ2p1SC1TRUdZTlZsNjVkLWwzcnpING5qNkpKLWpaOFJGdWFnNk5tc2YzUDdFaGVUVTRBWTZTbm5Dek5yT1V5T00?oc=5": "2026-12-30T10:50:59.196133+09:00",
+    "https://nobi.com/jp/entry-1267.html": "2026-12-31T06:33:49.455717+09:00",
+    "https://nobi.com/jp/entry-1265.html": "2026-12-31T06:33:49.455717+09:00",
+    "https://nobi.com/jp/products_design/tech/entry-1264.html": "2026-12-31T06:33:49.455717+09:00",
+    "https://gigazine.net/news/20261230-ebook-store/": "2026-12-31T06:33:49.455717+09:00",
+    "https://gigazine.net/news/20261230-anthropic-crypto-dump/": "2026-12-31T06:33:49.455717+09:00",
+    "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/": "2026-12-31T06:33:49.455717+09:00",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WMmpIUDV3R0lJYWlYNEhEaGRjZ21RM3NjX1ZlWHNkZGw3bGZKd2xEVW1iTnU4RllIRjhzM1ZEX2sxbDRQUEJDUVAxYU9uRzZMN2p3dHdtTlZXMW5WWHlXaDkwam9FVzVNV3pz?oc=5": "2026-12-31T06:33:49.455717+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRNEJiZGVMdldFemt4S29NYTF4ZXlhYzZMWThDSEgxRV9BWmpTQ1F3aGdvSGU5d1lXNHROS1RLQ1dhVEFpUG9pZkJobUYzNG5XTE9JY2VlY0xBaFpRSkNuRmJVT2xQSFl1?oc=5": "2026-12-31T06:33:49.455717+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SEJkTEFiXzdQSlRRek1meWhidE9JVmNfWFBhZ3J3aHdOVGlBeS02MEtSa2ZzemVhbGhEY2RDbkw4RkZYY0RyQWdJSEp5d0pCdUlvZXdjS3hsUEtwdjN4MV9iV0lUNUFL?oc=5": "2026-12-31T06:33:49.455717+09:00",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IVE4tV0E2aTJVci1kWmdFeGF3bDBPOWhqdk1SNVZMc20yZFhLaHBkVk9KajlETVplcTZsOHV6TWtIZU9QMmpoanFHUFg1T3dLVklZVUJrS0NrNXZjNnRLeXdXSDUxa3RfY3lN?oc=5": "2026-12-31T06:33:49.455717+09:00",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BVXJJU005LWkwV2lYTkVVNThtNDRSZlhMWXI5Q2E5VkdBU2dnNXlpWHF0Rmh2VC05ZVFIa1U2R0NMZUpZeW5QSHpJR1c?oc=5": "2026-12-31T06:33:49.455717+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QbDZ0TDFDdEcweXpOSnVDY0JmaFE5ZW85RmhfLXlCdzJNSXJzaFIzdWVPaE1qaFFCNmE3alpvWC1XZVFTZU5kYkd0QWlmT0FOck4ya2hBTFdmMTljWWxDWnZKMk1IQUhi?oc=5": "2026-12-31T06:33:49.455717+09:00",
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GRHdYbXVZNFlTLXptQ2JjUFNEUkN1VnRTdjdQYm5uSEVCb20tcUxtNC02SlJ3RnFsWUxqaVJmLTZNLS1qMVpFSzVqV2NHMDA?oc=5": "2026-12-31T06:33:49.455717+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RX2sxWjFDdGtFWFoxd3JBTDN1VTMtd3FrTEs5a1pNV2ZEM0JuQks4NlFhaVhqTUtMTXRDX19wOEZKNnlOdTJJTzBZRW5qQ0F1MUk1b2FjT2xEdDBBRW15N2hKTWstd2U0?oc=5": "2026-12-31T06:33:49.455717+09:00",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMldGT3RBcDZTcFcwWnliN2FrYXlxZ1RSRnNmeTV1R3Z2R2hXRHpxenA1UThZTHRtZHFWazNMUzZpdHp3SGdaVDJ1bm1ON0ZlaFpDV3dWc0cwclVPVWpITkU0ZDdnSkQ5YmJZYXhFa1dOR29qQ1NzUDlBbDRKS0Fhd2ZWVGpaa1RiSVdYOW5ZUkd1dGFIT1JVVHFPTDVHdXEzZHc?oc=5": "2026-12-31T06:33:49.455717+09:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Hb3VYaFNMYXFlb2I2cVhyZGF2dl8zZG5uck1kQkZXbDJsMndxY3J2VmJ5ODBmdGNkaUxyTjNHb3N1V0k0S0JJLW5aTXd5WkZFZk9BalRqX0gwdw?oc=5": "2026-12-31T06:33:49.455717+09:00"
+  }
 }
