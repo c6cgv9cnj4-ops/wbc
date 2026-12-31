@@ -1,10 +1,5 @@
 {
   "seen_urls": {
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHd21lUVQxS1U4YUtTQlNxVU5jOGlOOXpWekhQVjRZSnB6ZUdQX0x5NFVWaFVxV01TSGFzTGxOeDhaQ0xPMm1fYWUweUd1NElOU3JJYk5jUVlaY3AxRmJPaG0wWWV5TnFu?oc=5": "2026-12-17T10:45:48.861671+09:00",
-    "https://www.itmedia.co.jp/news/article/2612/17/2000004123/": "2026-12-18T06:31:11.711782+09:00",
-    "https://gigazine.net/news/20261217-apple-vision-pro-out-stock/": "2026-12-18T06:31:11.711782+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5idlhuSTlLU1Y1OGw5eGNiamVNZXpLc0swWGxQbmFZMTYxNEdLbEJjcXRia3V5WVJxc1RheFhDWXF4azNPUlpWLThrVHJ0empDcmc4VUc4M1hWanF1RS11OUFObHNGTXlj?oc=5": "2026-12-18T06:31:11.711782+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ObnhyMk5BZWk2WklGVkpRNUNTU044VVRCLV83Wlhka0ZDWHhJdmdnY1ZEd0MyYUlROGppTHA5VzF5MWdhb1NQUURpT3hHVHg2UkVPb0laTHJuRkVHS2NoQVFwZlNxTFJz?oc=5": "2026-12-18T06:31:11.711782+09:00",
     "https://www.itmedia.co.jp/news/article/2612/18/2000004160/": "2026-12-18T09:27:15.265310+09:00",
     "https://gigazine.net/news/20261218-ai-miserable/": "2026-12-18T09:27:15.265310+09:00",
     "https://postcoffee.co/magazine/coffee/daily-coffee/": "2026-12-18T09:27:15.265310+09:00",
@@ -170,6 +165,12 @@
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMldGT3RBcDZTcFcwWnliN2FrYXlxZ1RSRnNmeTV1R3Z2R2hXRHpxenA1UThZTHRtZHFWazNMUzZpdHp3SGdaVDJ1bm1ON0ZlaFpDV3dWc0cwclVPVWpITkU0ZDdnSkQ5YmJZYXhFa1dOR29qQ1NzUDlBbDRKS0Fhd2ZWVGpaa1RiSVdYOW5ZUkd1dGFIT1JVVHFPTDVHdXEzZHc?oc=5": "2026-12-31T06:33:49.455717+09:00",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Hb3VYaFNMYXFlb2I2cVhyZGF2dl8zZG5uck1kQkZXbDJsMndxY3J2VmJ5ODBmdGNkaUxyTjNHb3N1V0k0S0JJLW5aTXd5WkZFZk9BalRqX0gwdw?oc=5": "2026-12-31T06:33:49.455717+09:00",
     "https://gigazine.net/news/20261230-spacex-lunarlink/": "2026-12-31T10:40:14.408542+09:00",
-    "https://gigazine.net/news/20261229-codex-iphone-app/": "2026-12-31T10:40:14.408542+09:00"
+    "https://gigazine.net/news/20261229-codex-iphone-app/": "2026-12-31T10:40:14.408542+09:00",
+    "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/": "2027-01-01T06:32:55.956496+09:00",
+    "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/": "2027-01-01T06:32:55.956496+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwNEZpR2JQUFBDS2lhWTZ5NW9nVzFtOGRGRW44SDNOOGw3eW91OHhRQk45ZGxnY1JEQVV2bWszQ2poSDFxeExvYnlrOVU1NTllM2pzZnFZQVczNURvczJ5QUhNMGptUW41?oc=5": "2027-01-01T06:32:55.956496+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81dTNZekp1YWxQdjIyak80ZFlwVnNRdmFydnBmejUwNFhhOXBsZDF2MEZtVjJJUWYwNkpURnh4bTI3T01VeUxRQTEwcTdTWTJ2Y29nZHhJWDY2OThrbGFrYjVKcE1ZaWxP?oc=5": "2027-01-01T06:32:55.956496+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5idlhuSTlLU1Y1OGw5eGNiamVNZXpLc0swWGxQbmFZMTYxNEdLbEJjcXRia3V5WVJxc1RheFhDWXF4azNPUlpWLThrVHJ0empDcmc4VUc4M1hWanF1RS11OUFObHNGTXlj?oc=5": "2027-01-01T06:32:55.956496+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ObnhyMk5BZWk2WklGVkpRNUNTU044VVRCLV83Wlhka0ZDWHhJdmdnY1ZEd0MyYUlROGppTHA5VzF5MWdhb1NQUURpT3hHVHg2UkVPb0laTHJuRkVHS2NoQVFwZlNxTFJz?oc=5": "2027-01-01T06:32:55.956496+09:00"
   }
 }
