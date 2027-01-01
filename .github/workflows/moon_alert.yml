@@ -1,0 +1,36 @@
+name: 満月の撮影通知(#webhook_local)
+
+on:
+  schedule:
+    # 毎朝 5:17 JST = 20:17 UTC。開始が数時間遅れても夜に間に合う時刻。満月の前日・当日・翌日以外は何もしない
+    - cron: "17 20 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "試す日付 YYYY-MM-DD（入れると送信しない）"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  moon-alert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: moon-alert
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 満月の夜の雲を見て、撮れそうならDiscordへ通知
+        env:
+          DISCORD_WEBHOOK_LOCAL: ${{ secrets.WEBHOOK_LOCAL }}
+          TEST_DATE: ${{ inputs.date }}
+        run: |
+          if [ -n "$TEST_DATE" ]; then
+            node scripts/moon_alert.js --date "$TEST_DATE" --no-send
+          else
+            node scripts/moon_alert.js
+          fi
