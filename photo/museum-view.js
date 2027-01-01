@@ -44,7 +44,7 @@
         let start = st.start != null ? st.start : M.bestStart(w, st.m, sun.set, sky, dow);
         const passed = today && st.start == null && start < n.min; if (passed) start = Math.ceil(n.min / 5) * 5;
         const close = M.closeAt(st.m, dow), end = start + off.end, home = end + 10 + M.HOME[w.station], star = off.stops.find(x => x.star), starAt = start + star.at, km = M.total(w, st.m) / 1000;
-        const lens = {}, closedDay = mu[5] === dow && !A.holiday(d), last = A.toMin(A.BUS.fromStation.slice(-5));
+        const lens = {}, shut = M.shutOn(st.m, A.iso(d), dow, !!A.holiday(d)), last = A.toMin(A.BUS.fromStation.slice(-5));
         const rows = off.stops.map(x => {
             if (x.train) return '<li class="py-2 text-sm text-sky-200">🚃 日暮里駅から京浜東北線で赤羽駅へ（待ち時間込みで約18分）</li>';
             const p = M.PLACES[x.key], at = start + x.at, k = M.light(at, sun.set, sky), tip = p[3][k]; lens[tip[0]] = 1;
@@ -56,7 +56,7 @@
         const early = st.start == null && !passed && close != null && start === close && starAt < sun.set - 25 ? '閉館に合わせると、⭐の場所に着くのは日没の' + Math.round(sun.set - starAt) + '分前です。途中で休んで時間を合わせてください。' : '';
         const big = Object.keys(lens), mid = M.PLACES[w.stops.filter(k => k[0] !== '#')[Math.floor(a.length / 2)]];
         box.innerHTML = '<h2 class="text-xl font-bold text-white">🖼 美術館の帰りに撮る</h2><p class="text-sm text-slate-300">高崎線に乗れる駅まで歩きます。</p>' +
-            '<label class="block text-sm text-slate-300">どの美術館から？<select id="mwMuseum" class="mt-1 w-full min-h-[48px] bg-slate-700 border border-slate-600 rounded-lg px-3 text-base text-white">' + Object.keys(M.MUSEUMS).map(k => '<option value="' + k + '"' + (k === st.m ? ' selected' : '') + '>' + M.MUSEUMS[k][0] + '</option>').join('') + '</select></label>' +
+            '<label class="block text-sm text-slate-300">どの美術館から？<select id="mwMuseum" class="mt-1 w-full min-h-[48px] bg-slate-700 border border-slate-600 rounded-lg px-3 text-base text-white">' + Object.keys(M.MUSEUMS).map(k => '<option value="' + k + '"' + (k === st.m ? ' selected' : '') + '>' + M.MUSEUMS[k][0] + (M.shutOn(k, A.iso(d), dow, !!A.holiday(d)) === 'shut' ? '（この日は休館）' : '') + '</option>').join('') + '</select></label>' +
             (walks.length > 1 ? '<div class="flex flex-wrap gap-2">' + walks.map(x => chip(x === w, 'data-mw-walk="' + x.id + '"', x.title.replace(/^上野公園 → |^上野 → /, '') + '・' + (M.total(x, st.m) / 1000).toFixed(1) + 'km')).join('') + '</div>' : '') +
             '<div class="flex gap-2 overflow-x-auto">' + ds.map(x => chip(x === d, 'data-mw-day="' + A.iso(x) + '"', (A.iso(x) === A.iso(n) ? '今日' : x.m + '/' + x.d) + '（' + (A.holiday(x) ? '祝' : WD[A.weekday(x)]) + '）')).join('') + '</div>' +
             '<div class="grid grid-cols-3 gap-2">' + ['s', 'c', 'r'].map(k => chip(k === sky, 'data-mw-sky="' + k + '"', SKY[k])).join('') + '</div>' +
@@ -64,8 +64,8 @@
             '<div class="bg-slate-900/70 rounded-xl p-3 space-y-2"><div class="flex items-end justify-between gap-2"><label class="text-sm text-slate-300">美術館を出る<input id="mwStart" type="time" step="300" value="' + S.hhmm(Math.min(start, 1439)) + '" class="block mt-1 min-h-[44px] bg-slate-700 border border-slate-600 rounded-lg px-2 text-xl font-extrabold text-amber-300"></label><span class="text-right text-sm text-slate-200">' + w.station + '駅 <strong class="text-white tabular-nums">' + S.hhmm(end % 1440) + 'ごろ</strong><span class="block">北本駅 <strong class="text-white tabular-nums">' + S.hhmm(home % 1440) + 'ごろ</strong></span></span></div>' +
                 '<p class="text-sm text-slate-200">' + why + early + '</p>' + (st.start != null ? '<button type="button" data-mw-auto="1" class="min-h-[44px] text-sm text-sky-300 underline">おすすめの時刻に戻す</button>' : '') +
                 '<p class="text-sm text-slate-200">歩く距離 <strong class="text-white">約' + km.toFixed(1) + 'km</strong>・約' + (Math.round(km * 1000 / 0.7 / 100) * 100).toLocaleString() + '歩・撮る時間込みで約' + (off.end < 60 ? off.end + '分' : Math.floor(off.end / 60) + '時間' + (off.end % 60 ? off.end % 60 + '分' : '')) + '</p></div>' +
-            (closedDay ? '<p class="text-sm font-bold text-rose-200">この曜日は休館日です。別の日を選んでください。</p>' : close != null && start > close ? '<p class="text-sm text-amber-200">閉館は' + S.hhmm(close) + 'です。その後は近くで過ごしてから歩き始める時刻です。</p>' : '') +
-            (/-(12-(2[6-9]|3[01])|01-0[1-4])$/.test(A.iso(d)) ? '<p class="text-sm font-bold text-amber-200">⚠️ 年末年始は休みの美術館が多い時期です。公式サイトで開館を確かめてください。</p>' : '') +
+            (shut === 'shut' ? '<p data-mw-shut="1" class="text-base font-bold text-rose-200">この日は休館です。別の日か別の館を選んでください。</p>' : close != null && start > close ? '<p class="text-sm text-amber-200">閉館は' + S.hhmm(close) + 'です。その後は近くで過ごしてから歩き始める時刻です。</p>' : '') +
+            (shut === 'ask' && /-(12-(2[6-9]|3[01])|01-0[1-4])$/.test(A.iso(d)) ? '<p class="text-sm font-bold text-amber-200">⚠️ 年末年始は休みの美術館が多い時期です。公式サイトで開館を確かめてください。</p>' : '') +
             '<ol class="divide-y divide-slate-700">' + rows + '</ol>' +
             '<div class="grid gap-2' + (b.length ? ' grid-cols-2' : '') + '">' + (b.length ? nav(navUrl(mu[1] + ',' + mu[2], a, '日暮里駅'), '道案内① 日暮里駅まで') + nav(navUrl('赤羽駅', b, '赤羽駅'), '道案内② 赤羽を歩く') : nav(navUrl(mu[1] + ',' + mu[2], a, w.station + '駅'), '道案内を開く（' + w.station + '駅まで）')) + '</div>' +
             '<div class="text-sm text-slate-200 space-y-1.5"><p>🎒 レンズ: <strong class="text-white">' + big.join('、') + '</strong>' + (big.length > 2 ? '。荷物を減らすなら35mmと24-105mmの2本' : '') + '</p><p>🪑 ' + w.tired + '。</p><p>🚃 ' + w.station + '駅から北本駅まで約' + M.HOME[w.station] + '分。' + (/上野|赤羽/.test(w.station) ? '高崎線方面に乗り換えなしで帰れる' : '時間によっては大宮か赤羽などで1回乗り換え') + '。</p>' +
@@ -73,6 +73,7 @@
                 '<p>🏛 ' + esc(mu[0]) + ': ' + (close == null ? '閉館時刻は未確認。' : 'この曜日の閉館は' + S.hhmm(close) + '。') + (mu[6] ? esc(mu[6]) + '。' : '') + '<a class="text-sky-300 underline" target="_blank" rel="noopener noreferrer" href="' + mu[7] + '">公式サイトで開館日を確認</a></p></div>' +
             (window.photoNearby ? window.photoNearby({ lat: mid[1], lng: mid[2] }, d).replace('🍜 近くの店', '☕ 道の途中で休むなら') : '');
     }
+    window.openMuseum = (m, day) => { st.m = m; st.w = null; st.day = day; st.start = null; keep(); render(); };
     const keep = () => { try { localStorage.setItem(KEY, JSON.stringify({ m: st.m, w: st.w })); } catch (e) { /* 保存できなくても動く */ } };
     box.addEventListener('click', e => {
         const b = e.target.closest('button'); if (!b) return;

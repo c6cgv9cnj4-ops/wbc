@@ -585,6 +585,54 @@
         document.querySelectorAll('#weekendPanel [data-day]').forEach(e => e.classList.toggle('hidden', e.dataset.day !== day));
         document.querySelectorAll('#glance [data-jump]').forEach(e => { const on = e.dataset.jump === day; e.setAttribute('aria-selected', on); ['bg-emerald-700', 'border-emerald-400'].forEach(c => e.classList.toggle(c, on)); ['bg-slate-800', 'border-slate-700'].forEach(c => e.classList.toggle(c, !on)); });
     }
+    // 1か所で終わらせない。同じ日に、近くで・帰ってから・出かける前に、もう1つ撮る案
+    const nameOf = sp => esc(sp.name.replace(/（.*?）/g, '').split('・')[0]);
+    function dayMore(x, list, now) {
+        const c = x[0], d = x[1], W = window.MuseumWalk, t = dayTimes(c, d), m0 = s => A.toMin((String(s).match(/\d\d:\d\d/) || ['00:00'])[0]);
+        const today = A.iso(d) === A.iso(now), out = t.out === 'すぐ' ? now.min : m0(t.out), home = /翌/.test(t.home) ? 1440 : m0(t.home), rows = [], iso = A.iso(d), dow = A.weekday(d), hol = !!A.holiday(d);
+        const fine = y => (S.weatherLevel(y.plan.kind, y.plan.weather, y.plan.indoor) || {}).level !== 'bad';
+        const row = (when, title, text, btn) => '<li class="py-3 space-y-1"><span class="block text-sm font-bold text-amber-300 tabular-nums">' + when + '</span><strong class="block text-white">' + title + '</strong><span class="block text-sm text-slate-200">' + text + '</span>' + (btn || '') + '</li>';
+        const pick = (sp, txt) => '<a href="' + stand(sp.spot, sp.plan).url + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center min-h-[44px] text-sm text-sky-300 underline">📍 ' + txt + '</a>';
+        const tip = y => esc(G.threeShots(y.plan.kind, y.plan.sub.label, y.plan.indoor, y.spot.structure, gearOf(y.spot, y.plan, d).how)[0]);
+        const used = new Set([c.spot.id]);
+        // 歩いて行ける所（直線2km以内）
+        list.filter(y => !used.has(y.spot.id) && fine(y)).map(y => ({ y: y, km: calcDist(c.spot.lat, c.spot.lng, y.spot.lat, y.spot.lng) })).filter(v => v.km > 0.15 && v.km <= 2).sort((a, b) => b.y.plan.score - 8 * b.km - a.y.plan.score + 8 * a.km).forEach(v => {
+            if (used.size > 2) return;
+            const w = v.y.plan.win, walk = Math.round(v.km * 1300 / 70), after = Math.max(w.s, t.e + walk), before = t.s - walk - 40, wait = after - t.e - walk;
+            const at = w.e - after >= 30 && wait <= 40 ? after : before >= w.s && before + 30 <= w.e && before - c.travel >= (today ? now.min : 373) ? before : null;
+            if (at == null) return;
+            used.add(v.y.spot.id);
+            rows.push([at, row(S.hhmm(at) + 'ごろ・歩いて約' + walk + '分' + (at < t.s ? '（先に寄る。家を' + S.hhmm(out - (t.s - at)) + 'ごろ出る）' : ''), nameOf(v.y.spot), esc(v.y.plan.sub.label) + '。' + tip(v.y), pick(v.y, '地図'))]);
+        });
+        if (fromHome()) {
+            const open = W ? Object.keys(W.MUSEUMS).filter(m => !W.shutOn(m, iso, dow, hol)) : [], sun = S.sunTimes(d, 35.69, 139.75);
+            const mBtn = m => '<button type="button" data-museum="' + m + '" data-date="' + iso + '" class="inline-flex items-center min-h-[44px] text-sm text-sky-300 underline">🖼 歩く道と撮る時刻を見る</button>';
+            const free = Math.max(home + 30, today ? now.min : 0);
+            if (home <= 840) { // 昼すぎまでに帰るなら、午後にもう一度出られる
+                const sky = (w => w ? S.skyOf ? S.skyOf(w) : w.rain >= 0.3 || w.pop >= 60 ? 'r' : w.cloud > 70 ? 'c' : 's' : 's')((h => h && S.weatherSpan(m => h[m / 60], 900, 1080))(weather[homeKey() + iso]));
+                const ok = open.map(m => ({ m: m, w: W.byMuseum(m)[0] })).map(o => Object.assign(o, { s: W.bestStart(o.w, o.m, sun.set, sky, dow) })).filter(o => o.s - 90 - 80 >= free);
+                const o = ok[Math.floor(S.msAt(d, 0) / 604800000) % (ok.length || 1)];
+                if (o) { const go = Math.max(free, o.s - 120 - 80); rows.push([go, row(S.hhmm(Math.round(go / 5) * 5) + 'ごろ家を出る・北本へ' + S.hhmm(Math.min(1439, o.s + W.offsets(o.w, o.m).end + 10 + W.HOME[o.w.station])) + 'ごろ', W.MUSEUMS[o.m][0] + 'を見て、歩いて撮る', S.hhmm(o.s) + 'に館を出て「' + o.w.title + '」。' + W.PLACES[o.w.star][0] + 'に、いちばん良い時刻に着く', mBtn(o.m))]); }
+                const again = candidates(d, { y: d.y, m: d.m, d: d.d, min: free }).filter(y => !used.has(y.spot.id) && fine(y) && y.plan.kind !== c.plan.kind && y.plan.win.e + y.spot.homeMinutes <= LAST_BUS).sort((a, b) => b.plan.score - a.plan.score)[0];
+                if (again) { const at = Math.max(again.plan.win.s, free + again.travel), go = again.verified ? dayTimes(again, d).out : S.hhmm(at - again.travel) + 'ごろ'; rows.push([at - again.travel, row(go + ' 家を出る → ' + S.hhmm(at) + '〜' + S.hhmm(again.plan.win.e) + ' 撮る', nameOf(again.spot), esc(again.plan.sub.label) + '。' + tip(again), '<button type="button" data-swap="' + again.spot.id + '" data-date="' + iso + '" class="inline-flex items-center min-h-[44px] text-sm text-sky-300 underline">この場所をくわしく見る</button>')]); }
+            } else if (W && c.spot.pref === '東京都' && t.e <= sun.set - 60) { // 都内で昼に撮り終わるなら、帰らずに美術館へ
+                const o = open.map(m => ({ m: m, w: W.byMuseum(m)[0], km: calcDist(c.spot.lat, c.spot.lng, W.MUSEUMS[m][1], W.MUSEUMS[m][2]) })).filter(v => v.km <= 10).map(v => Object.assign(v, { s: W.bestStart(v.w, v.m, sun.set, 's', dow) })).filter(v => v.s - t.e - 45 >= 60).sort((a, b) => a.km - b.km)[0];
+                if (o) rows.push([t.e, row(S.hhmm(t.e) + 'に撮り終えたら、帰らずに', W.MUSEUMS[o.m][0] + 'を見て、歩いて撮る', S.hhmm(o.s) + 'に館を出て「' + o.w.title + '」。北本へ' + S.hhmm(Math.min(1439, o.s + W.offsets(o.w, o.m).end + 10 + W.HOME[o.w.station])) + 'ごろ', mBtn(o.m))]);
+            } else if (W && c.spot.pref === '東京都' && out >= 690) { // 夕方に都内へ行くなら、先に近くの美術館へ
+                const o = open.map(m => ({ m: m, km: calcDist(c.spot.lat, c.spot.lng, W.MUSEUMS[m][1], W.MUSEUMS[m][2]) })).filter(v => v.km <= 3).sort((a, b) => a.km - b.km)[0];
+                if (o) { const walk = Math.round(o.km * 1300 / 70), leave = Math.min(t.s - walk, W.closeAt(o.m, dow)), come = leave - 120; if (!today || come - 80 >= now.min) rows.push([come, row(S.hhmm(come) + 'ごろ着く（家を' + S.hhmm(come - 80) + 'ごろ出る）', W.MUSEUMS[o.m][0] + 'を先に見る', S.hhmm(leave) + 'に館を出て、撮る場所まで歩いて約' + walk + '分')]); }
+            } else if (out < 720 && home > 840 && home < 1140) { // 夕方前に帰るなら、近所で夕方をもう一度
+                const y = candidates(d, { y: d.y, m: d.m, d: d.d, min: free }).filter(v => !used.has(v.spot.id) && fine(v) && v.spot.distanceLinear <= 15 && v.plan.win.s >= 930 && v.plan.win.e - Math.max(v.plan.win.s, free + v.travel) >= 20 && v.plan.win.e + v.spot.homeMinutes <= LAST_BUS).sort((a, b) => b.plan.score - a.plan.score)[0];
+                if (y) { const at = Math.max(y.plan.win.s, free + y.travel); rows.push([at - y.travel, row('帰って一休みしてから・' + S.hhmm(at - y.travel) + 'ごろ家を出る → ' + S.hhmm(at) + '〜' + S.hhmm(y.plan.win.e) + ' 撮る', nameOf(y.spot), esc(y.plan.sub.label) + '。' + tip(y), pick(y, '地図'))]); }
+            } else if (out >= 720 && !today) { // 遠くの夕方だけの日は、午前に近所で
+                const y = candidates(d, now).filter(v => !used.has(v.spot.id) && fine(v) && v.plan.win.s + 60 + v.spot.homeMinutes <= out - 30 && v.spot.distanceLinear <= 25).sort((a, b) => b.plan.score - a.plan.score)[0];
+                if (y) { const e = Math.min(y.plan.win.e, out - 30 - y.spot.homeMinutes); rows.push([0, row('午前 ' + S.hhmm(y.plan.win.s) + '〜' + S.hhmm(e) + ' 撮る', nameOf(y.spot), esc(y.plan.sub.label) + '。' + tip(y) + '。' + S.hhmm(e + y.spot.homeMinutes) + 'ごろ帰宅して、次に出かける', pick(y, '地図'))]); }
+            }
+        }
+        if (!rows.length) return '';
+        rows.sort((a, b) => a[0] - b[0]);
+        return '<section data-more-day="1" class="bg-slate-800 border border-slate-700 rounded-xl px-4 pt-3"><h3 class="text-base font-bold text-white">🗓 ' + (fromHome() && home <= 840 ? S.hhmm(home) + 'に帰ってからの続き' : 'この日、ほかにも撮るなら') + '</h3><p class="text-xs text-slate-400">時刻は見込み。時間が重なるものは、どれか1つ。美術館は行く前に公式サイトで開館を確認</p><ul class="divide-y divide-slate-700">' + rows.map(r => r[1]).join('') + '</ul></section>';
+    }
     function otherBox(g) {
         if (!g || !g[0].length) return '';
         const k = 'o' + A.iso(g[1]);
@@ -657,7 +705,7 @@
         box.innerHTML = '<div class="flex items-center justify-between gap-2"><h2 class="text-xl font-bold text-white">' + (gps ? 'いまここから' : days.some(A.holiday) ? '次の休みはここ' : '次の土日はここ') + '</h2><button type="button" data-origin="1" class="shrink-0 min-h-[44px] px-3 rounded-lg border border-slate-600 text-sm text-slate-200">' + (fromHome() ? '現在地発にする' : '団地発に戻す') + '</button></div>' + askBox(now) +
             (fit.length > 1 ? '<div id="glance" role="tablist" class="grid gap-2" style="grid-template-columns:repeat(' + Math.min(fit.length, 3) + ',minmax(0,1fr))">' + fit.slice().sort((a, b) => S.msAt(a[1], 0) - S.msAt(b[1], 0)).map(glance).join('') + '</div>' : '') + weekendWeather(fit, now) +
             (gps && picks.length && A.iso(picks[0][1]) !== A.iso(now) ? '<p class="text-sm text-amber-200">今日はもう、着いてから30分以上撮れる場所がありません。明日の候補です。</p>' : '') +
-            (fit.length ? fit.map(x => '<div data-day="' + A.iso(x[1]) + '" class="min-w-0 max-w-2xl space-y-2' + (A.iso(x[1]) === dayTab ? '' : ' hidden') + '">' + planCard(x[0], x[1], x[2], x[3]) + otherBox(others.find(g => g[1] === x[1])) + '</div>').join('') : '<p class="text-slate-300 text-sm">この条件で行ける候補がありません。' + (gps ? '登録は関東の場所だけです。関東の外にいる時は「団地発に戻す」を押してください。' : '移動時間を長くするか、好みを減らしてください。') + '</p>') +
+            (fit.length ? fit.map(x => '<div data-day="' + A.iso(x[1]) + '" class="min-w-0 max-w-2xl space-y-2' + (A.iso(x[1]) === dayTab ? '' : ' hidden') + '">' + planCard(x[0], x[1], x[2], x[3]) + dayMore(x, lists[days.indexOf(x[1])] || [], now) + otherBox(others.find(g => g[1] === x[1])) + '</div>').join('') : '<p class="text-slate-300 text-sm">この条件で行ける候補がありません。' + (gps ? '登録は関東の場所だけです。関東の外にいる時は「団地発に戻す」を押してください。' : '移動時間を長くするか、好みを減らしてください。') + '</p>') +
             '<button type="button" data-museum="1" class="w-full min-h-[52px] px-4 py-2 rounded-xl border border-slate-700 text-left"><strong class="block text-white">🖼 美術館の帰りに撮る</strong><span class="text-sm text-slate-300">都内の21館から、高崎線の駅まで歩く道</span></button><div id="wxBar" class="flex items-center gap-3 px-1">' + wxBarHtml() + '</div>' + homeHint() +
             '<details data-key="more" id="moreBox"' + (openPlans.has('more') ? ' open' : '') + ' class="border border-slate-700 rounded-xl"><summary class="cursor-pointer min-h-[52px] px-4 py-2 flex items-center"><span><strong class="block text-white">▼ もっと見る</strong><span class="text-sm text-slate-300">作品帳・曇りの日の撮り方・年に数日の光・好み</span></span></summary><div class="p-3 space-y-3">' +
             bookBox(now) + cloudBox(days.map((d, i) => [lists[i], d]).filter(g => g[0].length)) + rareBox(now) + chips() +
@@ -727,7 +775,7 @@
         if (v.open) { if (!openCards.delete(v.open)) openCards.add(v.open); renderList(); }
         else if (v.more) { limit += PAGE; renderList(); }
         else if (v.origin) toggleOrigin();
-        else if (v.museum) { switchTab('route'); window.scrollTo(0, 0); }
+        else if (v.museum) { if (v.date) window.openMuseum(v.museum, v.date); switchTab('route'); window.scrollTo(0, 0); }
         else if (v.wxnow) { wxTries = 0; b.disabled = true; b.textContent = '更新中…'; refreshWeather(true); }
         else if (v.swap || v.unswap) {
             const day = v.date || v.unswap;

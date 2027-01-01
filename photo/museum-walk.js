@@ -82,6 +82,16 @@
     // 高崎線で北本駅まで（2027-01-09土曜の14時・17時半・20時で長かったほう、分）
     const HOME = { 上野: 47, 赤羽: 36, 東京: 56, 新橋: 60, 新宿: 56, 渋谷: 62 };
     const SPEED = 70, STAY = 10, STAR = 20, TRAIN = 18; // 分速m、撮る時間、主役で撮る時間、日暮里から赤羽（待ち時間込み）
+    // 休館日（2027-01-01に公式などで確認できた分だけ）
+    const SHUT = { tnm: [['2026-12-26', '2026-12-31']], nmwa: [['2026-12-28', '2027-01-01']], tobi: [['2026-12-21', '2027-01-03'], ['2027-01-12', '2027-01-12']], topmuseum: [['2026-12-28', '2027-01-01'], ['2027-01-18', '2027-02-04']], mot: [['2026-12-28', '2027-01-01'], ['2027-01-07', '2027-01-20'], ['2027-01-25', '2027-01-28'], ['2027-02-01', '2027-02-05']], hokusai: [['2026-12-27', '2027-01-01']], sompo: [['2026-12-28', '2027-01-08'], ['2027-01-12', '2027-01-12']], mimt: [['2026-12-31', '2027-01-01'], ['2027-01-04', '2027-01-04']], nact: [['2026-12-28', '2027-01-05']] };
+    // 年末年始も開いていると確かめた館と、最初の日
+    const NEWYEAR = { moriart: '2027-01-01', tnm: '2027-01-01', nmwa: '2027-01-02', topmuseum: '2027-01-02', mot: '2027-01-02', hokusai: '2027-01-02' };
+    // 休みなら 'shut'、年末年始などで確かめられていなければ 'ask'、開いていれば ''
+    function shutOn(m, iso, dow, holiday) {
+        if ((SHUT[m] || []).some(r => iso >= r[0] && iso <= r[1]) || (MUSEUMS[m][5] === dow && !holiday)) return 'shut';
+        if (/-(12-(2[6-9]|3[01])|01-0[1-4])$/.test(iso) && !(NEWYEAR[m] && iso.slice(0, 4) === '2027' && iso >= NEWYEAR[m])) return 'ask';
+        return MUSEUMS[m][3] == null || m === 'mori' ? 'ask' : '';
+    }
     const byMuseum = m => WALKS.filter(w => w.first[m] != null);
     // 館を出てから各場所に着くまでの分
     function offsets(w, m) {
@@ -106,7 +116,7 @@
         return sky;
     }
     const total = (w, m) => w.first[m] + w.legs.reduce((a, b) => a + b, 0);
-    const api = { PLACES, MUSEUMS, WALKS, HOME, byMuseum, offsets, bestStart, light, closeAt, total };
+    const api = { PLACES, MUSEUMS, WALKS, HOME, byMuseum, offsets, bestStart, light, closeAt, total, shutOn };
     if (typeof module !== 'undefined' && module.exports) module.exports = api;
     else root.MuseumWalk = api;
 })(typeof window !== 'undefined' ? window : globalThis);

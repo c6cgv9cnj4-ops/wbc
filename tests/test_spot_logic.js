@@ -336,4 +336,14 @@ Object.entries(global.window.SpotPhotos).forEach(([id, l]) => l.forEach(x => {
     });
     assert.deepEqual([M.light(720, 1000, 's'), M.light(720, 1000, 'c'), M.light(990, 1000, 's'), M.light(960, 1000, 'c'), M.light(1010, 1000, 'c'), M.light(1100, 1000, 's'), M.light(1100, 1000, 'r'), M.light(950, 1000, 's')], ['s', 'c', 'e', 'c', 'n', 'n', 'r', 's']);
 }
+{
+    const M = require('../photo/museum-walk.js'), q = (m, iso, dow, h) => M.shutOn(m, iso, dow, !!h);
+    assert.deepEqual([q('hokusai', '2027-01-02', 6), q('topmuseum', '2027-01-02', 6), q('tobi', '2027-01-02', 6), q('nact', '2027-01-03', 0), q('momat', '2027-01-02', 6), q('mot', '2027-01-09', 6), q('mot', '2027-01-23', 6), q('tnm', '2027-01-11', 1, true), q('tnm', '2027-01-18', 1)], ['', '', 'shut', 'shut', 'ask', 'shut', '', '', 'shut']);
+}
+// 満月（月の位置はNASA/JPLの値と照合済み。最大の差 約0.03度）
+{
+    const M = require('../photo/moon.js'), f = M.fullMoons(Date.UTC(2027, 0, 1), 12), j = x => new Date(x + 32400000).toISOString().slice(0, 10);
+    assert.deepEqual(f.map(j), ['2027-01-22', '2027-02-21', '2027-03-22', '2027-04-21', '2027-05-20', '2027-06-19', '2027-07-19', '2027-08-17', '2027-09-16', '2027-10-15', '2027-11-14', '2027-12-14']);
+    f.forEach(x => { const n = M.fullNight(x), o = M.night(n.y, n.m, n.d); assert(o.rise && o.low && o.top && o.set && o.rise.ms < o.low.ms && o.low.ms < o.top.ms && o.top.ms < o.set.ms); assert(Math.abs(o.top.az - 180) < 3); });
+}
 console.log('すべて合格');
