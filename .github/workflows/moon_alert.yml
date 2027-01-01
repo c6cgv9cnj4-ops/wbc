@@ -10,6 +10,10 @@ on:
         description: "試す日付 YYYY-MM-DD（入れると送信しない）"
         required: false
         default: ""
+      test:
+        description: "Discordへ試し送信を1通する"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -24,13 +28,32 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: 満月の夜の雲を見て、撮れそうならDiscordへ通知
+      - name: 前日の予告の記録を読む
+        uses: actions/cache/restore@v4
+        with:
+          path: moon_state.json
+          key: moon-state-${{ github.run_id }}
+          restore-keys: moon-state-
+
+      - name: 満月の夜の雲を見てDiscordへ通知
+        id: alert
         env:
           DISCORD_WEBHOOK_LOCAL: ${{ secrets.WEBHOOK_LOCAL }}
+          MOON_STATE: moon_state.json
           TEST_DATE: ${{ inputs.date }}
+          TEST_SEND: ${{ inputs.test }}
         run: |
-          if [ -n "$TEST_DATE" ]; then
+          if [ "$TEST_SEND" = "true" ]; then
+            node scripts/moon_alert.js --test
+          elif [ -n "$TEST_DATE" ]; then
             node scripts/moon_alert.js --date "$TEST_DATE" --no-send
           else
             node scripts/moon_alert.js
           fi
+
+      - name: 予告を記録する
+        if: steps.alert.outputs.saved == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: moon_state.json
+          key: moon-state-${{ github.run_id }}-${{ github.run_attempt }}
