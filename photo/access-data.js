@@ -12,6 +12,20 @@
         fromStation: '07:03 07:52 08:05 08:20 08:35 09:03 09:31 10:00 10:30 11:00 11:15 11:30 11:45 12:00 12:15 12:30 12:45 13:15 13:45 14:15 14:45 15:15 15:45 16:15 16:45 17:00 17:22 17:35 17:48 18:05 18:16 18:39 19:09 19:31 19:54 20:15 20:37 20:59 21:22 21:42 22:02'
     };
     const ROUTES = typeof module !== 'undefined' && module.exports ? require('./access-routes.js') : root.AccessRoutes || {};
+    const FAR = typeof module !== 'undefined' && module.exports ? require('./access-far.js') : root.AccessFar || {};
+    const E = typeof module !== 'undefined' && module.exports ? require('./access-early.js') : root.AccessEarly;
+    // 始発で行く早朝の行程。out = 団地を出る時刻, at = 現地に着いて撮り始める時刻（分）
+    function dawnOf(id, sub) {
+        const v = E.EARLY[id];
+        return v && new RegExp(v[5]).test(sub.label) ? { out: v[0] - E.TO_STATION, train: v[0], arrive: v[1], at: v[1] + v[2], walk: v[2], station: v[3], via: v[4] } : null;
+    }
+    // 片道がこれより長い日帰りは、撮る時間が残らないので自動では勧めない
+    const FAR_MAX = 210;
+    function tooFar(id) {
+        const f = FAR[id];
+        if ((SPOTS[id] || {}).far) return SPOTS[id].far;
+        return f && f[0] > FAR_MAX ? '団地から片道 約' + Math.floor(f[0] / 60) + '時間' + (f[0] % 60 ? String(f[0] % 60) + '分' : '') + '。日帰りでは撮る時間が足りない' : '';
+    }
     const YT = ['Yahoo!路線情報', 'https://transit.yahoo.co.jp/'];
     // kinds = 行程表が合っている被写体の種類（夕景の行程を日中の花に使わないため）
     // travel = 団地東のバス停から現地までの合計分（バス・乗換待ち・徒歩を含む）
@@ -53,6 +67,16 @@
             caution: '谷中湖周辺の利用は12〜2月が9:30〜16:00。12/29〜1/3と月曜は利用不可。',
             wait: '谷中湖周辺は1/3まで利用不可',
             sources: [['国土交通省 利根川上流河川事務所', 'https://www.ktr.mlit.go.jp/tonejo/tonejo_index029.html']]
+        },
+        'spot-148': {
+            checked: '2026-12-31', walkOnly: true, seasonOk: true, kinds: ['sunrise'], timesUntil: '2027-02-14', travel: 56, walk: 56,
+            pitch: '団地から歩いて行ける富士見の橋。日の出の前後、雪の富士山が赤く染まる',
+            go: [['05:24', '北本団地', '徒歩 約56分（Googleマップの徒歩ルート）'], ['06:20', '御成橋の歩道', '']],
+            back: [['07:35', '御成橋', '徒歩 約56分'], ['08:31', '北本団地', '']],
+            fare: '無料', best: '始発のバスを待たず、歩いて行ける',
+            parking: '橋の近くの駐車場は確認できていない。自転車なら約20分。',
+            caution: '暗い道を歩くので、ライトと反射材を持つ。橋は車が多く風も強い。三脚で歩道をふさがない。日の出の頃は氷点下になりやすい。',
+            sources: [['国土交通省 関東の富士見百景・御成橋', 'https://www.ktr.mlit.go.jp/chiiki/fujimi0028.html'], ['川越観光自動車 年末年始の運行', 'https://www.kawagoebus.jp/topics/304/']]
         },
         'spot-1': {
             checked: '2026-12-29', walkOnly: true, kinds: ['bird'], timesUntil: '2027-02-28', travel: 40, walk: 40,
@@ -105,11 +129,60 @@
             sources: [['レッツエンジョイ東京', 'https://www.enjoytokyo.jp/event/2096830/'], YT]
         },
         'spot-129': {
-            checked: '2026-12-29', station: '鴻巣', fare: '', best: '北本から1駅の鴻巣駅東口直結',
+            checked: '2026-12-29', indoor: true, open: [600, 1020], station: '鴻巣', fare: '', best: '北本から1駅の鴻巣駅東口直結',
             pitch: '日本一高いピラミッドひな壇。天気が悪い日でも撮れる',
             parking: 'エルミこうのす700台、1時間無料（高さ制限2.1m）。',
             caution: '2027年の日程は未発表。2026年は2/20〜3/7だった。',
             sources: [['鴻巣びっくりひな祭り 公式', 'https://kounosubina.jp/']]
+        },
+        'spot-130': {
+            checked: '2026-12-30', indoor: true, station: '鉄道博物館(埼玉県)', open: [600, 1020], closedWeekday: 2, closedRange: [['12-29', '01-03']],
+            pitch: '屋内に並ぶ実物の鉄道車両。雨の日でも撮れる',
+            fare: '入館 一般 前売1,500円・当日1,600円', best: '大宮からニューシャトルで鉄道博物館駅へ',
+            parking: '1日1回1,000円。', caution: '通常の開館時間は三脚・一脚が使えない。火曜と年末年始は休館。年明けの開館日は公式で確認。',
+            wait: '年末年始は休館。年明けの開館日は公式で確認',
+            sources: [['鉄道博物館 公式', 'https://www.railway-museum.jp/information/'], ['デジカメWatch（三脚の扱い）', 'https://dc.watch.impress.co.jp/docs/news/event/2165700.html']]
+        },
+        'spot-132': { checked: '2026-12-30', station: '日暮里', best: '日暮里駅から徒歩約5分', caution: '人通りの多い生活の場。階段の中央をふさがず、三脚は使わない。', sources: [['GO TOKYO 谷中', 'https://www.gotokyo.org/jp/tourists/areas/areamap/yanaka.html']] },
+        'spot-133': { checked: '2026-12-30', station: '表参道', best: '原宿駅・表参道駅からすぐ', caution: '道路の中央には出ず、歩道と歩道橋から。', sources: [['表参道 欅会', 'https://omotesando.or.jp/']] },
+        'spot-134': { checked: '2026-12-30', station: '柴又', open: [300, 1200], best: '柴又駅から徒歩3分', caution: '境内は5:00〜20:00（2026年2月時点の案内）。正月は初詣で混み、駐車場は12/31〜1/3が使えない。帝釈堂の中は現地の案内に従う。', sources: [['GO TOKYO 柴又帝釈天', 'https://www.gotokyo.org/jp/spot/33/index.html']] },
+        'spot-135': { checked: '2026-12-30', station: '飯田橋', best: '飯田橋駅から徒歩約5分', caution: '料亭と住宅の細い路地。客や入口は撮らず、立ち止まりすぎない。', sources: [['GO TOKYO 神楽坂', 'https://www.gotokyo.org/jp/destinations/central-tokyo/kagurazaka/']] },
+        'spot-136': { checked: '2026-12-30', station: '月島', best: '月島駅から歩いてすぐ', caution: '住宅地なので夜は静かに。', sources: [['住吉神社', 'https://www.sumiyoshijinja.or.jp/']] },
+        'spot-137': { checked: '2026-12-30', station: '根津', open: [360, 1020], best: '根津駅・千駄木駅から徒歩5分', caution: '唐門は6:00〜17:00。撮影の決まりは公式の「ご参拝・撮影時」の案内で確認。つつじの時期は土日が混むので朝に。', sources: [['根津神社 公式', 'https://nedujinja.or.jp/access/']] },
+        'spot-138': { checked: '2026-12-30', indoor: true, station: '乃木坂', open: [600, 1080], closedWeekday: 2, closedRange: [['12-22', '01-05']], best: '乃木坂駅に直結', caution: '共用部は私的な撮影ができる。一脚・三脚は使えない。火曜と年末年始は休館（年始の開館日は公式で確認）。', sources: [['国立新美術館 Q&A', 'https://www.nact.jp/information/qa/index.html']] },
+        'spot-139': { checked: '2026-12-30', station: '御茶ノ水', best: '御茶ノ水駅 聖橋口からすぐ', caution: '川の上の工事足場は2026年11月までに撤去されたと複数の撮影記録にある。斜面の工事は残っている可能性。歩道は狭いので三脚は使わない。', sources: [['大人のインフラ紀行（路線の位置関係）', 'https://news.mynavi.jp/premium/article/infrastructure-28/']] },
+        'spot-140': { checked: '2026-12-30', station: '王子', best: '王子駅からすぐ', caution: '車道に出ない。桜の時期は混む。', sources: [['飛鳥山公園', 'https://asukayama.jp/']] },
+        'spot-141': { checked: '2026-12-30', station: '雑司が谷', best: '雑司が谷駅・鬼子母神前から歩いてすぐ', caution: '堂内の撮影や仕事の撮影は申し込みが必要。', sources: [['鬼子母神堂 公式', 'https://www.kishimojin.jp/']] },
+        'spot-142': { checked: '2026-12-30', station: '亀戸', best: '亀戸駅北口から徒歩約15分', fare: '入場無料', caution: '2026年の藤まつりは4/4〜4/30で、日没から21時までライトアップがあった。2027年の日程は公式で確認。', sources: [['江東区 発表', 'https://www.city.koto.lg.jp/kuse/koho/houdou/r08/r0804/r080415fuji.html']] },
+        'spot-143': { checked: '2026-12-30', station: '市場前', best: '市場前駅から徒歩約12分', caution: '風が強い日は体が冷える。三脚を使う場合の決まりは管理事務所（03-3520-8819）で確認。', sources: [['江東区 豊洲ぐるり公園', 'https://www.city.koto.lg.jp/470705/kasenkouen/toyosugururipark.html']] },
+        'spot-144': { checked: '2026-12-30', station: '新木場', best: '新木場駅からバス', caution: '隣の若洲公園は改修工事中で、一部に仮囲いがある。橋の歩道は第3火曜などが休み、年末年始の案内では三脚禁止。帰りのバスの時刻を先に確認。', sources: [['海上公園なび', 'https://www.tptc.co.jp/park/03_07'], ['東京都港湾局 ゲートブリッジ', 'https://www.kouwan.metro.tokyo.lg.jp/topics/TGB.pdf']] },
+        'spot-145': { checked: '2026-12-30', station: '武蔵小金井', open: [570, 990], closedMonday: true, closedRange: [['12-25', '01-01']], special: { '2027-01-02': '正月特別開園で観覧無料', '2027-01-03': '正月特別開園で観覧無料' }, fare: '通常は入園400円', best: '武蔵小金井駅からバス', caution: '10〜3月は16:30まで（入園は16:00まで）。混雑時や長い場所取りの撮影は止められることがある。', sources: [['年末年始の開園', 'https://www.tatemonoen.jp/news/special-news/?id=335'], ['撮影の案内', 'https://www.tatemonoen.jp/news/special-news/?id=105']] },
+        'spot-146': { checked: '2026-12-30', station: '都庁前', best: '都庁前駅からすぐ', caution: '敷地内や展望室の三脚は現地の案内に従う。', sources: [['都庁展望室', 'https://www.yokoso.metro.tokyo.lg.jp/tenbou/']] },
+        'spot-147': { checked: '2026-12-30', station: '赤坂(東京都)', open: [360, 1020], best: '赤坂駅出口2から徒歩3分、溜池山王駅出口7から徒歩3分', caution: '境内は6:00〜17:00。参拝の人の通り道なので、階段で立ち止まりすぎない。', sources: [['日枝神社 公式', 'https://www.hiejinja.net/access/']] },
+        'spot-122': { checked: '2027-01-01', kinds: ['nature', 'rail'], indoor: ['地下'], station: '土合', fare: '電車 片道2,420円', best: '高崎と水上で乗り換え', caution: '列車は1日に数本。帰りの15:33に必ず乗る。雪で遅れや運休があるので、朝に運行情報を見る。地下の階段は462段。', sources: [YT] },
+        'spot-45': { checked: '2027-01-01', kinds: ['sunset'], station: '片瀬江ノ島', fare: '運賃は「電車を調べる」で確認', best: '藤沢で乗り換え1回。駅から海まで徒歩約10分', caution: '海風が冷たい。波打ち際はレンズに潮がつくので、フィルターか拭く布を持つ。', sources: [YT] },
+        'spot-64': { checked: '2027-01-01', kinds: ['plant'], station: '小田原', fare: '運賃は「電車を調べる」で確認', best: '帰りは小田原から乗り換えなし', caution: '梅が咲くのは2月初旬から。出る前に開花の状況を見る。', sources: [YT, ['小田原市 梅の資料', 'https://www.city.odawara.kanagawa.jp/global-image/units/619632/1-20240221154443_b65d59bdb6d743.pdf']] },
+        'spot-85': { checked: '2027-01-01', kinds: ['plant'], station: '偕楽園', fare: '電車 片道2,420円', best: '大宮と小山で乗り換え。偕楽園駅で降りてすぐ', caution: '水戸の梅まつりは2027年2/11〜3/22。偕楽園駅は梅の時期の土休日などだけ開き、水戸方面行きしか止まらない。帰りは水戸で乗り換える。券売機がないので往復ともICカードで。', sources: [['JR東日本 2027年の臨時駅', 'https://www.jreast.co.jp/press/2026/mito_j/20261118_m01.pdf'], YT] },
+        'spot-15': { indoor: ['田んぼアート'], station: '行田(埼玉県)' },
+        'spot-68': { far: '電車とバスでは行きにくい' },
+        'spot-131': {
+            checked: '2026-12-30', indoor: true, station: '有楽町', open: [420, 1410],
+            pitch: '船底のような鉄骨の天井とガラスの吹き抜け。屋内なので雨の日でも撮れる',
+            fare: '入場無料', best: '有楽町駅から徒歩1分、東京駅から徒歩5分',
+            caution: '個人撮影と三脚の決まりは公式ページで確認できていない。現地の案内に従い、手持ちで。',
+            sources: [['東京国際フォーラム 公式', 'https://www.t-i-forum.co.jp/access/access/']]
+        },
+        'spot-106': {
+            checked: '2026-12-30', indoor: true, station: '宇都宮', open: [570, 990], closedWeekday: 2, closedRange: [['12-26', '01-03']],
+            pitch: '地下に広がる石の採掘場跡。天気に関係なく撮れる',
+            fare: '入館 大人1,000円（現金のみ）', best: '宇都宮駅西口6番からバス約30分「資料館入口」、徒歩約5分',
+            parking: '普通車は無料。', caution: '三脚・一脚は許可なく使えない。中は寒いので上着を。最終入館16:00。',
+            wait: '1/3まで休館', sources: [['大谷資料館 公式', 'http://www.oya909.co.jp/access/']]
+        },
+        'spot-30': {
+            checked: '2026-12-30', indoor: ['大温室'], station: '調布', open: [570, 990], closedMonday: true, closedRange: [['12-29', '01-01']],
+            fare: '入園500円', best: '調布駅からバス', caution: '入園は16:00まで、大温室は16:30まで。撮影の条件は事前に電話で確認（042-483-2300）。',
+            sources: [['神代植物公園 公式', 'https://www.tokyo-park.or.jp/park/jindai/']]
         },
         'spot-29': { checked: '2026-12-29', kinds: ['sunset'], station: '葛西臨海公園', fare: '電車 片道1,034円（IC）', best: '東京駅で京葉線に乗り換え', parking: '有料。休日は長時間待ちになることがある。', caution: '園内は常時開園。クリスタルビューは17時まで（入館16:30まで）。', sources: [['都立公園 葛西臨海公園', 'https://www.tokyo-park.or.jp/park/kasairinkai/'], YT] },
         'spot-20': { checked: '2026-12-29', kinds: ['sunset', 'night'], station: 'お台場海浜公園', fare: '電車 片道1,227円（IC）', best: '新橋からゆりかもめ', sources: [YT] },
@@ -117,7 +190,7 @@
         'spot-42': { checked: '2026-12-29', kinds: ['sunset'], station: '池尻大橋', open: [420, 1260], fare: '電車 片道1,042円（IC）', best: '渋谷から1駅、池尻大橋駅から徒歩3分', caution: '7:00〜21:00。荒天時は閉園することがある。', sources: [['目黒区 目黒天空庭園', 'https://www.city.meguro.tokyo.jp/douro/shisetsu/sports/tenku.html'], YT] },
         'spot-43': { checked: '2026-12-29', kinds: ['sunset'], station: '多摩川', fare: '電車 片道1,129円（IC）', best: '渋谷から東横線', sources: [YT] },
         'spot-28': { checked: '2026-12-29', kinds: ['plant'], station: '後楽園', open: [540, 1020], closedRange: [['12-29', '01-01']], fare: '電車 片道893円（IC）／入園300円', best: '池袋から丸ノ内線、後楽園駅から徒歩6分', parking: '駐車場なし。', caution: '9:00〜17:00、入園は16:30まで。', sources: [['都立庭園 小石川後楽園', 'https://www.tokyo-park.or.jp/park/koishikawakorakuen/'], YT] },
-        'spot-17': { checked: '2026-12-29', kinds: ['plant'], station: '新宿御苑前', closedMonday: true, closedRange: [['12-29', '01-03']], fare: '電車 片道981円（IC）', best: '新宿で丸ノ内線に乗り換え', caution: '開園時間・入園料・三脚の可否は公式で確認。', sources: [YT] },
+        'spot-17': { checked: '2026-12-29', indoor: ['大温室'], open: [570, 960], kinds: ['plant'], station: '新宿御苑前', closedMonday: true, closedRange: [['12-29', '01-03']], fare: '電車 片道981円（IC）', best: '新宿で丸ノ内線に乗り換え', caution: '開園時間・入園料・三脚の可否は公式で確認。', sources: [YT] },
         'spot-46': { checked: '2026-12-29', kinds: ['plant'], station: '鎌倉', fare: '電車 片道1,782円（IC）', best: '戸塚で乗り換え1回', caution: '2026年の正月ぼたん庭園は9:00〜16:30、500円、2月中旬まで。2027年の日程は公式で確認。戸塚の乗り換えは1分なので、間に合わなければ次の横須賀線へ。', sources: [YT] },
         'spot-5': { checked: '2026-12-29', kinds: ['arch'], station: '川越', fare: '電車 片道616円（IC）', best: '大宮で埼京線・川越線に乗り換え', sources: [YT] },
         'spot-123': { checked: '2026-12-29', kinds: ['plant'], station: '大宮公園', fare: '電車 片道498円（IC）', best: '大宮公園駅から徒歩約20分', parking: '無料。梅まつり中は梅林横の駐車場が陶器市の会場になる可能性あり。', caution: '陶器市は2/5〜2/19の予定。梅まつり本体の日程は未確認。', sources: [['全国大陶器市', 'https://dai-toukiichi.com/event/2027omiya'], YT] }
@@ -125,6 +198,14 @@
 
     const iso = d => d.y + '-' + String(d.m).padStart(2, '0') + '-' + String(d.d).padStart(2, '0');
     const weekday = d => new Date(Date.UTC(d.y, d.m - 1, d.d)).getUTCDay();
+    // 2027年の祝日・休日（内閣府「国民の祝日について」、2026-12-31確認）。翌年分は公表後に足す
+    const HOLIDAYS = {
+        '2027-01-01': '元日', '2027-01-11': '成人の日', '2027-02-11': '建国記念の日', '2027-02-23': '天皇誕生日', '2027-03-21': '春分の日', '2027-03-22': '休日', '2027-04-29': '昭和の日',
+        '2027-05-03': '憲法記念日', '2027-05-04': 'みどりの日', '2027-05-05': 'こどもの日', '2027-07-19': '海の日', '2027-08-11': '山の日', '2027-09-20': '敬老の日', '2027-09-23': '秋分の日',
+        '2027-10-11': 'スポーツの日', '2027-11-03': '文化の日', '2027-11-23': '勤労感謝の日'
+    };
+    const holiday = d => HOLIDAYS[iso(d)] || '';
+    const isOff = d => [0, 6].includes(weekday(d)) || !!holiday(d); // 電車・バスとも土日祝は同じ時刻表
     function closedOn(id, d) {
         const a = SPOTS[id], k = iso(d), md = k.slice(5);
         if (!a) return false;
@@ -134,7 +215,7 @@
         if ((a.closedSpan || []).some(r => k >= r[0] && k <= r[1])) return true;
         return (a.closedRange || []).some(r => r[0] <= r[1] ? md >= r[0] && md <= r[1] : md >= r[0] || md <= r[1]);
     }
-    function timesValid(a, d) { return !!(a && a.go && a.timesUntil && iso(d) >= a.checked && iso(d) <= a.timesUntil && [0, 6].includes(weekday(d))); }
+    function timesValid(a, d) { return !!(a && a.go && a.timesUntil && iso(d) >= a.checked && iso(d) <= a.timesUntil && isOff(d)); }
     // その日に使える行程を重ねた交通データ。手入力の行程が有効ならそれを優先する
     function at(id, d) {
         const base = SPOTS[id] || {};
@@ -145,7 +226,7 @@
     // 団地の停留所から現地まで・現地から団地までの実績（時刻表で調べた行程のうち長いほう）。無ければ null
     function known(id) {
         const base = SPOTS[id] || {}, list = (ROUTES[id] || []).concat(base.go ? [base] : []).filter(r => r.go && r.back);
-        if (!list.length) return null;
+        if (!list.length) return FAR[id] ? { go: FAR[id][0], back: FAR[id][1] } : null;
         const back = r => toMin(r.back[r.back.length - 1][0]) - toMin(r.back[0][0]) + (base.walkOnly ? 0 : 12 + (r.walk != null ? r.walk : base.walk || 0));
         return { go: Math.max(...list.map(r => r.travel)), back: Math.max(...list.map(back)) };
     }
@@ -157,14 +238,22 @@
         const margin = urban ? 15 + 15 * near : 35 + (Math.min(raw, 70) - 35) * near;
         return Math.round(raw + Math.max(margin, k ? (k.go - homeRaw) * near : 0));
     }
+    // 門のある施設のうち、開く時刻を確かめていない所（9:00〜16:30とみなす）と、夏も涼しい高原
+    const GATED = '3 13 19 25 34 39 40 48 51 52 57 62 66 71 76 80 84 90 92 121'.split(' '), HIGH = '100 101 102 111 112 114 119'.split(' ');
+    // 時刻が決まっている被写体。帆引き船の出航は7〜10月が13:00と14:15（2025年の実績）、田んぼアートは展望室から見る
+    const HOURS = { 'spot-93': { '帆引き船': [780, 915] }, 'spot-15': { '田んぼアート': [540, 960] }, 'spot-105': { '遊覧船': [600, 930] } };
+    const hoursOf = (id, sub) => { const h = HOURS[id] || {}, k = Object.keys(h).find(x => sub.label.includes(x)); return k ? h[k] : null; };
+    const gated = id => GATED.includes(id.slice(5)), high = id => HIGH.includes(id.slice(5));
+    // その被写体が屋内（屋根の下）で撮れるか
+    function indoorOf(id, sub) { const v = (SPOTS[id] || {}).indoor; return v === true || (Array.isArray(v) && v.some(k => sub.label.includes(k))); }
     const toMin = t => +t.slice(0, 2) * 60 + +t.slice(3);
-    // 駅に by 分までに着ける最後のバス（乗り換え6分込み）。土日のみ
+    // 駅に by 分までに着ける最後のバス（乗り換え6分込み）。土日祝のみ
     function busBefore(by, d) {
-        if (![0, 6].includes(weekday(d)) || iso(d) > BUS.timesUntil) return null;
+        if (!isOff(d) || iso(d) > BUS.timesUntil) return null;
         const pick = (list, stop, ride) => list.split(' ').filter(t => toMin(t) + ride + 6 <= by).slice(-1).map(t => ({ t: t, stop: stop, arrive: toMin(t) + ride }))[0];
         return pick(BUS.toStationLate, '北本団地', 12) || pick(BUS.toStation, BUS.stop, BUS.rideMin) || null;
     }
-    const api = { BUS, SPOTS, at, iso, weekday, closedOn, timesValid, busBefore, toMin, known, doorToSpot };
+    const api = { BUS, SPOTS, HOLIDAYS, holiday, isOff, at, iso, weekday, closedOn, timesValid, busBefore, toMin, known, doorToSpot, indoorOf, FAR, tooFar, dawnOf, gated, high, hoursOf };
     if (typeof module !== 'undefined' && module.exports) module.exports = api;
     else root.AccessData = api;
 })(typeof window !== 'undefined' ? window : globalThis);
