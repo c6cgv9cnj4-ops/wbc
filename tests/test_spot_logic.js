@@ -320,4 +320,20 @@ Object.entries(global.window.SpotPhotos).forEach(([id, l]) => l.forEach(x => {
     const art = at('spot-15', D(2027, 8, 28)); assert(art.indoor && art.win.e <= 960, '田んぼアートは展望室');
     assert(A.tooFar('spot-72') && !A.tooFar('spot-45') && !A.tooFar('spot-7'));
 }
+// 美術館の帰り道
+{
+    const M = require('../photo/museum-walk.js'), d = D(2027, 1, 16), set = S.sunTimes(d, 35.69, 139.75).set;
+    Object.keys(M.MUSEUMS).forEach(m => assert(M.byMuseum(m).length, m + 'から歩く道がある'));
+    Object.entries(M.PLACES).forEach(([k, p]) => { assert(p[1] > 35.6 && p[1] < 35.8 && p[2] > 139.6 && p[2] < 139.9, k); ['s', 'c', 'r', 'e', 'n'].forEach(x => assert(p[3][x] && p[3][x][1], k + x)); assert(M.WALKS.some(w => w.stops.includes(k)), k + 'は使われている'); });
+    M.WALKS.forEach(w => {
+        assert(M.HOME[w.station] && w.stops.includes(w.star) && w.legs.length === w.stops.length, w.id);
+        if (w.stops.includes('dandan')) assert(w.stops.includes('#赤羽') && w.station === '赤羽', '谷根千を通ったら赤羽へ');
+        Object.keys(w.first).forEach(m => {
+            const o = M.offsets(w, m), km = M.total(w, m) / 1000; assert(km >= 1.5 && km <= 6.5, w.id + km);
+            o.stops.forEach((x, i) => assert(!i || x.at > o.stops[i - 1].at));
+            ['s', 'c', 'r'].forEach(sky => { const c = M.closeAt(m, 6), t = M.bestStart(w, m, set, sky, 6); assert(t >= 630 && (c == null || t <= Math.max(630, c)), m); const a = t + o.stops.find(x => x.star).at - set; if (t !== c && t !== 630) assert(Math.abs(a - (sky === 's' ? -10 : 15)) <= 3, w.id + m + sky + a); });
+        });
+    });
+    assert.deepEqual([M.light(720, 1000, 's'), M.light(720, 1000, 'c'), M.light(990, 1000, 's'), M.light(960, 1000, 'c'), M.light(1010, 1000, 'c'), M.light(1100, 1000, 's'), M.light(1100, 1000, 'r'), M.light(950, 1000, 's')], ['s', 'c', 'e', 'c', 'n', 'n', 'r', 's']);
+}
 console.log('すべて合格');

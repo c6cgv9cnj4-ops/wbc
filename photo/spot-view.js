@@ -658,7 +658,7 @@
             (fit.length > 1 ? '<div id="glance" role="tablist" class="grid gap-2" style="grid-template-columns:repeat(' + Math.min(fit.length, 3) + ',minmax(0,1fr))">' + fit.slice().sort((a, b) => S.msAt(a[1], 0) - S.msAt(b[1], 0)).map(glance).join('') + '</div>' : '') + weekendWeather(fit, now) +
             (gps && picks.length && A.iso(picks[0][1]) !== A.iso(now) ? '<p class="text-sm text-amber-200">今日はもう、着いてから30分以上撮れる場所がありません。明日の候補です。</p>' : '') +
             (fit.length ? fit.map(x => '<div data-day="' + A.iso(x[1]) + '" class="min-w-0 max-w-2xl space-y-2' + (A.iso(x[1]) === dayTab ? '' : ' hidden') + '">' + planCard(x[0], x[1], x[2], x[3]) + otherBox(others.find(g => g[1] === x[1])) + '</div>').join('') : '<p class="text-slate-300 text-sm">この条件で行ける候補がありません。' + (gps ? '登録は関東の場所だけです。関東の外にいる時は「団地発に戻す」を押してください。' : '移動時間を長くするか、好みを減らしてください。') + '</p>') +
-            '<div id="wxBar" class="flex items-center gap-3 px-1">' + wxBarHtml() + '</div>' + homeHint() +
+            '<button type="button" data-museum="1" class="w-full min-h-[52px] px-4 py-2 rounded-xl border border-slate-700 text-left"><strong class="block text-white">🖼 美術館の帰りに撮る</strong><span class="text-sm text-slate-300">都内の21館から、高崎線の駅まで歩く道</span></button><div id="wxBar" class="flex items-center gap-3 px-1">' + wxBarHtml() + '</div>' + homeHint() +
             '<details data-key="more" id="moreBox"' + (openPlans.has('more') ? ' open' : '') + ' class="border border-slate-700 rounded-xl"><summary class="cursor-pointer min-h-[52px] px-4 py-2 flex items-center"><span><strong class="block text-white">▼ もっと見る</strong><span class="text-sm text-slate-300">作品帳・曇りの日の撮り方・年に数日の光・好み</span></span></summary><div class="p-3 space-y-3">' +
             bookBox(now) + cloudBox(days.map((d, i) => [lists[i], d]).filter(g => g[0].length)) + rareBox(now) + chips() +
             (waits.length ? '<details class="text-sm text-slate-300 px-1"><summary class="cursor-pointer min-h-[44px] flex items-center">▼ 今回見送った場所と理由（' + waits.length + '件）</summary><ul class="space-y-1 pb-2">' + waits.map(sp => '<li><strong class="text-white">' + esc(sp.name) + '</strong>: ' + esc(acc(sp).wait) + '</li>').join('') + '</ul></details>' : '') + '</div></details>';
@@ -727,6 +727,7 @@
         if (v.open) { if (!openCards.delete(v.open)) openCards.add(v.open); renderList(); }
         else if (v.more) { limit += PAGE; renderList(); }
         else if (v.origin) toggleOrigin();
+        else if (v.museum) { switchTab('route'); window.scrollTo(0, 0); }
         else if (v.wxnow) { wxTries = 0; b.disabled = true; b.textContent = '更新中…'; refreshWeather(true); }
         else if (v.swap || v.unswap) {
             const day = v.date || v.unswap;
@@ -759,6 +760,7 @@
         el.addEventListener(id === 'searchInput' ? 'input' : 'change', () => { limit = PAGE; renderList(); });
     });
     // 起点の切り替え（現在地/北本団地）時に index.html から呼ばれる
+    window.photoNearby = nearbyShops;
     window.renderSpots = function () { renderWeekend(); renderList(); refreshWeather(); };
     fillPrefOptions();
     window.renderSpots();

@@ -72,6 +72,10 @@
         }
         /* スマホで指で押せる高さにする */
         @media (max-width: 767px) { #tabContentRoute button, #tabContentRoute select, #tabContentRoute input:not([type=checkbox]):not([type=radio]), #tabContentDanchi button, #tabContentDanchi select, #tabContentHealth button, #tabContentHealth select { min-height: 40px; } }
+        /* Safariの選択欄は高さの指定が効かないので、自前の見た目にする */
+        main select { -webkit-appearance: none; appearance: none; padding-right: 2rem !important; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%23cbd5e1'%3E%3Cpath d='M5 8l5 5 5-5z'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right .5rem center; background-size: 1.1rem; }
+        /* 散歩ルートには「現在地で探す」が別にある。道順の上に重ねない */
+        body:has(#tabContentRoute:not(.hidden)) #originToggleBtn { display: none; }
         #originToggleBtn[disabled] { opacity: 0.7; cursor: progress; }
     </style>
 </head>
@@ -161,6 +165,7 @@
 
     <!-- TAB 2: 都内撮影散歩ルート作成ダッシュボード -->
     <main id="tabContentRoute" class="max-w-7xl mx-auto px-3 sm:px-4 mt-4 hidden">
+        <section id="museumWalk" class="bg-slate-800 rounded-xl border border-emerald-700/70 p-4 mb-4 space-y-3 max-w-2xl"></section>
         <!-- 近場の店ファインダー（スマホ現地利用向け） -->
         <section id="shopPanel" class="bg-slate-800 rounded-xl border border-slate-700 p-3 mb-4">
             <div class="flex items-center justify-between gap-2 mb-2">
@@ -4410,5 +4415,7 @@
     <script src="spot-photos.js"></script>
     <script src="photo-book.js"></script>
     <script src="spot-view.js"></script>
+    <script src="museum-walk.js"></script>
+    <script src="museum-view.js"></script>
 </body>
 </html>
